@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- BOMBA CONTRARRELOJ | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+  <defs>
+    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#handdrawn)">
+    <path d="M 122 146 L 106 172 H 94 M 154 146 L 172 172 H 184" fill="none" stroke="#141414" stroke-width="4.5" stroke-linecap="round"/><circle cx="138" cy="108" r="46" fill="#141414"/><circle cx="124" cy="98" r="6" fill="#FFFFFF"/><circle cx="152" cy="98" r="6" fill="#FFFFFF"/><path d="M 122 122 Q 130 114 138 122 T 154 122" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round"/><path d="M 168 70 Q 188 42 206 52" fill="none" stroke="#141414" stroke-width="4.5" stroke-linecap="round"/><polygon points="212,34 217,47 230,50 219,58 222,71 211,63 199,70 203,57 193,48 206,46" fill="#F37021" stroke="#141414" stroke-width="2.6"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- REGALO MIMO | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+  <defs>
+    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#handdrawn)">
+    <rect x="74" y="26" width="132" height="152" rx="8" fill="none" stroke="#0066CC" stroke-width="4.5" stroke-dasharray="10 8"/><g transform="translate(136,118) scale(0.76,0.76)">
+<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
+<circle cx="13" cy="-31" r="3.4" fill="#141414"/><circle cx="38" cy="-32" r="3.4" fill="#141414"/>
+<path d="M 4 -17 Q 11 -23 18 -17 T 32 -17 T 44 -17" fill="none" stroke="#141414" stroke-width="3.8" stroke-linecap="round"/>
+<path d="M -22 -2 L -44 -34 M -44 -34 L -51 -40 M -44 -34 L -45 -43 M -44 -34 L -37 -41 M 32 -4 L 54 -36 M 54 -36 L 49 -44 M 54 -36 L 57 -44 M 54 -36 L 62 -39" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"/>
+</g>
+  </g>
+</svg>

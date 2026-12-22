@@ -1,0 +1,931 @@
+/* ==========================================================================
+   EL AMIGO INSERVIBLE — Edición Minimalista 3 Colores (YR68 · FB2 · Negro)
+   Fondo 100% Blanco Puro (#FFFFFF) en todas las cartas
+   ========================================================================== */
+:root {
+  --ink: #141414;          /* Negro Clásico */
+  --yr68: #f37021;         /* Naranja Copic YR68 */
+  --fb2: #0066cc;          /* Azul Copic FB2 */
+  --white: #ffffff;        /* Blanco Puro */
+  --bg: #f6f6f4;
+  --muted: #64748b;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- BARRA SUPERIOR DE LA APP ---------- */
+.topbar {
+  background: var(--white);
+  color: var(--ink);
+  padding: 14px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border-bottom: 2.5px solid var(--ink);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-badge {
+  background: var(--yr68);
+  color: var(--white);
+  font-weight: 900;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: -0.3px;
+}
+
+.brand p {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.palette-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 8px;
+}
+
+.p-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1.5px solid var(--ink);
+}
+
+.nav-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tab-btn {
+  background: var(--white);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.tab-btn:hover {
+  background: #f1f5f9;
+}
+
+.tab-btn.active {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 22px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+/* ---------- BARRAS DE CONTROLES ---------- */
+.toolbar {
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  background: var(--white);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 7px 13px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 12.5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.1s ease;
+}
+
+.btn:hover {
+  background: #f8fafc;
+}
+
+.btn-orange {
+  background: var(--yr68);
+  color: var(--white);
+  border-color: var(--ink);
+}
+
+.btn-orange:hover {
+  background: #e06012;
+}
+
+.btn-blue {
+  background: var(--fb2);
+  color: var(--white);
+  border-color: var(--ink);
+}
+
+.btn-blue:hover {
+  background: #0055aa;
+}
+
+.btn-black {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.btn-black:hover {
+  background: #2c2c30;
+}
+
+.btn-sm {
+  padding: 5px 9px;
+  font-size: 11.5px;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.pill-stat {
+  background: var(--white);
+  border: 1.5px solid var(--ink);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ---------- GALERÍA DE CARTAS ---------- */
+.cards-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 22px;
+  justify-items: center;
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-actions-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+  width: 238px;
+}
+
+/* ==========================================================================
+   DISEÑO MINIMALISTA EDITORIAL (63 x 88 mm · FONDO BLANCO · LETRA GRANDE)
+   Inspirado en Black Stories + Dirty Barn + Doodle Minimal a 3 tintas
+   ========================================================================== */
+.game-card {
+  width: 63mm;
+  height: 88mm;
+  background: #ffffff !important;
+  border-radius: 3.5mm;
+  padding: 2.8mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  border: 0.35mm solid #d4d4d8;
+  overflow: hidden;
+}
+
+.game-card-inner {
+  width: 100%;
+  height: 100%;
+  background: #ffffff !important;
+  border: 0.65mm solid var(--cat-color, #141414);
+  border-radius: 2.2mm;
+  padding: 3.2mm 3.4mm 2.8mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-header-minimal {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1mm;
+}
+
+.card-color-bar {
+  width: 9mm;
+  height: 1.1mm;
+  border-radius: 99px;
+  background: var(--cat-color, #141414);
+}
+
+.card-title {
+  margin: 0;
+  font-family: 'Impact', 'Arial Narrow', 'Arial Black', 'Segoe UI Black', sans-serif;
+  font-weight: 900;
+  font-size: 13.8pt;
+  line-height: 1.03;
+  letter-spacing: 0.1px;
+  color: var(--ink);
+}
+
+.card-title.long-title {
+  font-size: 11.8pt;
+  line-height: 1.04;
+}
+
+/* Zona amplia de dibujo sobre blanco puro */
+.card-art-box {
+  height: 38mm;
+  margin: 0.8mm 0;
+  background: #ffffff;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-art-base {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.card-art-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.art-mode-trace .card-art-base {
+  opacity: 0.18 !important;
+}
+
+.art-mode-blank .card-art-base,
+.art-mode-blank .card-art-overlay {
+  display: none !important;
+}
+
+/* Explicación grande y súper legible (estilo Black Stories) */
+.card-rule-box {
+  padding-top: 1.2mm;
+  display: flex;
+  flex-direction: column;
+  gap: 1mm;
+}
+
+.card-rule-text {
+  margin: 0;
+  font-size: 8.9pt;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: left;
+}
+
+.card-rule-text b {
+  font-weight: 800;
+}
+
+.card-rule-text.dense-rule {
+  font-size: 8.15pt;
+  line-height: 1.21;
+}
+
+.card-rule-text.blank-lines {
+  color: #a1a1aa;
+  letter-spacing: 0.8px;
+  line-height: 1.65;
+}
+
+.card-corner-row {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 4mm;
+  align-items: center;
+}
+
+.poop-corner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5mm;
+  padding: 0.25mm 1mm;
+  border: 0.35mm solid var(--ink);
+  border-radius: 999px;
+  background: #ffffff;
+}
+
+.poop-corner-badge img {
+  width: 3.6mm;
+  height: 3.6mm;
+  display: block;
+}
+
+.poop-corner-badge span {
+  font-size: 5.2pt;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1;
+}
+
+/* ==========================================================================
+   CONTRACARTA: EXCLUSIVAMENTE TIPOGRAFÍA MINIMALISTA «REGALO INSERVIBLE»
+   ========================================================================== */
+.card-back {
+  width: 63mm;
+  height: 88mm;
+  background: #ffffff !important;
+  padding: 4.5mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  border: 0.35mm solid #d4d4d8;
+  border-radius: 3.5mm;
+}
+
+.card-back-frame {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border: 0.45mm solid var(--back-border, #141414);
+  border-radius: 2mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4mm;
+  position: relative;
+}
+
+.back-minimal-type {
+  text-align: center;
+  font-family: 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 11.5pt;
+  line-height: 1.25;
+  letter-spacing: 3.2px;
+  color: var(--ink);
+  text-transform: uppercase;
+}
+
+.back-minimal-type strong {
+  display: block;
+  font-weight: 800;
+  letter-spacing: 2.8px;
+  margin-top: 0.8mm;
+}
+
+/* ==========================================================================
+   PLIEGOS DE IMPRESIÓN A4 A DOBLE CARA (9 CARTAS POR A4 · 210 x 297 mm)
+   ========================================================================== */
+.print-sheets-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.a4-sheet {
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff;
+  position: relative;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+}
+
+.a4-sheet:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+.sheet-header-info {
+  position: absolute;
+  top: 5.5mm;
+  left: 10.5mm;
+  right: 10.5mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 6.8pt;
+  font-weight: 700;
+  color: #71717a;
+}
+
+.sheet-footer-info {
+  position: absolute;
+  bottom: 5.5mm;
+  left: 10.5mm;
+  right: 10.5mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 6.4pt;
+  color: #71717a;
+}
+
+/* Cuadrícula 3x3 centrada exactamente a (10.5mm, 16.5mm) para registro simétrico */
+.a4-grid {
+  position: absolute;
+  left: 10.5mm;
+  top: 16.5mm;
+  width: 189mm;
+  height: 264mm;
+  display: grid;
+  grid-template-columns: repeat(3, 63mm);
+  grid-template-rows: repeat(3, 88mm);
+  gap: 0;
+}
+
+.a4-grid .game-card {
+  box-shadow: none;
+  border-radius: 0;
+  border: 0.12mm dashed #d4d4d8;
+}
+
+/* En la página de contracartas no pintamos líneas de corte para que al cortar
+   por la cara delantera jamás se vea una línea desplazada detrás */
+.a4-grid.backs-grid .card-back {
+  box-shadow: none;
+  border-radius: 0;
+  border: none;
+}
+
+.crop-marks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.reg-target {
+  position: absolute;
+  width: 3.8mm;
+  height: 3.8mm;
+  border: 0.22mm solid #141414;
+  border-radius: 50%;
+}
+.reg-target::before,
+.reg-target::after {
+  content: "";
+  position: absolute;
+  background: #141414;
+}
+.reg-target::before {
+  left: 50%;
+  top: -1mm;
+  bottom: -1mm;
+  width: 0.22mm;
+  transform: translateX(-50%);
+}
+.reg-target::after {
+  top: 50%;
+  left: -1mm;
+  right: -1mm;
+  height: 0.22mm;
+  transform: translateY(-50%);
+}
+.reg-tl { left: 4mm; top: 10mm; }
+.reg-tr { right: 4mm; top: 10mm; }
+.reg-bl { left: 4mm; bottom: 10mm; }
+.reg-br { right: 4mm; bottom: 10mm; }
+
+/* ---------- MODALES ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 20, 20, 0.65);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  padding: 16px;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-card {
+  background: #fff;
+  border: 2.5px solid var(--ink);
+  border-radius: 14px;
+  max-width: 980px;
+  width: 100%;
+  max-height: 93vh;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid #e4e4e7;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 270px;
+  gap: 22px;
+  align-items: start;
+}
+
+.form-field {
+  margin-bottom: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-field label {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #3f3f46;
+}
+
+/* Lienzo de dibujo a mano sobre blanco */
+.draw-workspace {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.draw-stage {
+  width: 560px;
+  height: 380px;
+  max-width: 100%;
+  border: 2.5px solid var(--ink);
+  border-radius: 10px;
+  position: relative;
+  background: #ffffff;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.draw-stage img.draw-base-preview {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.draw-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.color-swatch {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  cursor: pointer;
+  padding: 0;
+}
+
+.color-swatch.active {
+  outline: 3px solid var(--yr68);
+  outline-offset: 2px;
+}
+
+/* ---------- SANDBOX Y TABLAS ---------- */
+.sandbox-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 20px;
+  align-items: start;
+}
+
+.players-ring {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 12px;
+}
+
+.player-seat {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.player-seat.active-turn {
+  border-color: var(--yr68);
+  box-shadow: 0 0 0 3px rgba(243, 112, 33, 0.25);
+}
+
+.seat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 900;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.gift-pill {
+  background: #fafafa;
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.gift-traits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+  font-size: 10.5px;
+  color: #52525b;
+}
+
+.status-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.badge-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #f4f4f5;
+  border: 1px solid #d4d4d8;
+}
+
+.hand-zone {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.mini-hand-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.mini-card-btn {
+  width: 175px;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.12s ease;
+}
+
+.mini-card-btn:hover {
+  transform: translateY(-2px);
+}
+
+.mini-card-head {
+  color: #fff;
+  padding: 6px 9px;
+  font-weight: 900;
+  font-size: 11.5px;
+}
+
+.mini-card-body {
+  padding: 8px 9px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.log-box {
+  background: var(--ink);
+  color: #f8fafc;
+  border-radius: 12px;
+  padding: 14px;
+  max-height: 540px;
+  overflow-y: auto;
+  font-size: 12.5px;
+}
+
+.log-entry {
+  padding: 7px 0;
+  border-bottom: 1px solid #27272a;
+  line-height: 1.35;
+}
+
+.timer-banner {
+  background: var(--yr68);
+  color: #fff;
+  border: 2.5px solid var(--ink);
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 21px;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 16px;
+  display: none;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.info-panel {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.info-panel h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+table.balance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+table.balance-table th,
+table.balance-table td {
+  border: 1.5px solid var(--ink);
+  padding: 9px 11px;
+  text-align: left;
+}
+
+table.balance-table th {
+  background: var(--ink);
+  color: #fff;
+}
+
+/* ---------- IMPRESIÓN A4 EXACTA 1:1 ---------- */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    width: 210mm;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .topbar,
+  .no-print,
+  .modal-backdrop {
+    display: none !important;
+  }
+
+  .container {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .tab-panel {
+    display: none !important;
+  }
+
+  #tab-print {
+    display: block !important;
+  }
+
+  .print-sheets-preview {
+    display: block !important;
+    gap: 0 !important;
+  }
+
+  .a4-sheet {
+    transform: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+
+  .a4-sheet:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .editor-grid,
+  .sandbox-layout {
+    grid-template-columns: 1fr;
+  }
+  .a4-sheet {
+    transform: scale(0.45);
+    transform-origin: top center;
+    margin-bottom: -155mm;
+  }
+}

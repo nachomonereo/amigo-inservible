@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
+  <!-- VA A SER QUE NO | Dibujo minimalista independiente sobre blanco -->
+  <g id="dibujo">
+    <g transform="translate(108,142) scale(0.86,0.86)">
+<path d="M -46 42 C -45 -14, -26 -46, 16 -48 C 46 -49, 68 -36, 70 -26 C 71 -19, 52 -16, -2 -15" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 -16 C 42 4, 46 24, 48 42" fill="none" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18" cy="-29" r="2.3" fill="#141414"/>
+<circle cx="44" cy="-31" r="2.3" fill="#141414"/>
+<path d="M 12 -36 L 23 -32 M 49 -37 L 39 -33" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M -26 -2 L -44 10 L -24 18 M 40 0 L 58 10 L 44 18" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(200,82) rotate(6)"><circle cx="0" cy="0" r="32" fill="#0066CC"/><line x1="-16" y1="0" x2="16" y2="0" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/></g><line x1="176" y1="108" x2="154" y2="144" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+</svg>

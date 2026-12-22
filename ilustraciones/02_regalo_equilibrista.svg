@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
+  <!-- REGALO EQUILIBRISTA | Dibujo minimalista independiente sobre blanco -->
+  <g id="dibujo">
+    <g transform="translate(132,146) scale(0.82,0.82)">
+<path d="M -46 42 C -45 -14, -26 -46, 16 -48 C 46 -49, 68 -36, 70 -26 C 71 -19, 52 -16, -2 -15" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 -16 C 42 4, 46 24, 48 42" fill="none" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18" cy="-29" r="2.3" fill="#141414"/>
+<circle cx="44" cy="-31" r="2.3" fill="#141414"/>
+<path d="M -26 -2 L -44 10 L -24 18 M 40 0 L 58 10 L 44 18" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(144,66) rotate(-9) scale(0.92)"><path d="M -22 -14 C -8 -15, 10 -15, 22 -13 C 23 0, 23 14, 21 24 C 6 25, -9 25, -21 23 C -23 10, -23 -2, -22 -14 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0 -14 V 24 M -22 4 H 22" stroke="#F37021" stroke-width="3.4" stroke-linecap="round"/><path d="M 0 -14 C -14 -28, -20 -15, 0 -14 C 20 -15, 14 -28, 0 -14 Z" fill="none" stroke="#F37021" stroke-width="3.2" stroke-linejoin="round"/></g><path d="M 104 56 Q 98 66 104 74 M 184 52 Q 190 62 184 70" fill="none" stroke="#F37021" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+</svg>

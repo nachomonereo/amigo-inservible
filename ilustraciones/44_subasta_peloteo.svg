@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- SUBASTA DE PIROPOS | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+  <defs>
+    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#handdrawn)">
+    <g transform="translate(178,118) scale(-0.82,0.82)">
+<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
+<line x1="6" y1="-33" x2="20" y2="-33" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><line x1="30" y1="-33" x2="44" y2="-33" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><circle cx="13" cy="-30" r="3.2" fill="#141414"/><circle cx="37" cy="-30" r="3.2" fill="#141414"/>
+<path d="M 6 -20 C 12 -6, 36 -6, 42 -20 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M -32 2 L -50 14 L -34 24 M 36 2 L 52 14 L 36 24" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><path d="M 74 96 C 58 80 66 64 78 76 C 90 64 98 80 74 96 Z" fill="#F37021" stroke="#141414" stroke-width="3"/><path d="M 106 128 C 92 114 98 100 110 110 C 122 100 128 114 106 128 Z" fill="#F37021" stroke="#141414" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- REGALO 360° | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+  <defs>
+    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#handdrawn)">
+    <circle cx="172" cy="102" r="48" fill="#F37021" stroke="#141414" stroke-width="4.5"/><path d="M 124 102 H 220 M 172 54 V 150" stroke="#141414" stroke-width="4.5"/><g transform="translate(78,118) scale(-0.68,0.68)">
+<path d="M -18 40 L -38 56 L -28 66 M 16 40 L 36 58 L 44 50" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
+<circle cx="13" cy="-31" r="3.4" fill="#141414"/><circle cx="38" cy="-32" r="3.4" fill="#141414"/>
+<ellipse cx="28" cy="-17" rx="8" ry="6" fill="#141414"/>
+<path d="M -22 -2 L -44 -34 M -44 -34 L -51 -40 M -44 -34 L -45 -43 M -44 -34 L -37 -41 M 32 -4 L 54 -36 M 54 -36 L 49 -44 M 54 -36 L 57 -44 M 54 -36 L 62 -39" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"/>
+</g><path d="M 226 78 Q 242 102 228 128" fill="none" stroke="#141414" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

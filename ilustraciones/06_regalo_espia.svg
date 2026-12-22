@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
+  <!-- REGALO ESPÍA | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+  <defs>
+    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#handdrawn)">
+    <polygon points="74,108 140,86 206,108 206,172 74,172" fill="#FFFFFF" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/><polygon points="68,96 140,70 212,92 140,112" fill="#FFFFFF" stroke="#141414" stroke-width="4.4" stroke-linejoin="round"/><rect x="106" y="96" width="30" height="14" rx="4" fill="#0066CC" stroke="#141414" stroke-width="3"/><rect x="144" y="96" width="30" height="14" rx="4" fill="#0066CC" stroke="#141414" stroke-width="3"/><line x1="136" y1="102" x2="144" y2="102" stroke="#141414" stroke-width="3.6"/>
+  </g>
+</svg>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Amigo Inservible — Edición Minimalista 3 Colores (YR68 · FB2 · Negro)</title>
+  <link rel="stylesheet" href="styles/app.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="brand">
+      <span class="brand-badge">EL AMIGO INSERVIBLE</span>
+      <div>
+        <h1>
+          Estudio Minimalista Editable
+          <span class="palette-dots" title="Regla de los 3 colores: Naranja YR68, Azul FB2 y Negro Clásico sobre Blanco">
+            <span class="p-dot" style="background:#F37021"></span>
+            <span class="p-dot" style="background:#0066CC"></span>
+            <span class="p-dot" style="background:#141414"></span>
+          </span>
+        </h1>
+        <p>Fondo Blanco Puro · 3 Tintas (YR68 · FB2 · Negro) · 9 Cartas por A4 · Dibujos SVG Aparte + Dibujo a Mano</p>
+      </div>
+    </div>
+    <nav class="nav-tabs">
+      <button type="button" class="tab-btn active" data-tab="tab-gallery">🃏 Cartas y Dibujo</button>
+      <button type="button" class="tab-btn" data-tab="tab-back">🎴 Contracarta</button>
+      <button type="button" class="tab-btn" data-tab="tab-print">🖨️ Impresión A4 (9/hoja)</button>
+      <button type="button" class="tab-btn" data-tab="tab-sandbox">🎮 Sandbox Jugable</button>
+      <button type="button" class="tab-btn" data-tab="tab-balance">📊 Jugadores y Reglas</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- 1. GALERÍA EDITABLE -->
+    <section id="tab-gallery" class="tab-panel active">
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <input type="text" id="filter-search" placeholder="🔍 Buscar carta..." style="width:190px;" />
+          <select id="filter-origin">
+            <option value="all">Todas las cartas (54 diseños)</option>
+            <option value="original">35 Originales reconstruidas</option>
+            <option value="nueva">18 Nuevas + Carta en Blanco</option>
+            <option value="poop">💩 Con Caca en esquina (+X jugadores)</option>
+            <option value="blank">⬜ Solo Carta en Blanco personalizable</option>
+          </select>
+          <select id="filter-category">
+            <option value="all">Los 3 Colores</option>
+            <option value="naranja">🟠 Naranja YR68 (Robo y Caos)</option>
+            <option value="azul">🔵 Azul FB2 (Escudo y Táctica)</option>
+            <option value="negro">⚫ Negro Clásico (Reto y Comodín)</option>
+          </select>
+          <select class="art-mode-select">
+            <option value="full">🎨 Dibujo minimalista actual + tus trazos</option>
+            <option value="trace">✏️ Guía suave (18%) para dibujar encima a mano</option>
+            <option value="blank">⬜ Espacio en blanco puro para dibujar en papel</option>
+          </select>
+        </div>
+
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-orange" id="btn-add-card">➕ Nueva Carta</button>
+          <button type="button" class="btn" id="btn-export-json">💾 Guardar JSON</button>
+          <label class="btn" style="margin:0;">
+            📂 Cargar JSON
+            <input type="file" id="input-import-json" accept=".json" style="display:none;" />
+          </label>
+          <button type="button" class="btn" id="btn-reset-all">🔄 Restaurar</button>
+          <button type="button" class="btn btn-black btn-trigger-print">🖨️ Imprimir A4</button>
+        </div>
+      </div>
+
+      <div class="toolbar" style="padding:10px 16px;">
+        <div id="deck-summary-pill" style="font-size:13px;"></div>
+        <div class="toolbar-group">
+          <label style="font-size:12px;font-weight:800;">💩 Icono Caca a partir de:
+            <input type="number" id="poop-threshold-input" value="8" min="4" max="20" style="width:56px;" /> jugadores
+          </label>
+          <button type="button" class="btn btn-sm" data-deck-preset="playable72">Mazo 72 cartas (8 A4)</button>
+          <button type="button" class="btn btn-sm" data-deck-preset="unique54">54 únicas (6 A4)</button>
+        </div>
+      </div>
+
+      <div id="cards-gallery" class="cards-gallery"></div>
+    </section>
+
+    <!-- 2. CONTRACARTA ÚNICA -->
+    <section id="tab-back" class="tab-panel">
+      <div class="editor-grid">
+        <div class="info-panel">
+          <h3>🎴 Contracarta Minimalista Tipográfica («REGALO INSERVIBLE»)</h3>
+          <p style="font-size:13.5px;color:#52525b;line-height:1.5;">
+            Todas las cartas llevan exactamente la misma parte trasera minimalista sobre <b>fondo blanco puro</b> con tipografía limpia centrada <b>REGALO INSERVIBLE</b> y un fino marco editorial, garantizando un registro limpio al imprimir a doble cara en A4.
+          </p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;">
+            <div class="form-field">
+              <label>Línea superior (fina)</label>
+              <input type="text" id="back-title-top" />
+            </div>
+            <div class="form-field">
+              <label>Línea inferior (negrita)</label>
+              <input type="text" id="back-title-bottom" />
+            </div>
+          </div>
+        </div>
+
+        <div class="info-panel" style="display:flex;flex-direction:column;align-items:center;gap:10px;">
+          <span style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:#52525b;">Vista previa real (63 × 88 mm)</span>
+          <div id="back-preview-holder"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PLIEGOS A4 DOBLE CARA -->
+    <section id="tab-print" class="tab-panel">
+      <div class="toolbar no-print">
+        <div class="toolbar-group">
+          <select id="print-duplex-mode">
+            <option value="alternating">🔄 Doble Cara Directa (Hoja 1 Caras → Hoja 2 Contracarta espejada...)</option>
+            <option value="fronts_plus_one_back">📄 Todas las Hojas de Caras + 1 Hoja de Contracarta al final</option>
+          </select>
+          <select class="art-mode-select">
+            <option value="full">🎨 Con dibujos minimalistas + tus trazos</option>
+            <option value="trace">✏️ Modo Calco (18% opacidad) para dibujar encima en papel</option>
+            <option value="blank">⬜ Sin dibujo (espacio blanco para dibujar 100% a mano)</option>
+          </select>
+        </div>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-orange btn-trigger-print">🖨️ Imprimir / Guardar PDF A4 (Escala 100%)</button>
+        </div>
+      </div>
+
+      <div class="info-panel no-print" style="margin-bottom:20px;">
+        <div id="print-stats-banner" style="font-size:14px;margin-bottom:8px;"></div>
+        <div style="font-size:12.5px;color:#3f3f46;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;">
+          <div>📐 <b>9 cartas por A4 (3×3):</b> Tamaño Póker <b>63 × 88 mm</b> centrado al milímetro exacto (márgenes 10,5 mm izq/der y 16,5 mm sup/inf).</div>
+          <div>🖨️ <b>En imprenta digital:</b> Cartulina blanca mate de <b>300 g/m²</b>, escala <b>100% (Tamaño real)</b>, doble cara <b>Voltear por el borde largo</b>.</div>
+          <div>💩 <b>Escalado de jugadores:</b> Incluye <b>4 Cartas en Blanco</b> para reglas propias y <b>18 cartas con 💩</b> en la esquina para grupos de 8+ personas.</div>
+        </div>
+      </div>
+
+      <div id="print-sheets-container" class="print-sheets-preview"></div>
+    </section>
+
+    <!-- 4. SANDBOX JUGABLE -->
+    <section id="tab-sandbox" class="tab-panel">
+      <div id="party-timer-banner" class="timer-banner"></div>
+
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <label style="font-size:12.5px;font-weight:800;">👥 Jugadores:
+            <input type="number" id="sb-players" value="8" min="3" max="20" style="width:60px;" />
+          </label>
+          <label style="font-size:12.5px;font-weight:800;">🃏 Cartas por persona:
+            <select id="sb-hand-size">
+              <option value="1">1 carta</option>
+              <option value="2">2 cartas</option>
+              <option value="3" selected>3 cartas</option>
+            </select>
+          </label>
+          <label style="font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:5px;">
+            <input type="checkbox" id="sb-poop-filter" checked />
+            Usar regla de la Caca 💩 (quitar cartas 💩 si somos menos de 8)
+          </label>
+          <button type="button" class="btn btn-orange" id="btn-sb-new">🎲 Nueva Partida</button>
+        </div>
+
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-blue" id="btn-sb-step">▶ 1 Turno (Bot)</button>
+          <button type="button" class="btn btn-black" id="btn-sb-finish">⏩ Simular Partida</button>
+          <button type="button" class="btn" id="btn-sb-unwrap">🎁 Abrir Regalos</button>
+          <button type="button" class="btn btn-sm" id="btn-timer-30">⏱️ 30s</button>
+          <button type="button" class="btn btn-sm btn-orange" id="btn-timer-4">💣 4s</button>
+        </div>
+      </div>
+
+      <div class="sandbox-layout">
+        <div>
+          <div id="sb-players-ring" class="players-ring"></div>
+          <div class="hand-zone">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+              <div id="sb-active-title" style="font-size:15px;"></div>
+              <select id="sb-target-select"></select>
+            </div>
+            <div id="sb-active-hand" class="mini-hand-cards"></div>
+          </div>
+        </div>
+        <div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;" id="sb-live-stats"></div>
+          <div class="log-box" id="sb-log"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LABORATORIO DE JUGADORES Y REGLAS -->
+    <section id="tab-balance" class="tab-panel">
+      <div class="info-panel" style="margin-bottom:20px;">
+        <h3>🔬 Simulador de Jugabilidad (800 partidas)</h3>
+        <div class="toolbar-group" style="margin-bottom:12px;">
+          <label style="font-size:13px;font-weight:800;">Jugadores con regalo:
+            <input type="number" id="lab-players" value="10" min="3" max="24" style="width:66px;" />
+          </label>
+          <label style="font-size:13px;font-weight:800;">Cartas por persona:
+            <select id="lab-cards">
+              <option value="1">1 carta</option>
+              <option value="2">2 cartas</option>
+              <option value="3" selected>3 cartas</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-orange" id="btn-lab-run">⚡ Probar Equilibrio</button>
+        </div>
+        <div id="lab-custom-result" style="background:#fafafa;border:1.5px solid var(--ink);border-radius:10px;padding:12px 15px;"></div>
+      </div>
+
+      <div class="info-panel" style="margin-bottom:20px;">
+        <h3>💩 Cómo funciona el Icono de la Caca y cuántos jugadores admite</h3>
+        <table class="balance-table">
+          <thead>
+            <tr>
+              <th>Jugadores</th>
+              <th>¿Se meten las cartas con 💩?</th>
+              <th>Cartas por persona</th>
+              <th>Duración</th>
+              <th>Diversión</th>
+              <th>Recomendación de mesa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>4 – 7 jugadores</b></td>
+              <td>❌ <b>No</b> (Mazo Base de 54 cartas)</td>
+              <td><b>3 cartas</b></td>
+              <td>15 – 22 min</td>
+              <td>⭐ <b>93 / 100</b></td>
+              <td>Apartad las 18 cartas que llevan la <b>💩</b> en la esquina inferior derecha. Queda un mazo directo y afilado sin cartas de multitud.</td>
+            </tr>
+            <tr style="background:#fff7ed;">
+              <td><b>8 – 12 jugadores</b><br/><small>🏆 Punto Dulce</small></td>
+              <td>✅ <b>Sí</b> (Mazo Completo 72 cartas)</td>
+              <td><b>3 cartas</b></td>
+              <td>25 – 35 min</td>
+              <td>🔥 <b>98 / 100</b></td>
+              <td>¡Meted todas las cartas con <b>💩</b>! Añaden escudos extra y eventos masivos (<i>Kilimanjaro, Titanic, Bomba 4s</i>) ideales para mesa grande.</td>
+            </tr>
+            <tr>
+              <td><b>13 – 20+ jugadores</b></td>
+              <td>✅ <b>Sí</b> (Mazo Completo 72 cartas)</td>
+              <td><b>2 cartas</b></td>
+              <td>30 – 40 min</td>
+              <td>🎉 <b>95 / 100</b></td>
+              <td>Con más de 12 personas, repartid <b>2 cartas por persona</b> en vez de 3: todos participan sin esperas largas entre turnos.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE DIBUJO A MANO (3 COLORES) -->
+  <div id="draw-modal" class="modal-backdrop no-print">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="draw-modal-title">✏️ Dibujar a Mano encima</h2>
+        <button type="button" class="btn btn-sm" id="btn-draw-close">✕ Cerrar</button>
+      </div>
+      <div class="draw-workspace">
+        <div class="toolbar" style="width:100%;margin-bottom:4px;padding:10px 14px;">
+          <div class="toolbar-group">
+            <button type="button" class="btn btn-sm btn-black" data-draw-tool="pen">🖊️ Trazo a Mano</button>
+            <button type="button" class="btn btn-sm" data-draw-tool="eraser">🧽 Goma</button>
+            <label style="font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:5px;">
+              Grosor:
+              <input type="range" id="draw-size" min="2" max="22" value="5" style="width:80px;" />
+              <span id="draw-size-label">5 px</span>
+            </label>
+          </div>
+          <div class="toolbar-group">
+            <span style="font-size:11.5px;font-weight:800;">3 Tintas oficiales:</span>
+            <div id="draw-swatches" style="display:flex;gap:8px;align-items:center;"></div>
+          </div>
+        </div>
+
+        <div class="toolbar" style="width:100%;margin-bottom:6px;padding:8px 14px;">
+          <div class="toolbar-group">
+            <label style="font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:6px;">
+              👁️ Opacidad dibujo base:
+              <input type="range" id="draw-base-opacity" min="0" max="100" value="100" style="width:100px;" />
+              <span id="draw-base-opacity-label">100%</span>
+            </label>
+            <small style="color:#64748b;">(Bájalo al 20% para calcar tu propio dibujo encima y luego ponlo a 0%)</small>
+          </div>
+          <div class="toolbar-group">
+            <label class="btn btn-sm" style="margin:0;">
+              📸 Subir foto papel
+              <input type="file" id="draw-upload-input" accept="image/*" style="display:none;" />
+            </label>
+            <button type="button" class="btn btn-sm" id="btn-clean-paper">✨ Limpiar fondo papel</button>
+            <button type="button" class="btn btn-sm" id="btn-draw-undo">↩️ Deshacer</button>
+            <button type="button" class="btn btn-sm" id="btn-draw-clear">🗑️ Limpiar</button>
+          </div>
+        </div>
+
+        <div class="draw-stage">
+          <img id="draw-base-img" class="draw-base-preview" src="" alt="Base" />
+          <canvas id="hand-canvas" width="840" height="570"></canvas>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;width:100%;margin-top:6px;">
+          <button type="button" class="btn" id="btn-draw-download">⬇️ Descargar dibujo aparte (.PNG)</button>
+          <button type="button" class="btn btn-orange" id="btn-draw-save">💾 Guardar en la Carta</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE EDICIÓN DE TEXTO -->
+  <div id="text-modal" class="modal-backdrop no-print">
+    <div class="modal-card" style="max-width:780px;">
+      <div class="modal-header">
+        <h2>📝 Editar Texto y Formato de Carta</h2>
+        <button type="button" class="btn btn-sm" id="btn-ed-close">✕ Cerrar</button>
+      </div>
+      <div class="editor-grid">
+        <div>
+          <div class="form-field">
+            <label>Título</label>
+            <input type="text" id="ed-title" />
+          </div>
+          <div class="form-field">
+            <label>Subtítulo</label>
+            <input type="text" id="ed-subtitle" />
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 110px;gap:10px;">
+            <div class="form-field">
+              <label>Color (Regla 3 Colores)</label>
+              <select id="ed-category">
+                <option value="naranja">🟠 Naranja YR68 (Robo / Caos)</option>
+                <option value="azul">🔵 Azul FB2 (Escudo / Táctica)</option>
+                <option value="negro">⚫ Negro Clásico (Reto / Comodín)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Copias mazo</label>
+              <input type="number" id="ed-copies" min="0" max="18" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;text-transform:none;font-size:13px;">
+              <input type="checkbox" id="ed-poop" />
+              💩 Poner Caca en la esquina (solo para partidas de +X jugadores)
+            </label>
+          </div>
+          <div class="form-field">
+            <label>Regla de la carta</label>
+            <textarea id="ed-rule" rows="3"></textarea>
+          </div>
+          <div class="form-field">
+            <label>Frase minimalista inferior</label>
+            <input type="text" id="ed-quote" />
+          </div>
+          <div class="form-field">
+            <label>Archivo de dibujo aparte (SVG o PNG)</label>
+            <input type="text" id="ed-artwork" />
+          </div>
+          <button type="button" class="btn btn-orange" id="btn-ed-save" style="margin-top:6px;">💾 Guardar Cambios</button>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+          <span style="font-size:11px;font-weight:800;text-transform:uppercase;color:#64748b;">Vista previa</span>
+          <div id="ed-live-preview"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="datos/cartas.js"></script>
+  <script src="js/drawing.js"></script>
+  <script src="js/sandbox.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Mantener las fotos originales del móvil solo en local (no subir 80MB a GitHub)
+IMG*.jpg
+IMG*.JPG
+desktop.ini
+Thumbs.db
+__pycache__/
+*.pyc

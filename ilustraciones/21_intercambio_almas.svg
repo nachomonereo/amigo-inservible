@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
+  <!-- INTERCAMBIO DE ALMAS | Dibujo minimalista independiente sobre blanco -->
+  <g id="dibujo">
+    <g transform="translate(74,146) scale(0.62,0.62)">
+<path d="M -46 42 C -45 -14, -26 -46, 16 -48 C 46 -49, 68 -36, 70 -26 C 71 -19, 52 -16, -2 -15" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 -16 C 42 4, 46 24, 48 42" fill="none" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18" cy="-29" r="2.3" fill="#141414"/>
+<circle cx="44" cy="-31" r="2.3" fill="#141414"/>
+</g><g transform="translate(206,146) scale(-0.62,0.62)">
+<path d="M -46 42 C -45 -14, -26 -46, 16 -48 C 46 -49, 68 -36, 70 -26 C 71 -19, 52 -16, -2 -15" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 -16 C 42 4, 46 24, 48 42" fill="none" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="18" cy="-29" r="2.3" fill="#141414"/>
+<circle cx="44" cy="-31" r="2.3" fill="#141414"/>
+</g><path d="M 104 86 Q 140 56 176 86 M 166 86 L 176 86 L 173 76" fill="none" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round"/><path d="M 176 108 Q 140 138 104 108 M 114 108 L 104 108 L 107 118" fill="none" stroke="#F37021" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+</svg>
