@@ -317,16 +317,22 @@ textarea {
   letter-spacing: 0.1px;
   color: var(--ink);
   text-transform: uppercase;
-  word-break: break-word;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .card-title.short-title {
-  font-size: 16.5pt;
+  font-size: 16.4pt;
   line-height: 1.0;
 }
 
+.card-title.single-long-word {
+  font-size: 12.6pt;
+  line-height: 1.02;
+}
+
 .card-title.long-title {
-  font-size: 12.9pt;
+  font-size: 12.8pt;
   line-height: 1.04;
 }
 

@@ -1,26 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <!-- Mano izquierda sacando TIJERA -->
-      <path d="M 38 78 H 84 L 114 64 C 120 62 122 70 116 74 L 92 84 L 118 92 C 124 94 122 102 114 100 L 84 92 V 108 H 38 Z" fill="#FFFFFF"/>
-      <!-- Mano derecha sacando PIEDRA -->
-      <path d="M 222 76 H 178 C 160 76 158 108 178 108 H 222 Z" fill="#FFFFFF"/>
-      <path d="M 168 84 H 182 M 168 92 H 182 M 168 100 H 182" stroke-width="2.2"/>
-      <path d="M 138 76 Q 138 86 148 86 Q 138 86 138 96 Q 138 86 128 86 Q 138 86 138 76 Z" fill="#FFFFFF" stroke-width="2.3"/>
-      <g transform="translate(130,150) rotate(0)">
-      <path d="M -20.0 -9.4 H 20.0 V 18.0 H -20.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-22.0" y="-18.0" width="44.0" height="8.6" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-18.0" x2="0" y2="18.0" stroke-width="2.8"/>
-      <line x1="-20.0" y1="2.0" x2="20.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -18.0 C -12.3 -27.4, -14.2 -16.0, 0 -18.0 C 14.2 -16.0, 12.3 -27.4, 0 -18.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <g transform="translate(58,126) rotate(0) scale(0.78,0.78)"><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 4 -17 L 17 -12 M 47 -20 L 34 -14" stroke="#141414" stroke-width="3.2"/><circle cx="12" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><line x1="-6.0" y1="20.0" x2="58.0" y2="-8.0" stroke="#141414" stroke-width="4.0"/><circle cx="58.0" cy="-8.0" r="4.6" fill="#141414"/><line x1="58.0" y1="-8.0" x2="65.3" y2="-16.6" stroke="#141414" stroke-width="3.5"/><line x1="58.0" y1="-8.0" x2="69.2" y2="-7.5" stroke="#141414" stroke-width="3.5"/></g>
+      <g transform="translate(202,126) rotate(0) scale(-0.78,0.78)"><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 4 -17 L 17 -12 M 47 -20 L 34 -14" stroke="#141414" stroke-width="3.2"/><circle cx="12" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><line x1="-6.0" y1="20.0" x2="58.0" y2="-8.0" stroke="#141414" stroke-width="4.0"/><circle cx="58.0" cy="-8.0" r="4.6" fill="#141414"/><line x1="58.0" y1="-8.0" x2="65.3" y2="-16.6" stroke="#141414" stroke-width="3.5"/><line x1="58.0" y1="-8.0" x2="69.2" y2="-7.5" stroke="#141414" stroke-width="3.5"/></g>
+      <path d="M 130 87 Q 130 96 139 96 Q 130 96 130 105 Q 130 96 121 96 Q 130 96 130 87 Z" fill="#0066CC" stroke="#0066CC" stroke-width="1.5"/>
+      <g transform="translate(130,154) rotate(0)">
+      <rect x="-15.0" y="-7.0" width="30.0" height="21.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-17.0" y="-14.0" width="34.0" height="7.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-12.0" x2="0" y2="12.0" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-13.0" y1="2.0" x2="13.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -14.0 C -9.5 -21.3, -10.9 -12.0, 0 -14.0 C 10.9 -12.0, 9.5 -21.3, 0 -14.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
     
   </g>

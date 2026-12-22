@@ -1,42 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <!-- Pedestal central de la balanza -->
-      <polygon points="116,174 144,174 134,162 126,162" fill="#FFFFFF"/>
-      <line x1="130" y1="64" x2="130" y2="162" stroke-width="3.8"/>
-      <circle cx="130" cy="64" r="5" fill="#FFFFFF"/>
-      <!-- Brazo inclinado: caja enorme ligera arriba, mini regalo de plomo abajo -->
-      <line x1="58" y1="48" x2="202" y2="96" stroke-width="3.6"/>
-      <!-- Platillo izquierdo alto con caja gigante -->
-      <line x1="58" y1="48" x2="58" y2="92" stroke-width="2"/>
-      <path d="M 32 92 Q 58 104 84 92 Z" fill="#FFFFFF"/>
-      <g transform="translate(58,66) rotate(-6)">
-      <path d="M -19.0 -9.9 H 19.0 V 19.0 H -19.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-21.0" y="-19.0" width="42.0" height="9.1" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-19.0" x2="0" y2="19.0" stroke-width="2.8"/>
-      <line x1="-19.0" y1="2.0" x2="19.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -19.0 C -11.8 -28.9, -13.5 -17.0, 0 -19.0 C 13.5 -17.0, 11.8 -28.9, 0 -19.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <g transform="translate(124,124) rotate(8) scale(0.86,0.86)"><line x1="30.0" y1="8.0" x2="70.0" y2="44.0" stroke="#141414" stroke-width="4.0"/><circle cx="70.0" cy="44.0" r="4.6" fill="#141414"/><line x1="70.0" y1="44.0" x2="80.8" y2="47.1" stroke="#141414" stroke-width="3.5"/><line x1="70.0" y1="44.0" x2="74.2" y2="54.4" stroke="#141414" stroke-width="3.5"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-11" r="4.6" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/><circle cx="11" cy="-11" r="1.6" fill="#141414"/><circle cx="40" cy="-14" r="4.6" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/><circle cx="40" cy="-14" r="1.6" fill="#141414"/><path d="M -18 -14 C -24 -6 -14 -4 -18 -14 Z" fill="#0066CC" stroke="#0066CC" stroke-width="1.5"/><line x1="-18.0" y1="18.0" x2="-64.0" y2="-28.0" stroke="#141414" stroke-width="4.0"/><circle cx="-64.0" cy="-28.0" r="4.6" fill="#141414"/><line x1="-64.0" y1="-28.0" x2="-74.6" y2="-31.7" stroke="#141414" stroke-width="3.5"/><line x1="-64.0" y1="-28.0" x2="-67.7" y2="-38.6" stroke="#141414" stroke-width="3.5"/></g>
+      <g transform="translate(58,74) rotate(-10)">
+      <rect x="-19.0" y="-9.0" width="38.0" height="27.0" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-21.0" y="-18.0" width="42.0" height="9.0" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-16.0" x2="0" y2="16.0" stroke="#0066CC" stroke-width="3"/>
+      <line x1="-17.0" y1="2.0" x2="17.0" y2="2.0" stroke="#0066CC" stroke-width="2.6"/>
+      <path d="M 0 -18.0 C -11.8 -27.4, -13.5 -16.0, 0 -18.0 C 13.5 -16.0, 11.8 -27.4, 0 -18.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <!-- Platillo derecho hundido con mini regalo de 100kg -->
-      <line x1="202" y1="96" x2="202" y2="146" stroke-width="2"/>
-      <path d="M 176 146 Q 202 158 228 146 Z" fill="#FFFFFF"/>
-      <g transform="translate(202,134) rotate(4)">
-      <path d="M -8.0 -1.0 H 8.0 V 9.0 H -8.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-10.0" y="-9.0" width="20.0" height="8.0" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-9.0" x2="0" y2="9.0" stroke-width="2.8"/>
-      <line x1="-8.0" y1="2.0" x2="8.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -9.0 C -9.0 -17.0, -10.3 -7.0, 0 -9.0 C 10.3 -7.0, 9.0 -17.0, 0 -9.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <g transform="translate(192,158) rotate(6)">
+      <rect x="-9.0" y="-3.0" width="18.0" height="13.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-11.0" y="-10.0" width="22.0" height="7.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-8.0" x2="0" y2="8.0" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-7.0" y1="2.0" x2="7.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -10.0 C -8.0 -17.0, -9.2 -8.0, 0 -10.0 C 9.2 -8.0, 8.0 -17.0, 0 -10.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <text x="202" y="172" text-anchor="middle" fill="#0066CC" stroke="none" font-family="Rubik, sans-serif" font-size="11" font-weight="900">100 KG</text>
+      <text x="192" y="184" text-anchor="middle" fill="#0066CC" font-family="Rubik, sans-serif" font-size="10" font-weight="900">100 KG</text>
     
   </g>
 </svg>

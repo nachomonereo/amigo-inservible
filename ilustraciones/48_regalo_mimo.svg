@@ -1,29 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <!-- Caja invisible de mimo punteada -->
-      <rect x="68" y="32" width="124" height="142" rx="4" stroke-width="2.6" stroke-dasharray="7 6"/>
-      <g transform="translate(130,84) rotate(0)">
-      <circle cx="0" cy="0" r="19" fill="#FFFFFF"/>
-      <circle cx="-8" cy="-3" r="2.3" fill="#0066CC" stroke="none"/><circle cx="8" cy="-3" r="2.3" fill="#0066CC" stroke="none"/><line x1="-6" y1="4" x2="7" y2="4" stroke-width="2.5"/>
-    </g>
-      <!-- Boina francesa de mimo -->
-      <ellipse cx="132" cy="64" rx="22" ry="7" fill="#FFFFFF"/>
-      <line x1="132" y1="53" x2="135" y2="57" stroke-width="2.6"/>
-      <!-- Cuerpo con camiseta de rayas y palmas pegadas al cristal invisible -->
-      <rect x="110" y="104" width="40" height="44" rx="4" fill="#FFFFFF"/>
-      <line x1="110" y1="116" x2="150" y2="116" stroke-width="2.2"/>
-      <line x1="110" y1="128" x2="150" y2="128" stroke-width="2.2"/>
-      <line x1="110" y1="140" x2="150" y2="140" stroke-width="2.2"/>
-      <path d="M 110 116 L 74 106 M 74 94 V 118 M 150 116 L 186 106 M 186 94 V 118" />
-      <path d="M 120 148 V 172 M 140 148 V 172" />
+      <rect x="64" y="30" width="132" height="146" rx="4" stroke="#0066CC" stroke-width="3" stroke-dasharray="7 6"/>
+      <g transform="translate(124,122) rotate(0) scale(0.86,0.86)"><line x1="32.0" y1="6.0" x2="76.0" y2="-12.0" stroke="#141414" stroke-width="4.0"/><circle cx="76.0" cy="-12.0" r="4.6" fill="#141414"/><line x1="76.0" y1="-12.0" x2="83.5" y2="-20.4" stroke="#141414" stroke-width="3.5"/><line x1="76.0" y1="-12.0" x2="87.2" y2="-11.3" stroke="#141414" stroke-width="3.5"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><ellipse cx="8" cy="-32" rx="22" ry="7" fill="#0066CC" stroke="#141414" stroke-width="2.8" transform="rotate(-8 8 -32)"/><line x1="8" y1="-42" x2="10" y2="-38" stroke="#141414" stroke-width="2.8"/><line x1="-18.0" y1="22.0" x2="-62.0" y2="-6.0" stroke="#141414" stroke-width="4.0"/><circle cx="-62.0" cy="-6.0" r="4.6" fill="#141414"/><line x1="-62.0" y1="-6.0" x2="-73.2" y2="-7.3" stroke="#141414" stroke-width="3.5"/><line x1="-62.0" y1="-6.0" x2="-67.9" y2="-15.6" stroke="#141414" stroke-width="3.5"/></g>
     
   </g>
 </svg>

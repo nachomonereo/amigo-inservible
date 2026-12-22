@@ -1,35 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <!-- Regalo ignorado a la izquierda -->
-      <g transform="translate(56,152) rotate(-6)">
-      <path d="M -15.0 -7.0 H 15.0 V 15.0 H -15.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-17.0" y="-15.0" width="34.0" height="8.0" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
-      <line x1="-15.0" y1="2.0" x2="15.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -15.0 C -9.5 -23.0, -10.9 -13.0, 0 -15.0 C 10.9 -13.0, 9.5 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <g transform="translate(44,148) rotate(-8)">
+      <rect x="-13.0" y="-6.0" width="26.0" height="19.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-15.0" y="-13.0" width="30.0" height="7.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-11.0" x2="0" y2="11.0" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-11.0" y1="2.0" x2="11.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -13.0 C -8.4 -20.0, -9.7 -11.0, 0 -13.0 C 9.7 -11.0, 8.4 -20.0, 0 -13.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <!-- Personaje con venda en los ojos caminando hacia el cactus -->
-      <g transform="translate(118,92) rotate(0)">
-      <circle cx="0" cy="0" r="20" fill="#FFFFFF"/>
-      <circle cx="-7" cy="-3" r="2.3" fill="#0066CC" stroke="none"/><circle cx="8" cy="-3" r="2.3" fill="#0066CC" stroke="none"/><path d="M -4 3 Q 1 6 6 3" stroke-width="2.5"/>
-    </g>
-      <rect x="97" y="84" width="42" height="10" rx="3" fill="#FFFFFF"/>
-      <path d="M 97 89 L 82 82 M 97 91 L 84 98" stroke-width="2.6"/>
-      <path d="M 118 112 V 154 L 106 176 M 118 154 L 132 176 M 118 122 L 154 114 M 118 130 L 154 126" />
-      <!-- Cactus en maceta a la derecha -->
-      <polygon points="178,142 214,142 208,176 184,176" fill="#FFFFFF"/>
-      <path d="M 188 142 V 82 C 188 70 204 70 204 82 V 142" fill="#FFFFFF"/>
-      <path d="M 188 112 H 174 V 94 M 204 104 H 218 V 86" />
-      <path d="M 183 84 L 179 81 M 208 78 L 213 75 M 196 70 L 196 64" stroke-width="2"/>
+      <g transform="translate(114,124) rotate(0) scale(0.88,0.88)"><line x1="26.0" y1="8.0" x2="60.0" y2="10.0" stroke="#141414" stroke-width="4.0"/><circle cx="60.0" cy="10.0" r="4.6" fill="#141414"/><line x1="60.0" y1="10.0" x2="70.4" y2="5.7" stroke="#141414" stroke-width="3.5"/><line x1="60.0" y1="10.0" x2="69.8" y2="15.5" stroke="#141414" stroke-width="3.5"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><rect x="-14" y="-19" width="66" height="11" rx="3" fill="#0066CC" stroke="#141414" stroke-width="2.6"/><path d="M -14 -14 L -28 -20 M -14 -12 L -26 -4" stroke="#0066CC" stroke-width="2.8"/><line x1="-6.0" y1="20.0" x2="56.0" y2="-4.0" stroke="#141414" stroke-width="4.0"/><circle cx="56.0" cy="-4.0" r="4.6" fill="#141414"/><line x1="56.0" y1="-4.0" x2="63.6" y2="-12.2" stroke="#141414" stroke-width="3.5"/><line x1="56.0" y1="-4.0" x2="67.2" y2="-3.1" stroke="#141414" stroke-width="3.5"/></g>
+      <polygon points="184,144 216,144 210,176 190,176" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <path d="M 194 144 V 84 C 194 74 206 74 206 84 V 144" fill="#0066CC" stroke="#141414" stroke-width="3"/>
+      <path d="M 194 114 H 180 V 96 M 206 106 H 220 V 88" stroke="#0066CC" stroke-width="4"/>
     
   </g>
 </svg>

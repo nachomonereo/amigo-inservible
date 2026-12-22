@@ -1,28 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <line x1="189.4" y1="100.4" x2="203.3" y2="102.3" stroke-width="2.3"/><line x1="177.3" y1="128.9" x2="188.3" y2="137.6" stroke-width="2.3"/><line x1="152.5" y1="147.6" x2="157.7" y2="160.6" stroke-width="2.3"/><line x1="121.6" y1="151.4" x2="119.7" y2="165.3" stroke-width="2.3"/><line x1="93.1" y1="139.3" x2="84.4" y2="150.3" stroke-width="2.3"/><line x1="74.4" y1="114.5" x2="61.4" y2="119.7" stroke-width="2.3"/><line x1="70.6" y1="83.6" x2="56.7" y2="81.7" stroke-width="2.3"/><line x1="82.7" y1="55.1" x2="71.7" y2="46.4" stroke-width="2.3"/><line x1="107.5" y1="36.4" x2="102.3" y2="23.4" stroke-width="2.3"/><line x1="138.4" y1="32.6" x2="140.3" y2="18.7" stroke-width="2.3"/><line x1="166.9" y1="44.7" x2="175.6" y2="33.7" stroke-width="2.3"/><line x1="185.6" y1="69.5" x2="198.6" y2="64.3" stroke-width="2.3"/>
-      <!-- Mano vertical abierta estilo Ace of Pentacles -->
-      <path d="M 104 152 V 82 C 104 74 114 74 114 82 V 104
-               V 64 C 114 56 125 56 125 64 V 102
-               V 58 C 125 50 136 50 136 58 V 102
-               V 68 C 136 60 147 60 147 68 V 114
-               C 155 102 166 106 161 118 C 154 134 148 144 144 152 Z" fill="#FFFFFF"/>
-      <path d="M 116 122 Q 130 117 141 126" stroke-width="2.1"/>
-      <g transform="translate(124,152) rotate(0)">
-      <rect x="-22.0" y="0" width="44.0" height="6" rx="2" fill="#FFFFFF"/>
-      <line x1="-18.0" y1="6" x2="-19.0" y2="19" stroke-width="2.2"/><line x1="-12.0" y1="6" x2="-13.0" y2="19" stroke-width="2.2"/><line x1="-6.0" y1="6" x2="-7.0" y2="19" stroke-width="2.2"/><line x1="0.0" y1="6" x2="-1.0" y2="19" stroke-width="2.2"/><line x1="6.0" y1="6" x2="5.0" y2="19" stroke-width="2.2"/><line x1="12.0" y1="6" x2="11.0" y2="19" stroke-width="2.2"/><line x1="18.0" y1="6" x2="17.0" y2="19" stroke-width="2.2"/>
-    </g>
-      <!-- Símbolo prohibido pequeño en la palma -->
-      <circle cx="126" cy="133" r="10" fill="#FFFFFF" stroke-width="2.4"/>
-      <line x1="119" y1="140" x2="133" y2="126" stroke-width="2.4"/>
+      <g transform="translate(88,122) rotate(0) scale(0.95,0.95)"><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><line x1="-8.0" y1="28.0" x2="68.0" y2="4.0" stroke="#141414" stroke-width="4.0"/><circle cx="68.0" cy="4.0" r="4.6" fill="#141414"/><line x1="68.0" y1="4.0" x2="76.2" y2="-3.7" stroke="#141414" stroke-width="3.5"/><line x1="68.0" y1="4.0" x2="79.1" y2="5.7" stroke="#141414" stroke-width="3.5"/></g>
+      <line x1="225.1" y1="104.7" x2="234.9" y2="106.8" stroke="#0066CC" stroke-width="2.3"/><line x1="209.9" y1="129.1" x2="216.0" y2="137.0" stroke="#0066CC" stroke-width="2.3"/><line x1="182.5" y1="138.0" x2="182.2" y2="148.0" stroke="#0066CC" stroke-width="2.3"/><line x1="155.9" y1="127.2" x2="149.2" y2="134.6" stroke="#0066CC" stroke-width="2.3"/><line x1="142.4" y1="101.8" x2="132.5" y2="103.2" stroke="#0066CC" stroke-width="2.3"/><line x1="148.4" y1="73.7" x2="139.9" y2="68.4" stroke="#0066CC" stroke-width="2.3"/><line x1="171.0" y1="56.1" x2="167.9" y2="46.5" stroke="#0066CC" stroke-width="2.3"/><line x1="199.7" y1="57.1" x2="203.5" y2="47.8" stroke="#0066CC" stroke-width="2.3"/><line x1="221.1" y1="76.3" x2="229.9" y2="71.6" stroke="#0066CC" stroke-width="2.3"/>
+      <path d="M 164 134 V 84 C 164 78 172 78 172 84 V 100
+               V 70 C 172 64 181 64 181 70 V 98
+               V 66 C 181 60 190 60 190 66 V 98
+               V 74 C 190 68 198 68 198 74 V 108
+               C 205 98 214 102 209 112 C 203 124 198 130 195 134 Z"
+            fill="#0066CC" stroke="#141414" stroke-width="3.2"/>
     
   </g>
 </svg>

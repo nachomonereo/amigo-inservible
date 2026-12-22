@@ -2,8 +2,8 @@
 
 Juego de cartas para intercambiar **regalos envueltos** en fiestas, cenas y reuniones, diseñado con estética **ultra-minimalista dibujada a mano** (inspirada en *Ok Tarot* + *Dirty Barn* + el humor de *Muffin Time*) con separación limpia de las 3 tintas sobre **fondo blanco puro (`#FFFFFF`)**:
 
-- 🔵 **Azul Copic `FB2` (`#0066CC`)** — **Exclusivo de las caras delanteras**: marco dibujado a mano, línea divisoria y las **54 ilustraciones minimalistas independientes** (`.svg`).
-- ⚫ **Negro Clásico (`#141414`)** — **Todo el texto de las cartas**: títulos grandes de alta legibilidad (`Rubik Black` / `Shantell Sans`), reglas claras, etiqueta `⚡ EN CUALQUIER MOMENTO` e icono de esquina `💩 8+`.
+- 🔵 **Azul Copic `FB2` (`#0066CC`)** — **Único color en las caras delanteras**: marco dibujado a mano, línea divisoria y los regalos/objetos con los que interactúa el personaje **Flork** en las **54 ilustraciones minimalistas independientes** (`.svg`).
+- ⚫ **Negro Clásico (`#141414`)** — **Trazo a mano del personaje Flork + todo el texto de las cartas**: títulos grandes de alta legibilidad (`Rubik Black` / `Shantell Sans`), reglas claras, etiqueta `⚡ EN CUALQUIER MOMENTO` e icono de esquina `💩 8+`.
 - 🟠 **Naranja Copic `YR68` (`#F37021`)** — **Exclusivo de la contraportada gigante**: **`RE-GA-LO-IN-SER-VI-BLE`** a toda carta de borde a borde con margen blanco de seguridad para impresión a doble cara.
 
 ---

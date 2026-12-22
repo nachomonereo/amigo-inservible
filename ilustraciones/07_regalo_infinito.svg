@@ -1,27 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <path d="M 130 104 C 98 60, 40 62, 40 104 C 40 146, 98 148, 130 104
-               C 162 60, 220 62, 220 104 C 220 146, 162 148, 130 104 Z" stroke-width="4"/>
-      <!-- Flechas de circuito infinito -->
-      <path d="M 74 68 L 86 73 L 77 83 M 186 138 L 174 133 L 183 123" stroke-width="2.6"/>
-      <!-- Regalo patata caliente humeando -->
-      <g transform="translate(130,102) rotate(-10)">
-      <path d="M -17.0 -8.0 H 17.0 V 16.0 H -17.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-19.0" y="-16.0" width="38.0" height="8.0" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-16.0" x2="0" y2="16.0" stroke-width="2.8"/>
-      <line x1="-17.0" y1="2.0" x2="17.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -16.0 C -10.6 -24.3, -12.2 -14.0, 0 -16.0 C 12.2 -14.0, 10.6 -24.3, 0 -16.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <path d="M 130 98 C 104 64, 58 66, 58 98 C 58 130, 104 132, 130 98
+               C 156 64, 202 66, 202 98 C 202 130, 156 132, 130 98 Z" stroke="#0066CC" stroke-width="3" stroke-dasharray="6 5"/>
+      <g transform="translate(52,138) rotate(0) scale(0.62,0.62)"><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-11" r="4.6" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/><circle cx="11" cy="-11" r="1.6" fill="#141414"/><circle cx="40" cy="-14" r="4.6" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/><circle cx="40" cy="-14" r="1.6" fill="#141414"/><path d="M -18 -14 C -24 -6 -14 -4 -18 -14 Z" fill="#0066CC" stroke="#0066CC" stroke-width="1.5"/><line x1="-8.0" y1="18.0" x2="48.0" y2="-14.0" stroke="#141414" stroke-width="4.0"/><circle cx="48.0" cy="-14.0" r="4.6" fill="#141414"/><line x1="48.0" y1="-14.0" x2="54.3" y2="-23.3" stroke="#141414" stroke-width="3.5"/><line x1="48.0" y1="-14.0" x2="59.2" y2="-14.7" stroke="#141414" stroke-width="3.5"/></g>
+      <g transform="translate(208,138) rotate(0) scale(-0.62,0.62)"><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-11" r="4.6" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/><circle cx="11" cy="-11" r="1.6" fill="#141414"/><circle cx="40" cy="-14" r="4.6" fill="#FFFFFF" stroke="#141414" stroke-width="2.6"/><circle cx="40" cy="-14" r="1.6" fill="#141414"/><path d="M -18 -14 C -24 -6 -14 -4 -18 -14 Z" fill="#0066CC" stroke="#0066CC" stroke-width="1.5"/><line x1="-8.0" y1="18.0" x2="48.0" y2="-14.0" stroke="#141414" stroke-width="4.0"/><circle cx="48.0" cy="-14.0" r="4.6" fill="#141414"/><line x1="48.0" y1="-14.0" x2="54.3" y2="-23.3" stroke="#141414" stroke-width="3.5"/><line x1="48.0" y1="-14.0" x2="59.2" y2="-14.7" stroke="#141414" stroke-width="3.5"/></g>
+      <g transform="translate(130,96) rotate(-10)">
+      <rect x="-14.0" y="-6.5" width="28.0" height="20.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-16.0" y="-13.5" width="32.0" height="7.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-11.5" x2="0" y2="11.5" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-12.0" y1="2.0" x2="12.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -13.5 C -9.0 -20.5, -10.3 -11.5, 0 -13.5 C 10.3 -11.5, 9.0 -20.5, 0 -13.5 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <path d="M 118 58 Q 112 46 122 36 M 132 54 Q 128 40 138 30 M 145 60 Q 152 48 144 38" stroke-width="2.3"/>
+      <path d="M 122 58 Q 118 46 126 38 M 138 56 Q 134 44 142 36" stroke="#0066CC" stroke-width="2.3"/>
     
   </g>
 </svg>

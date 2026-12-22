@@ -1,31 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(130,82) rotate(0)">
-      <circle cx="0" cy="0" r="22" fill="#FFFFFF"/>
-      <rect x="-15" y="-8" width="13" height="8" rx="2" fill="#0066CC"/><rect x="2" y="-8" width="13" height="8" rx="2" fill="#0066CC"/><line x1="-2" y1="-5" x2="2" y2="-5" stroke-width="2.4"/><path d="M -5 6 Q 1 10 7 5" stroke-width="2.4"/>
+      <g transform="translate(122,124) rotate(0) scale(0.9,0.9)"><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><polygon points="-6,-27 -2,-46 10,-34 22,-48 30,-28" fill="#0066CC" stroke="#141414" stroke-width="3"/><line x1="-8.0" y1="24.0" x2="42.0" y2="12.0" stroke="#141414" stroke-width="4.0"/><circle cx="42.0" cy="12.0" r="4.6" fill="#141414"/><line x1="42.0" y1="12.0" x2="50.7" y2="4.8" stroke="#141414" stroke-width="3.5"/><line x1="42.0" y1="12.0" x2="53.0" y2="14.4" stroke="#141414" stroke-width="3.5"/></g>
+      <g transform="translate(168,134) rotate(6)">
+      <rect x="-16.0" y="-7.5" width="32.0" height="22.5" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-18.0" y="-15.0" width="36.0" height="7.5" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-13.0" x2="0" y2="13.0" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-14.0" y1="2.0" x2="14.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -15.0 C -10.1 -22.8, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -22.8, 0 -15.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <path d="M 104 172 V 118 C 104 104 156 104 156 118 V 172" fill="#FFFFFF"/>
-      <g transform="translate(130,144) rotate(0)">
-      <path d="M -16.0 -7.0 H 16.0 V 15.0 H -16.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-18.0" y="-15.0" width="36.0" height="8.0" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
-      <line x1="-16.0" y1="2.0" x2="16.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -15.0 C -10.1 -23.0, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
-    </g>
-      <!-- Corazones y flores lanzados desde ambos lados -->
-      <path d="M 58 76 C 46 64 52 50 58 60 C 64 50 70 64 58 76 Z" fill="#FFFFFF" stroke-width="2.5"/>
-      <path d="M 202 82 C 190 70 196 56 202 66 C 208 56 214 70 202 82 Z" fill="#FFFFFF" stroke-width="2.5"/>
-      <path d="M 64 134 C 52 122 58 108 64 118 C 70 108 76 122 64 134 Z" fill="#FFFFFF" stroke-width="2.5"/>
-      <path d="M 194 119 Q 194 128 203 128 Q 194 128 194 137 Q 194 128 185 128 Q 194 128 194 119 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <path d="M 56 76 C 44 64 50 50 56 60 C 62 50 68 64 56 76 Z" fill="#0066CC"/>
+      <path d="M 204 76 C 192 64 198 50 204 60 C 210 50 216 64 204 76 Z" fill="#0066CC"/>
+      <path d="M 54 130 C 42 118 48 104 54 114 C 60 104 66 118 54 130 Z" fill="#0066CC"/>
     
   </g>
 </svg>

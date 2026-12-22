@@ -1,37 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
   <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
     
-      <!-- Dos regalos asomando a izquierda y derecha detrás de la espalda -->
-      <g transform="translate(74,130) rotate(-16)">
-      <path d="M -16.0 -7.0 H 16.0 V 15.0 H -16.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-18.0" y="-15.0" width="36.0" height="8.0" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
-      <line x1="-16.0" y1="2.0" x2="16.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -15.0 C -10.1 -23.0, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <g transform="translate(58,134) rotate(-16)">
+      <rect x="-15.0" y="-7.0" width="30.0" height="21.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-17.0" y="-14.0" width="34.0" height="7.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-12.0" x2="0" y2="12.0" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-13.0" y1="2.0" x2="13.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -14.0 C -9.5 -21.3, -10.9 -12.0, 0 -14.0 C 10.9 -12.0, 9.5 -21.3, 0 -14.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <g transform="translate(186,130) rotate(16)">
-      <path d="M -16.0 -7.0 H 16.0 V 15.0 H -16.0 Z" fill="#FFFFFF"/>
-      
-      <rect x="-18.0" y="-15.0" width="36.0" height="8.0" rx="2" fill="#FFFFFF"/>
-      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
-      <line x1="-16.0" y1="2.0" x2="16.0" y2="2.0" stroke-width="2.5"/>
-      <path d="M 0 -15.0 C -10.1 -23.0, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+      <g transform="translate(196,134) rotate(16)">
+      <rect x="-15.0" y="-7.0" width="30.0" height="21.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <rect x="-17.0" y="-14.0" width="34.0" height="7.0" rx="2" fill="#0066CC" stroke="#0066CC" stroke-width="3.2"/>
+      <line x1="0" y1="-12.0" x2="0" y2="12.0" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="-13.0" y1="2.0" x2="13.0" y2="2.0" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M 0 -14.0 C -9.5 -21.3, -10.9 -12.0, 0 -14.0 C 10.9 -12.0, 9.5 -21.3, 0 -14.0 Z"
+            fill="#FFFFFF" stroke="#0066CC" stroke-width="2.8"/>
     </g>
-      <path d="M 98 172 V 114 C 98 98 162 98 162 114 V 172" fill="#FFFFFF"/>
-      <g transform="translate(130,76) rotate(0)">
-      <circle cx="0" cy="0" r="22" fill="#FFFFFF"/>
-      <path d="M -12 -8 L -4 -4 M 12 -8 L 4 -4" stroke-width="2.6"/><circle cx="-7" cy="-2" r="2.2" fill="#0066CC" stroke="none"/><circle cx="7" cy="-2" r="2.2" fill="#0066CC" stroke="none"/><path d="M -7 5 Q 0 12 8 4" stroke-width="2.5"/>
-    </g>
-      <text x="58" y="96" fill="#0066CC" stroke="none" font-family="Shantell Sans, sans-serif" font-size="24" font-weight="800">?</text>
-      <text x="190" y="96" fill="#0066CC" stroke="none" font-family="Shantell Sans, sans-serif" font-size="24" font-weight="800">?</text>
+      <g transform="translate(124,124) rotate(0) scale(0.92,0.92)"><line x1="28.0" y1="16.0" x2="62.0" y2="14.0" stroke="#141414" stroke-width="4.0"/><circle cx="62.0" cy="14.0" r="4.6" fill="#141414"/><line x1="62.0" y1="14.0" x2="71.8" y2="8.5" stroke="#141414" stroke-width="3.5"/><line x1="62.0" y1="14.0" x2="72.4" y2="18.3" stroke="#141414" stroke-width="3.5"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 4 -17 L 17 -12 M 47 -20 L 34 -14" stroke="#141414" stroke-width="3.2"/><circle cx="12" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><line x1="-18.0" y1="22.0" x2="-56.0" y2="16.0" stroke="#141414" stroke-width="4.0"/><circle cx="-56.0" cy="16.0" r="4.6" fill="#141414"/><line x1="-56.0" y1="16.0" x2="-66.8" y2="19.3" stroke="#141414" stroke-width="3.5"/><line x1="-56.0" y1="16.0" x2="-65.2" y2="9.6" stroke="#141414" stroke-width="3.5"/></g>
+      <text x="48" y="98" fill="#0066CC" font-family="Shantell Sans, sans-serif" font-size="24" font-weight="800">?</text>
+      <text x="196" y="98" fill="#0066CC" font-family="Shantell Sans, sans-serif" font-size="24" font-weight="800">?</text>
     
   </g>
 </svg>

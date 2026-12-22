@@ -92,8 +92,17 @@
   /* ---------- CARA DELANTERA (SOLO AZUL FB2 + TEXTO EN NEGRO SOBRE BLANCO) ---------- */
   function buildCardFrontHTML(card, options) {
     const opts = options || {};
-    const titleLen = (card.title || "").length;
-    const titleSizeClass = titleLen <= 13 ? "short-title" : titleLen >= 19 ? "long-title" : "";
+    const titleStr = (card.title || "").trim();
+    const titleLen = titleStr.length;
+    const maxWordLen = Math.max(...titleStr.split(/\s+/).map((w) => w.length));
+    const titleSizeClass =
+      maxWordLen >= 13
+        ? "single-long-word"
+        : titleLen <= 13
+        ? "short-title"
+        : titleLen >= 19
+        ? "long-title"
+        : "";
     const isDenseRule = (card.rule || "").length > 102;
     const baseOpacity = typeof card.baseOpacity === "number" ? card.baseOpacity / 100 : 1;
     const showPoop = typeof opts.forcePoop === "boolean" ? opts.forcePoop : Boolean(card.poop_plus);
