@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
 """
-Exportador automatizado de PDFs A4 a doble cara (escala 1:1 vectorial) y capturas
-de verificación visual mediante Google Chrome Headless + servidor HTTP local efímero.
+Exportador automatizado de:
+- Amigo_Inservible_Reglas_A4.pdf (Manual ilustrado estilo Muffin Time, 2 páginas A4 = 1 hoja doble cara)
+- Amigo_Inservible_72_Cartas_A4_DobleCara.pdf (16 páginas A4: Caras Azul FB2+Negro + Contraportada Gigante Naranja YR68)
+- Amigo_Inservible_Caras_y_1_Contracarta.pdf (9 páginas A4)
+- Amigo_Inservible_Modo_Calco_Para_Dibujar_A_Mano.pdf (16 páginas A4 al 18% de opacidad)
 """
 import functools
 import http.server
@@ -39,6 +42,7 @@ def main():
     profile_dir = tmp_dir / "profile"
 
     jobs = [
+        ("Amigo_Inservible_Reglas_A4.pdf", f"{base_url}?printrules=1"),
         ("Amigo_Inservible_72_Cartas_A4_DobleCara.pdf", f"{base_url}?printview=1"),
         ("Amigo_Inservible_Caras_y_1_Contracarta.pdf", f"{base_url}?printview=1&duplex=singleback"),
         ("Amigo_Inservible_Modo_Calco_Para_Dibujar_A_Mano.pdf", f"{base_url}?printview=1&artmode=trace"),
@@ -53,7 +57,7 @@ def main():
                 "--disable-gpu",
                 f"--user-data-dir={profile_dir}",
                 "--no-pdf-header-footer",
-                "--virtual-time-budget=3000",
+                "--virtual-time-budget=3500",
                 f"--print-to-pdf={tmp_pdf}",
                 url,
             ]
@@ -61,27 +65,6 @@ def main():
             dest = OUT_DIR / filename
             shutil.copy2(tmp_pdf, dest)
             print(f"PDF generado: {dest.name} ({dest.stat().st_size // 1024} KB)")
-
-        # Capturas PNG para inspección visual de calidad
-        screenshots = [
-            ("preview_galeria.png", f"{base_url}", "1440,1050"),
-            ("preview_pliego_a4.png", f"{base_url}?printview=1", "1100,1550"),
-        ]
-        for sname, url, win_size in screenshots:
-            tmp_png = SCRATCH_DIR / sname
-            cmd = [
-                CHROME,
-                "--headless=new",
-                "--disable-gpu",
-                "--hide-scrollbars",
-                f"--user-data-dir={profile_dir}",
-                f"--window-size={win_size}",
-                "--virtual-time-budget=3000",
-                f"--screenshot={tmp_png}",
-                url,
-            ]
-            subprocess.run(cmd, check=True, capture_output=True)
-            print(f"Captura generada: {tmp_png} ({tmp_png.stat().st_size // 1024} KB)")
     finally:
         httpd.shutdown()
         shutil.rmtree(tmp_dir, ignore_errors=True)

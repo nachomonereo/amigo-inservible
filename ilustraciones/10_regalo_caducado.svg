@@ -1,6 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
-  <!-- REGALO CADUCADO | Dibujo minimalista independiente sobre blanco -->
-  <g id="dibujo">
-    <path d="M 96 158 L 184 158 M 108 158 L 114 108 H 166 L 172 158" fill="none" stroke="#141414" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M 140 108 V 68" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><rect x="124" y="34" width="32" height="44" rx="4" transform="rotate(-10 140 56)" fill="#0066CC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
+  <defs>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <line x1="157.6" y1="43.1" x2="169.4" y2="41.1" stroke-width="2.3"/><line x1="151.0" y1="66.5" x2="160.0" y2="74.5" stroke-width="2.3"/><line x1="128.6" y1="76.0" x2="128.0" y2="88.0" stroke-width="2.3"/><line x1="107.3" y1="64.3" x2="97.5" y2="71.3" stroke-width="2.3"/><line x1="103.0" y1="40.4" x2="91.5" y2="37.2" stroke-width="2.3"/><line x1="119.1" y1="22.2" x2="114.5" y2="11.1" stroke-width="2.3"/><line x1="143.4" y1="23.4" x2="149.1" y2="12.9" stroke-width="2.3"/>
+      <!-- Carta rescatada arriba -->
+      <g transform="translate(130,48) rotate(-8)">
+        <rect x="-18" y="-24" width="36" height="48" rx="4" fill="#FFFFFF"/>
+        <path d="M 0 -8 Q 0 0 8 0 Q 0 0 0 8 Q 0 0 -8 0 Q 0 0 0 -8 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      </g>
+      <!-- Brazo emergiendo del cubo -->
+      <path d="M 118 114 V 74 C 118 66 140 66 140 74 V 114" fill="#FFFFFF"/>
+      <!-- Cubo de basura estriado + tapa volando -->
+      <polygon points="88,112 172,112 162,176 98,176" fill="#FFFFFF"/>
+      <rect x="82" y="104" width="96" height="10" rx="3" fill="#FFFFFF"/>
+      <line x1="110" y1="122" x2="113" y2="166" stroke-width="2.3"/>
+      <line x1="130" y1="122" x2="130" y2="166" stroke-width="2.3"/>
+      <line x1="150" y1="122" x2="147" y2="166" stroke-width="2.3"/>
+      <!-- Ondas de olor cómicas -->
+      <path d="M 72 86 Q 66 76 74 66 M 188 88 Q 194 78 186 68" stroke-width="2.1"/>
+    
   </g>
 </svg>

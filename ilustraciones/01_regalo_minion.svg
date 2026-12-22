@@ -1,6 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
-  <!-- REGALO MÍNION | Dibujo minimalista independiente sobre blanco -->
-  <g id="dibujo">
-    <g transform="translate(118,108)"><path d="M 10 72 L 18 22 C 6 32, -8 24, -10 8 C -12 -14, 8 -38, 26 -30 C 34 -26, 38 -14, 36 -4 L 44 -42 C 46 -50, 56 -50, 55 -40 L 49 -6 L 56 -40 C 58 -48, 68 -47, 66 -38 L 60 -5 L 67 -34 C 69 -42, 78 -40, 76 -31 L 68 8 L 74 72" fill="#FFFFFF" stroke="#F37021" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(-16,-6) rotate(-14) scale(0.62)"><path d="M -22 -14 C -8 -15, 10 -15, 22 -13 C 23 0, 23 14, 21 24 C 6 25, -9 25, -21 23 C -23 10, -23 -2, -22 -14 Z" fill="#FFFFFF" stroke="#F37021" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0 -14 V 24 M -22 4 H 22" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/><path d="M 0 -14 C -14 -28, -20 -15, 0 -14 C 20 -15, 14 -28, 0 -14 Z" fill="none" stroke="#141414" stroke-width="3.2" stroke-linejoin="round"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
+  <defs>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <line x1="171.3" y1="89.2" x2="181.9" y2="92.0" stroke-width="2.3"/><line x1="162.0" y1="101.3" x2="167.5" y2="110.8" stroke-width="2.3"/><line x1="146.8" y1="103.3" x2="144.0" y2="113.9" stroke-width="2.3"/><line x1="134.7" y1="94.0" x2="125.2" y2="99.5" stroke-width="2.3"/><line x1="132.7" y1="78.8" x2="122.1" y2="76.0" stroke-width="2.3"/><line x1="142.0" y1="66.7" x2="136.5" y2="57.2" stroke-width="2.3"/><line x1="157.2" y1="64.7" x2="160.0" y2="54.1" stroke-width="2.3"/><line x1="169.3" y1="74.0" x2="178.8" y2="68.5" stroke-width="2.3"/>
+      <!-- Mano estilo Ok Tarot haciendo pinza -->
+      <path d="M 38 148 C 48 116, 68 84, 96 76 C 114 71, 134 74, 139 81 C 141 86, 128 92, 112 93
+               C 118 99, 132 98, 137 104 C 138 110, 118 112, 102 111
+               C 96 119, 98 134, 88 146 Z" fill="#FFFFFF"/>
+      <!-- Dedos plegados detrás -->
+      <path d="M 96 112 C 110 115, 114 124, 98 126 C 109 129, 110 137, 94 138" fill="#FFFFFF"/>
+      <g transform="translate(46,144) rotate(28)">
+      <rect x="-19.0" y="0" width="38.0" height="6" rx="2" fill="#FFFFFF"/>
+      <line x1="-15.0" y1="6" x2="-16.0" y2="19" stroke-width="2.2"/><line x1="-9.0" y1="6" x2="-10.0" y2="19" stroke-width="2.2"/><line x1="-3.0" y1="6" x2="-4.0" y2="19" stroke-width="2.2"/><line x1="3.0" y1="6" x2="2.0" y2="19" stroke-width="2.2"/><line x1="9.0" y1="6" x2="8.0" y2="19" stroke-width="2.2"/><line x1="15.0" y1="6" x2="14.0" y2="19" stroke-width="2.2"/>
+    </g>
+      <!-- Regalo microscópico cómico + lupa/flecha -->
+      <g transform="translate(152,85) rotate(-8)">
+      <path d="M -4.5 2.0 H 4.5 V 6.0 H -4.5 Z" fill="#FFFFFF"/>
+      
+      <rect x="-6.5" y="-6.0" width="13.0" height="8.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-6.0" x2="0" y2="6.0" stroke-width="2.8"/>
+      <line x1="-4.5" y1="2.0" x2="4.5" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -6.0 C -9.0 -14.0, -10.3 -4.0, 0 -6.0 C 10.3 -4.0, 9.0 -14.0, 0 -6.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <path d="M 192 54 Q 178 58 168 68" stroke-width="2.1"/>
+      <path d="M 174 69 L 167 69 L 168 62" stroke-width="2.1"/>
+      <text x="195" y="53" fill="#0066CC" stroke="none" font-family="Rubik, sans-serif" font-size="11" font-weight="800">MINI</text>
+    
   </g>
 </svg>

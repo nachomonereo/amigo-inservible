@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
-  <!-- Icono minimalista hecho a mano para cartas de +8 jugadores -->
-  <path d="M22 7 C20 11, 27 12, 25 16 H17 C13 16, 13 22, 16 22 H28 C32 22, 32 28, 28 28 H13 C8 28, 8 36, 15 36 H29 C36 36, 36 28, 31 28"
-        fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="18.5" cy="31.5" r="1.4" fill="#141414"/>
-  <circle cx="25.5" cy="31.5" r="1.4" fill="#141414"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M33 9 C30 15 39 16 37 22 C45 22 48 29 43 34 C52 35 55 46 46 51 C38 54 24 54 17 51 C9 46 12 35 21 34 C16 29 19 22 28 22 C26 16 32 13 33 9 Z"
+        fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="26" cy="39" r="2.6" fill="#141414"/>
+  <circle cx="38" cy="39" r="2.6" fill="#141414"/>
+  <path d="M28 45 Q32 48 36 45" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/>
 </svg>

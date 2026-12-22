@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
-  <!-- REGALO ____________ | Dibujo minimalista independiente sobre blanco -->
-  <g id="dibujo">
-    <path d="M 28 42 V 24 H 46 M 234 24 H 252 V 42 M 28 148 V 166 H 46 M 234 166 H 252 V 148" fill="none" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
+  <g stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M 32 42 V 26 H 48 M 212 26 H 228 V 42 M 32 158 V 174 H 48 M 212 174 H 228 V 158" stroke-width="1.8" opacity="0.38"/>
+    
   </g>
 </svg>

@@ -1,6 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
-  <!-- REGALO SIESTA | Dibujo minimalista independiente sobre blanco -->
-  <g id="dibujo">
-    <path d="M 184 106 L 214 44 H 232 L 204 108 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.2" stroke-linejoin="round"/><path d="M 142 112 H 206 M 176 112 V 146 M 148 156 Q 176 142 204 156" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round"/><circle cx="182" cy="80" r="13" fill="#FFFFFF" stroke="#141414" stroke-width="3.2"/><circle cx="179" cy="78" r="1.6" fill="#141414"/><circle cx="186" cy="79" r="1.6" fill="#141414"/><path d="M 178 83 Q 182 87 186 83" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round"/><path d="M 168 88 C 126 100, 84 128, 48 148 C 44 152, 54 156, 66 152 C 106 134, 144 112, 184 104" fill="#FFFFFF" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
+  <defs>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <!-- Respaldo y silla de oficina con ruedas (estilo referencia favorita del usuario) -->
+      <path d="M 176 42 L 198 42 L 170 114 L 122 118" fill="#FFFFFF"/>
+      <line x1="154" y1="118" x2="154" y2="154" />
+      <path d="M 130 166 L 154 154 L 178 166 M 154 154 V 168" />
+      <circle cx="128" cy="170" r="3" fill="#FFFFFF"/>
+      <circle cx="154" cy="171" r="3" fill="#FFFFFF"/>
+      <circle cx="180" cy="170" r="3" fill="#FFFFFF"/>
+      <!-- Personaje estiradísimo súper relajado con regalo en la tripa -->
+      <g transform="translate(160,78) rotate(18)">
+      <circle cx="0" cy="0" r="15" fill="#FFFFFF"/>
+      <path d="M -11 -2 Q -7 2 -3 -2 M 3 -2 Q 7 2 11 -2" stroke-width="2.4"/><path d="M -3 6 Q 1 9 5 6" stroke-width="2.2"/>
+    </g>
+      <path d="M 148 88 C 114 98, 76 128, 42 156 C 36 160 44 168 54 164 C 92 142 126 120 158 108 Z" fill="#FFFFFF"/>
+      <g transform="translate(116,100) rotate(-20)">
+      <path d="M -11.0 -3.0 H 11.0 V 11.0 H -11.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-13.0" y="-11.0" width="26.0" height="8.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-11.0" x2="0" y2="11.0" stroke-width="2.8"/>
+      <line x1="-11.0" y1="2.0" x2="11.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -11.0 C -9.0 -19.0, -10.3 -9.0, 0 -11.0 C 10.3 -9.0, 9.0 -19.0, 0 -11.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <text x="116" y="48" fill="#0066CC" stroke="none" font-family="Shantell Sans, sans-serif" font-size="16" font-weight="800">z z z</text>
+    
   </g>
 </svg>

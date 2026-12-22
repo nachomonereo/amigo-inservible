@@ -1,6 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
-  <!-- REGALO BUMERÁN | Dibujo minimalista independiente sobre blanco -->
-  <g id="dibujo">
-    <path d="M 106 58 C 166 36, 214 70, 178 128 C 170 140, 156 132, 164 118 C 182 82, 152 62, 110 74 C 98 78, 96 62, 106 58 Z" fill="#0066CC" stroke="#141414" stroke-width="3.4"/><path d="M 74 128 C 52 92, 62 56, 92 52" fill="none" stroke="#F37021" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
+  <defs>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <!-- Trayectoria de retorno punteada -->
+      <path d="M 74 144 C 216 144, 224 44, 96 56" stroke-width="2.4" stroke-dasharray="6 6"/>
+      <path d="M 106 47 L 93 56 L 105 65" stroke-width="2.6"/>
+      <!-- Bumerán con cinta y lazo -->
+      <g transform="translate(154,96) rotate(22)">
+        <path d="M -42 -12 C -12 -34, 18 -34, 44 14 C 48 22, 36 28, 28 18 C 8 -10, -10 -10, -34 4 C -44 10, -50 -4, -42 -12 Z" fill="#FFFFFF"/>
+        <path d="M -4 -23 L 4 -9 M 8 -21 L 0 -8" stroke-width="2.3"/>
+        <path d="M 2 -23 C -12 -40 -20 -22 2 -23 C 22 -22 14 -40 2 -23 Z" fill="#FFFFFF" stroke-width="2.5"/>
+      </g>
+      <!-- Mano esperando atraparlo -->
+      <path d="M 46 164 C 54 142 72 134 86 140 C 90 145 78 152 72 152 C 82 156 84 166 68 170 Z" fill="#FFFFFF"/>
+    
   </g>
 </svg>

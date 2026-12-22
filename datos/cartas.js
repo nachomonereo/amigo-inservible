@@ -1,9 +1,8 @@
-// Base de datos editable — El Amigo Inservible (Edición Minimalista Letra Grande)
 window.AMIGO_INSERVIBLE_DATA = {
   "game": {
     "title": "EL AMIGO INSERVIBLE",
-    "tagline": "Edición minimalista a 3 tintas (YR68 · FB2 · Negro)",
-    "version": "2.0",
+    "tagline": "Minimalismo puro: Cartas en Azul FB2 + Texto en Negro + Contracarta Naranja YR68",
+    "version": "3.0",
     "palette": {
       "orange_yr68": "#F37021",
       "blue_fb2": "#0066CC",
@@ -24,9 +23,15 @@ window.AMIGO_INSERVIBLE_DATA = {
       ]
     },
     "back": {
-      "title_top": "REGALO",
-      "title_bottom": "INSERVIBLE",
-      "border_color": "#141414"
+      "lines": [
+        "RE-GA-",
+        "LO-IN-",
+        "SER-VI-",
+        "BLE"
+      ],
+      "color": "#F37021",
+      "bg": "#FFFFFF",
+      "style": "giant_orange_on_white"
     }
   },
   "categories": {
@@ -70,8 +75,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Cambia tu regalo por el regalo más pequeño que haya ahora mismo en la partida.",
       "quote": "Chiquitito pero sospechoso.",
-      "artwork": "ilustraciones/01_regalo_minion.png",
-      "sim_effect": "swap_trait"
+      "artwork": "ilustraciones/01_regalo_minion.svg",
+      "sim_effect": "swap_trait",
+      "is_instant": false
     },
     {
       "num": 2,
@@ -84,8 +90,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Mantén tu regalo sobre la cabeza hasta que te lo roben. Si se cae, pierdes tu próximo turno.",
       "quote": "Dignidad cero, equilibrio diez.",
-      "artwork": "ilustraciones/02_regalo_equilibrista.png",
-      "sim_effect": "curse"
+      "artwork": "ilustraciones/02_regalo_equilibrista.svg",
+      "sim_effect": "curse",
+      "is_instant": false
     },
     {
       "num": 3,
@@ -99,8 +106,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_extra_copies": 1,
       "rule": "Úsala como escudo instantáneo para cancelar la acción de otra carta (incluso otro «Va a ser que no»).",
       "quote": "Hoy no.",
-      "artwork": "ilustraciones/03_va_a_ser_que_no.png",
-      "sim_effect": "nope"
+      "artwork": "ilustraciones/03_va_a_ser_que_no.svg",
+      "sim_effect": "nope",
+      "is_instant": true
     },
     {
       "num": 4,
@@ -114,7 +122,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cambia tu regalo por el más grande y aparatoso de todos los regalos de la mesa.",
       "quote": "Seguro que es una caja vacía.",
       "artwork": "ilustraciones/04_regalo_gloton.svg",
-      "sim_effect": "swap_trait"
+      "sim_effect": "swap_trait",
+      "is_instant": false
     },
     {
       "num": 5,
@@ -128,7 +137,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Todos los regalos vuelven a una montaña en el centro y todos cogen uno en orden de edad.",
       "quote": "Vuelta a empezar.",
       "artwork": "ilustraciones/05_regalo_kilimanjaro.svg",
-      "sim_effect": "global_shuffle"
+      "sim_effect": "global_shuffle",
+      "is_instant": false
     },
     {
       "num": 6,
@@ -142,7 +152,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Mira en secreto el contenido de un regalo antes de decidir si te lo quedas. Nadie más puede verlo.",
       "quote": "Información privilegiada.",
       "artwork": "ilustraciones/06_regalo_espia.svg",
-      "sim_effect": "peek_steal"
+      "sim_effect": "peek_steal",
+      "is_instant": false
     },
     {
       "num": 7,
@@ -156,7 +167,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Este regalo queda marcado: debe intercambiarse obligatoriamente en cada turno hasta el final.",
       "quote": "Nadie se encariñe con él.",
       "artwork": "ilustraciones/07_regalo_infinito.svg",
-      "sim_effect": "hot_potato"
+      "sim_effect": "hot_potato",
+      "is_instant": false
     },
     {
       "num": 8,
@@ -170,7 +182,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cambia tu regalo por el regalo más redondo o cilíndrico que haya en la sala.",
       "quote": "Si rueda, vale.",
       "artwork": "ilustraciones/08_regalo_360.svg",
-      "sim_effect": "swap_trait"
+      "sim_effect": "swap_trait",
+      "is_instant": false
     },
     {
       "num": 9,
@@ -184,7 +197,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Rebobina dos turnos: los regalos afectados vuelven exactamente a donde estaban hace 2 jugadas.",
       "quote": "88 millas por hora.",
       "artwork": "ilustraciones/09_regalo_marty_mcfly.svg",
-      "sim_effect": "rewind"
+      "sim_effect": "rewind",
+      "is_instant": false
     },
     {
       "num": 10,
@@ -197,8 +211,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Resucita una carta cualquiera del montón de descartes y úsala de inmediato.",
       "quote": "Todavía sirve.",
-      "artwork": "ilustraciones/10_regalo_caducado.png",
-      "sim_effect": "revive_card"
+      "artwork": "ilustraciones/10_regalo_caducado.svg",
+      "sim_effect": "revive_card",
+      "is_instant": false
     },
     {
       "num": 11,
@@ -211,8 +226,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Cuando te quiten tu regalo, juega esta carta: vuelve inmediatamente a tus manos.",
       "quote": "Ida y vuelta.",
-      "artwork": "ilustraciones/11_regalo_bumeran.png",
-      "sim_effect": "boomerang"
+      "artwork": "ilustraciones/11_regalo_bumeran.svg",
+      "sim_effect": "boomerang",
+      "is_instant": true
     },
     {
       "num": 12,
@@ -226,7 +242,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Tu regalo y el de todas las personas de la mesa se mueven un puesto a la izquierda.",
       "quote": "Fue sin querer queriendo.",
       "artwork": "ilustraciones/12_regalo_del_chavo.svg",
-      "sim_effect": "rotate_left"
+      "sim_effect": "rotate_left",
+      "is_instant": false
     },
     {
       "num": 13,
@@ -240,7 +257,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Coge o roba el regalo que quieras con las manos a la espalda (solo codos, barbilla o dientes).",
       "quote": "Sin babear el celo.",
       "artwork": "ilustraciones/13_regalo_manos_atadas.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 14,
@@ -254,7 +272,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Quien te robe este regalo debe hablar rapeando y rimando el resto del juego (si falla, lo devuelve).",
       "quote": "Sin flow no hay botín.",
       "artwork": "ilustraciones/14_regalo_rapero.svg",
-      "sim_effect": "curse"
+      "sim_effect": "curse",
+      "is_instant": false
     },
     {
       "num": 15,
@@ -268,7 +287,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Durante 30 segundos puedes intercambiar todos los regalos que quieras entre quienes quieras.",
       "quote": "Caos omnipotente.",
       "artwork": "ilustraciones/15_regalo_del_mesias.svg",
-      "sim_effect": "global_shuffle"
+      "sim_effect": "global_shuffle",
+      "is_instant": false
     },
     {
       "num": 16,
@@ -282,7 +302,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "No sabemos para qué sirve esta carta. Invéntate una regla razonable ahora mismo y aplícala.",
       "quote": "Física avanzada de salón.",
       "artwork": "ilustraciones/16_regalo_cuantico.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 17,
@@ -297,7 +318,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Congela tu regalo: nadie puede robártelo ni obligarte a cambiarlo durante una ronda completa.",
       "quote": "Ni lo mires.",
       "artwork": "ilustraciones/17_regalo_congelado.svg",
-      "sim_effect": "freeze"
+      "sim_effect": "freeze",
+      "is_instant": false
     },
     {
       "num": 18,
@@ -311,7 +333,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Quien te robe este regalo debe permanecer en silencio 2 rondas. Si habla o se ríe alto, lo devuelve.",
       "quote": "Shhh.",
       "artwork": "ilustraciones/18_regalo_mudo.svg",
-      "sim_effect": "curse"
+      "sim_effect": "curse",
+      "is_instant": false
     },
     {
       "num": 19,
@@ -324,8 +347,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": true,
       "rule": "Debes buscar un objeto aleatorio de la casa donde estáis y añadirlo como regalo extra.",
       "quote": "¿Quién ha envuelto una patata?",
-      "artwork": "ilustraciones/19_regalo_duplicado.png",
-      "sim_effect": "curse"
+      "artwork": "ilustraciones/19_regalo_duplicado.svg",
+      "sim_effect": "curse",
+      "is_instant": false
     },
     {
       "num": 20,
@@ -339,7 +363,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cambia tu regalo por el paquete que tenga más brilli-brilli, lazos o papel brillante.",
       "quote": "Instinto de urraca.",
       "artwork": "ilustraciones/20_regalo_bling.svg",
-      "sim_effect": "swap_trait"
+      "sim_effect": "swap_trait",
+      "is_instant": false
     },
     {
       "num": 21,
@@ -352,8 +377,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Elige a otros dos jugadores cualesquiera para que intercambien sus regalos entre ellos.",
       "quote": "Ver el mundo arder.",
-      "artwork": "ilustraciones/21_intercambio_almas.png",
-      "sim_effect": "third_party_swap"
+      "artwork": "ilustraciones/21_intercambio_almas.svg",
+      "sim_effect": "third_party_swap",
+      "is_instant": false
     },
     {
       "num": 22,
@@ -367,7 +393,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cambia todas las cartas que te queden en la mano con el jugador sentado a tu izquierda.",
       "quote": "Suerte con eso.",
       "artwork": "ilustraciones/22_regalo_descarto.svg",
-      "sim_effect": "hand_swap"
+      "sim_effect": "hand_swap",
+      "is_instant": false
     },
     {
       "num": 23,
@@ -381,7 +408,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Robas un regalo y sirves un chupito o bebida a la víctima. Asegúrate de que se lo tome.",
       "quote": "A tu salud.",
       "artwork": "ilustraciones/23_regalo_alcoholico.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 24,
@@ -395,7 +423,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Tu regalo y el de todas las personas de la mesa se mueven un puesto hacia la derecha.",
       "quote": "Orden de rotación.",
       "artwork": "ilustraciones/24_regalo_generalisimo.svg",
-      "sim_effect": "rotate_right"
+      "sim_effect": "rotate_right",
+      "is_instant": false
     },
     {
       "num": 25,
@@ -409,7 +438,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cuenta 4 segundos: todos a la vez tenéis 4 segundos para robar un regalo de la mesa.",
       "quote": "4, 3, 2, 1...",
       "artwork": "ilustraciones/25_bomba_contrarreloj.svg",
-      "sim_effect": "global_shuffle"
+      "sim_effect": "global_shuffle",
+      "is_instant": false
     },
     {
       "num": 26,
@@ -423,7 +453,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Coge directamente el regalo que tenga el envoltorio más exageradamente festivo o navideño.",
       "quote": "Mucho lazo, poco criterio.",
       "artwork": "ilustraciones/26_regalo_festivo.svg",
-      "sim_effect": "swap_trait"
+      "sim_effect": "swap_trait",
+      "is_instant": false
     },
     {
       "num": 27,
@@ -437,7 +468,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Todos dejan su regalo en el sitio y cambian de silla: te quedas el regalo de tu nueva silla.",
       "quote": "Quien se fue a Sevilla...",
       "artwork": "ilustraciones/27_sevilla_roma.svg",
-      "sim_effect": "global_shuffle"
+      "sim_effect": "global_shuffle",
+      "is_instant": false
     },
     {
       "num": 28,
@@ -450,8 +482,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Cierra los ojos, da una vuelta y roba al tacto el primer regalo que consigas tocar.",
       "quote": "Eso no es un paquete, es una rodilla.",
-      "artwork": "ilustraciones/28_regalo_cegato.png",
-      "sim_effect": "random_steal"
+      "artwork": "ilustraciones/28_regalo_cegato.svg",
+      "sim_effect": "random_steal",
+      "is_instant": false
     },
     {
       "num": 29,
@@ -464,8 +497,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": true,
       "rule": "Ronda rápida: quien no sepa decir un Pokémon sin repetir en 3 segundos cambia regalo como tú digas.",
       "quote": "Pikachu ya lo han dicho.",
-      "artwork": "ilustraciones/29_regalo_pokemon.png",
-      "sim_effect": "third_party_swap"
+      "artwork": "ilustraciones/29_regalo_pokemon.svg",
+      "sim_effect": "third_party_swap",
+      "is_instant": false
     },
     {
       "num": 30,
@@ -479,7 +513,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Oferta tu regalo durante 20 segundos y cámbialo con quien te haga la mejor oferta o favor.",
       "quote": "¿Sigue disponible?",
       "artwork": "ilustraciones/30_regalo_wallapop.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 31,
@@ -493,7 +528,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "La persona más joven de toda la partida le cambia obligatoriamente el regalo a la de mayor edad.",
       "quote": "Respeto intergeneracional.",
       "artwork": "ilustraciones/31_regalo_generacional.svg",
-      "sim_effect": "third_party_swap"
+      "sim_effect": "third_party_swap",
+      "is_instant": false
     },
     {
       "num": 32,
@@ -507,7 +543,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Intercambia tu regalo con quien quieras: esa persona queda paralizada y pierde su próximo turno.",
       "quote": "Con cariño.",
       "artwork": "ilustraciones/32_regalo_envenenado.svg",
-      "sim_effect": "poison_swap"
+      "sim_effect": "poison_swap",
+      "is_instant": false
     },
     {
       "num": 33,
@@ -522,7 +559,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Protégete del efecto de otra carta y haz que ese mismo efecto le rebote a quien la lanzó.",
       "quote": "Tú mismo.",
       "artwork": "ilustraciones/33_regalo_espejismo.svg",
-      "sim_effect": "reflect"
+      "sim_effect": "reflect",
+      "is_instant": true
     },
     {
       "num": 34,
@@ -536,7 +574,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Guárdala hasta el final: DESPUÉS de abrir todos los regalos, puedes cambiar el tuyo una última vez.",
       "quote": "La traición definitiva.",
       "artwork": "ilustraciones/34_explosion_final.svg",
-      "sim_effect": "endgame_steal"
+      "sim_effect": "endgame_steal",
+      "is_instant": false
     },
     {
       "num": 35,
@@ -550,7 +589,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cambia tu regalo con alguien y esconde el nuevo bajo tu silla 1 ronda: nadie podrá tocarlo.",
       "quote": "Ausente en reparto.",
       "artwork": "ilustraciones/35_regalo_perdido.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 36,
@@ -564,7 +604,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Agita, huele y pesa hasta 2 regalos ajenos durante 10 segundos antes de decidir si robas uno.",
       "quote": "Suena a calcetines.",
       "artwork": "ilustraciones/36_regalo_sherlock.svg",
-      "sim_effect": "peek_steal"
+      "sim_effect": "peek_steal",
+      "is_instant": false
     },
     {
       "num": 37,
@@ -577,8 +618,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Señala cualquier regalo: su dueño debe levantarse, traértelo haciendo una reverencia y llevarse el tuyo.",
       "quote": "Cinco estrellas al repartidor.",
-      "artwork": "ilustraciones/37_amazon_prime.png",
-      "sim_effect": "steal_target"
+      "artwork": "ilustraciones/37_amazon_prime.svg",
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 38,
@@ -592,7 +634,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Quien tenga el regalo con pinta de ser más caro o mejor envuelto debe entregártelo a cambio del tuyo.",
       "quote": "Hacienda somos todos.",
       "artwork": "ilustraciones/38_regalo_hacienda.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 39,
@@ -606,7 +649,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Pide un regalo llorando de rodillas. Si la mesa aprueba tu actuación, su dueño está obligado a dártelo.",
       "quote": "Puro teatro.",
       "artwork": "ilustraciones/39_drama_queen.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 40,
@@ -620,7 +664,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Sostén tu regalo en una mano y el de otro jugador en la otra: quédate obligatoriamente el que pese más.",
       "quote": "Cuarto y mitad.",
       "artwork": "ilustraciones/40_regalo_bascula.svg",
-      "sim_effect": "swap_trait"
+      "sim_effect": "swap_trait",
+      "is_instant": false
     },
     {
       "num": 41,
@@ -634,7 +679,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Señala 3 regalos: descarta dos diciendo «Paso» y grita «¡Match!» al tercero para cambiártelo.",
       "quote": "Amor a primera caja.",
       "artwork": "ilustraciones/41_regalo_tinder.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 42,
@@ -649,7 +695,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cuando te roben tu regalo, déjalo ir, pero roba inmediatamente el regalo de cualquier otra persona.",
       "quote": "Todo vuelve.",
       "artwork": "ilustraciones/42_regalo_karma.svg",
-      "sim_effect": "karma"
+      "sim_effect": "karma",
+      "is_instant": true
     },
     {
       "num": 43,
@@ -663,7 +710,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cuando intenten robarte, señala a otro jugador: el ladrón está obligado a robarle a él en tu lugar.",
       "quote": "¡Al suelo!",
       "artwork": "ilustraciones/43_guardaespaldas.svg",
-      "sim_effect": "redirect"
+      "sim_effect": "redirect",
+      "is_instant": true
     },
     {
       "num": 44,
@@ -677,7 +725,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Escucha cumplidos durante 15 segundos y cambia tu regalo con quien te haya hecho mejor la pelota.",
       "quote": "Cero vergüenza.",
       "artwork": "ilustraciones/44_subasta_peloteo.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 45,
@@ -691,7 +740,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Reta a alguien a Piedra, Papel o Tijera (a una). Si ganas, le robas; si pierdes, él decide si cambiáis.",
       "quote": "Siempre sacan tijera.",
       "artwork": "ilustraciones/45_piedra_papel_robo.svg",
-      "sim_effect": "duel_steal"
+      "sim_effect": "duel_steal",
+      "is_instant": false
     },
     {
       "num": 46,
@@ -704,8 +754,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": false,
       "rule": "Tu regalo se echa la siesta: reclínate tranquilo, nadie puede robarte ni tú robar durante 1 ronda.",
       "quote": "Cinco minutitos más.",
-      "artwork": "ilustraciones/46_regalo_siesta.png",
-      "sim_effect": "freeze"
+      "artwork": "ilustraciones/46_regalo_siesta.svg",
+      "sim_effect": "freeze",
+      "is_instant": false
     },
     {
       "num": 47,
@@ -718,8 +769,9 @@ window.AMIGO_INSERVIBLE_DATA = {
       "poop_plus": true,
       "rule": "Quítale el regalo a quien tenga cara de más felicidad y dáselo a quien tenga cara de mayor desgracia.",
       "quote": "Reparto equitativo.",
-      "artwork": "ilustraciones/47_robin_hood.png",
-      "sim_effect": "third_party_swap"
+      "artwork": "ilustraciones/47_robin_hood.svg",
+      "sim_effect": "third_party_swap",
+      "is_instant": false
     },
     {
       "num": 48,
@@ -733,7 +785,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Cambia tu regalo con alguien: esa persona solo puede comunicarse con mímica hasta su próximo turno.",
       "quote": "Caja invisible.",
       "artwork": "ilustraciones/48_regalo_mimo.svg",
-      "sim_effect": "poison_swap"
+      "sim_effect": "poison_swap",
+      "is_instant": false
     },
     {
       "num": 49,
@@ -747,7 +800,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Mira las 3 primeras cartas del mazo central: quédate 1 en secreto y devuelve las otras 2 arriba.",
       "quote": "Lo veo todo.",
       "artwork": "ilustraciones/49_ver_el_futuro.svg",
-      "sim_effect": "draw_extra"
+      "sim_effect": "draw_extra",
+      "is_instant": false
     },
     {
       "num": 50,
@@ -761,7 +815,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Mezcla tu regalo y el de otro jugador detrás de tu espalda y que él elija mano izquierda o derecha.",
       "quote": "50% pánico.",
       "artwork": "ilustraciones/50_regalo_kamikaze.svg",
-      "sim_effect": "duel_steal"
+      "sim_effect": "duel_steal",
+      "is_instant": false
     },
     {
       "num": 51,
@@ -775,7 +830,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Tú y las dos personas sentadas justo enfrente de ti rotáis vuestros 3 regalos en triángulo.",
       "quote": "Cabían dos en la puerta.",
       "artwork": "ilustraciones/51_panico_titanic.svg",
-      "sim_effect": "triangle_swap"
+      "sim_effect": "triangle_swap",
+      "is_instant": false
     },
     {
       "num": 52,
@@ -789,7 +845,8 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "Grita «¡Estatuas!»: todos quedan congelados. Al primero que parpadee o se ría le cambias el regalo.",
       "quote": "Ni pestañees.",
       "artwork": "ilustraciones/52_regalo_estatua.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     },
     {
       "num": 53,
@@ -803,22 +860,24 @@ window.AMIGO_INSERVIBLE_DATA = {
       "rule": "La persona que lleve la prenda de ropa más llamativa hoy decide a dedo quién cambia regalo con quién.",
       "quote": "Veredicto inapelable.",
       "artwork": "ilustraciones/53_regalo_impostor.svg",
-      "sim_effect": "judge_swap"
+      "sim_effect": "judge_swap",
+      "is_instant": false
     },
     {
       "num": 54,
       "id": "54_carta_en_blanco",
-      "title": "REGALO ____________",
+      "title": "REGALO ________",
       "subtitle": "ESCRIBE TU PROPIA REGLA",
       "category": "negro",
       "origin": "nueva",
       "copies": 4,
       "poop_plus": false,
       "is_blank_template": true,
-      "rule": "_____________________________ _____________________________ _____________________________",
+      "rule": "___________________ ___________________ ___________________",
       "quote": "Carta comodín para escribir y dibujar a mano.",
       "artwork": "ilustraciones/54_carta_en_blanco.svg",
-      "sim_effect": "steal_target"
+      "sim_effect": "steal_target",
+      "is_instant": false
     }
   ]
 };

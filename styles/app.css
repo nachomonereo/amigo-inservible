@@ -1,15 +1,23 @@
 /* ==========================================================================
-   EL AMIGO INSERVIBLE — Edición Minimalista 3 Colores (YR68 · FB2 · Negro)
-   Fondo 100% Blanco Puro (#FFFFFF) en todas las cartas
+   EL AMIGO INSERVIBLE v3.0 — Edición Minimalista Estilo Ok Tarot + Muffin Time
+   - Caras delanteras: Fondo Blanco (#FFFFFF) + Dibujo y Marco en Azul FB2 (#0066CC) + Texto en Negro (#141414)
+   - Contraportada: Fondo Blanco + Tipografía Gigante RE-GA-LO-IN-SER-VI-BLE en Naranja YR68 (#F37021)
    ========================================================================== */
+@import url("../fonts/fonts.css");
+
 :root {
-  --ink: #141414;          /* Negro Clásico */
-  --yr68: #f37021;         /* Naranja Copic YR68 */
-  --fb2: #0066cc;          /* Azul Copic FB2 */
-  --white: #ffffff;        /* Blanco Puro */
-  --bg: #f6f6f4;
+  --ink: #141414;          /* Negro Clásico (Texto de todas las cartas) */
+  --yr68: #f37021;         /* Naranja Copic YR68 (Contraportada gigante) */
+  --fb2: #0066cc;          /* Azul Copic FB2 (Ilustraciones y marco delantero) */
+  --white: #ffffff;        /* Blanco Puro (Fondo universal) */
+  --bg: #f5f5f3;
   --muted: #64748b;
   --radius: 12px;
+  --title-font: 'Rubik', 'Segoe UI', system-ui, sans-serif;
+}
+
+body.font-marker {
+  --title-font: 'Shantell Sans', 'Rubik', cursive, sans-serif;
 }
 
 * {
@@ -21,7 +29,7 @@ html, body {
   padding: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Rubik', 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
 /* ---------- BARRA SUPERIOR DE LA APP ---------- */
@@ -58,9 +66,9 @@ html, body {
 
 .brand h1 {
   margin: 0;
-  font-size: 19px;
+  font-size: 18.5px;
   font-weight: 900;
-  letter-spacing: -0.3px;
+  letter-spacing: -0.2px;
 }
 
 .brand p {
@@ -98,6 +106,7 @@ html, body {
   border-radius: 999px;
   font-weight: 800;
   font-size: 12.5px;
+  font-family: inherit;
   cursor: pointer;
   transition: all 0.12s ease;
 }
@@ -154,6 +163,7 @@ html, body {
   border-radius: 8px;
   font-weight: 800;
   font-size: 12.5px;
+  font-family: inherit;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -245,70 +255,99 @@ textarea {
 }
 
 /* ==========================================================================
-   DISEÑO MINIMALISTA EDITORIAL (63 x 88 mm · FONDO BLANCO · LETRA GRANDE)
-   Inspirado en Black Stories + Dirty Barn + Doodle Minimal a 3 tintas
+   CARTA DELANTERA MINIMALISTA ESTILO OK TAROT (63 x 88 mm)
+   - Fondo 100% Blanco (#FFFFFF)
+   - Marco dibujado a mano + línea divisoria + ilustración: SOLO Azul FB2 (#0066CC)
+   - Título grande + explicación + marca esquina: SOLO Negro Clásico (#141414)
    ========================================================================== */
 .game-card {
   width: 63mm;
   height: 88mm;
   background: #ffffff !important;
   border-radius: 3.5mm;
-  padding: 2.8mm;
+  padding: 3.1mm;
   position: relative;
   display: flex;
   flex-direction: column;
   user-select: none;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-  border: 0.35mm solid #d4d4d8;
+  border: 0.3mm solid #d4d4d8;
   overflow: hidden;
+}
+
+/* Marco dibujado a mano estilo Ok Tarot en Azul FB2 */
+.card-tarot-frame-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
 }
 
 .game-card-inner {
   width: 100%;
   height: 100%;
-  background: #ffffff !important;
-  border: 0.65mm solid var(--cat-color, #141414);
-  border-radius: 2.2mm;
-  padding: 3.2mm 3.4mm 2.8mm;
+  background: transparent;
+  padding: 3.4mm 3.4mm 2.8mm;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   position: relative;
+  z-index: 3;
   overflow: hidden;
 }
 
 .card-header-minimal {
   display: flex;
   flex-direction: column;
-  gap: 1.1mm;
-}
-
-.card-color-bar {
-  width: 9mm;
-  height: 1.1mm;
-  border-radius: 99px;
-  background: var(--cat-color, #141414);
+  align-items: center;
+  text-align: center;
+  gap: 0.8mm;
+  min-height: 12.5mm;
+  justify-content: center;
 }
 
 .card-title {
   margin: 0;
-  font-family: 'Impact', 'Arial Narrow', 'Arial Black', 'Segoe UI Black', sans-serif;
+  font-family: var(--title-font);
   font-weight: 900;
-  font-size: 13.8pt;
-  line-height: 1.03;
+  font-size: 14.8pt;
+  line-height: 1.02;
   letter-spacing: 0.1px;
   color: var(--ink);
+  text-transform: uppercase;
+  word-break: break-word;
+}
+
+.card-title.short-title {
+  font-size: 16.5pt;
+  line-height: 1.0;
 }
 
 .card-title.long-title {
-  font-size: 11.8pt;
+  font-size: 12.9pt;
   line-height: 1.04;
 }
 
-/* Zona amplia de dibujo sobre blanco puro */
+.card-instant-tag {
+  display: inline-block;
+  font-family: 'Rubik', sans-serif;
+  font-size: 5.7pt;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--ink);
+  border: 0.32mm solid var(--ink);
+  border-radius: 999px;
+  padding: 0.25mm 1.5mm;
+  line-height: 1.15;
+}
+
+/* Zona amplia de dibujo en Azul FB2 sobre blanco puro */
 .card-art-box {
-  height: 38mm;
-  margin: 0.8mm 0;
+  height: 36.5mm;
+  margin: 0.4mm 0 1.2mm;
   background: #ffffff;
   position: relative;
   display: flex;
@@ -322,7 +361,7 @@ textarea {
   height: 100%;
   object-fit: contain;
   display: block;
-  mix-blend-mode: multiply;
+  transform: scale(1.08);
   pointer-events: none;
 }
 
@@ -344,21 +383,25 @@ textarea {
   display: none !important;
 }
 
-/* Explicación grande y súper legible (estilo Black Stories) */
+/* Compartimento inferior estilo Ok Tarot con explicación súper legible en Negro */
 .card-rule-box {
-  padding-top: 1.2mm;
+  padding-top: 2.1mm;
+  border-top: 0.48mm solid var(--fb2);
+  min-height: 23.8mm;
   display: flex;
   flex-direction: column;
-  gap: 1mm;
+  justify-content: space-between;
+  gap: 0.6mm;
 }
 
 .card-rule-text {
   margin: 0;
-  font-size: 8.9pt;
-  line-height: 1.25;
+  font-family: 'Rubik', sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.22;
   font-weight: 500;
   color: var(--ink);
-  text-align: left;
+  text-align: center;
 }
 
 .card-rule-text b {
@@ -366,36 +409,36 @@ textarea {
 }
 
 .card-rule-text.dense-rule {
-  font-size: 8.15pt;
-  line-height: 1.21;
+  font-size: 7.95pt;
+  line-height: 1.18;
 }
 
 .card-rule-text.blank-lines {
   color: #a1a1aa;
   letter-spacing: 0.8px;
-  line-height: 1.65;
+  line-height: 1.62;
 }
 
 .card-corner-row {
   display: flex;
   justify-content: flex-end;
-  min-height: 4mm;
   align-items: center;
+  margin-top: 0.2mm;
 }
 
 .poop-corner-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.5mm;
-  padding: 0.25mm 1mm;
+  padding: 0.2mm 1mm;
   border: 0.35mm solid var(--ink);
   border-radius: 999px;
   background: #ffffff;
 }
 
 .poop-corner-badge img {
-  width: 3.6mm;
-  height: 3.6mm;
+  width: 3.3mm;
+  height: 3.3mm;
   display: block;
 }
 
@@ -407,51 +450,218 @@ textarea {
 }
 
 /* ==========================================================================
-   CONTRACARTA: EXCLUSIVAMENTE TIPOGRAFÍA MINIMALISTA «REGALO INSERVIBLE»
+   CONTRAPORTADA GIGANTE: «RE-GA-LO-IN-SER-VI-BLE» EN NARANJA YR68 A TODA CARTA
    ========================================================================== */
 .card-back {
   width: 63mm;
   height: 88mm;
   background: #ffffff !important;
-  padding: 4.5mm;
+  padding: 0;
   position: relative;
   display: flex;
-  flex-direction: column;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-  border: 0.35mm solid #d4d4d8;
+  border: 0.3mm solid #d4d4d8;
   border-radius: 3.5mm;
+  overflow: hidden;
 }
 
-.card-back-frame {
+.card-back-svg {
   width: 100%;
   height: 100%;
-  background: #ffffff;
-  border: 0.45mm solid var(--back-border, #141414);
-  border-radius: 2mm;
+  display: block;
+}
+
+/* ==========================================================================
+   MANUAL ILUSTRADO DE «LAS REGLAS» A4 (ESTILO MUFFIN TIME · 2 PÁGINAS A4)
+   ========================================================================== */
+.rules-sheets-wrap {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 28px;
+}
+
+.rules-a4-page {
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff;
+  color: var(--ink);
+  padding: 13mm 14mm 12mm;
+  position: relative;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  page-break-after: always;
+  break-after: page;
+}
+
+.rules-a4-page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+.rules-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9mm;
+  height: 100%;
+  align-items: start;
+}
+
+.rules-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5mm;
+}
+
+.rules-col-divider {
+  border-right: 0.45mm solid #e4e4e7;
+  padding-right: 4.5mm;
+}
+
+.rules-splash-box {
+  width: 100%;
+  margin-bottom: 1mm;
+}
+
+.rules-quick-tv {
+  border: 0.7mm solid var(--ink);
+  border-radius: 4mm;
+  padding: 2.8mm 3.5mm;
+  display: grid;
+  grid-template-columns: 22mm 1fr;
+  gap: 3mm;
+  align-items: center;
+  background: #ffffff;
+}
+
+.rules-quick-tv h4 {
+  margin: 0 0 1mm;
+  font-family: 'Shantell Sans', 'Rubik', sans-serif;
+  font-weight: 800;
+  font-size: 11pt;
+  text-transform: uppercase;
+}
+
+.rules-quick-tv p {
+  margin: 0;
+  font-size: 8.2pt;
+  line-height: 1.28;
+}
+
+.rules-section h3 {
+  margin: 0 0 1.4mm;
+  font-family: 'Shantell Sans', 'Rubik', sans-serif;
+  font-weight: 800;
+  font-size: 13.5pt;
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: var(--ink);
+  letter-spacing: 0.2px;
+}
+
+.rules-section p {
+  margin: 0 0 1.8mm;
+  font-size: 8.7pt;
+  line-height: 1.33;
+  color: var(--ink);
+}
+
+.rules-golden-box {
+  border: 0.75mm solid var(--yr68);
+  border-radius: 3.5mm;
+  padding: 3.2mm 3.8mm;
+  background: #fffaf6;
+}
+
+.rules-golden-box h3 {
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+}
+
+.rules-list {
+  margin: 1.2mm 0 0;
+  padding-left: 4.5mm;
+  font-size: 8.6pt;
+  line-height: 1.32;
+}
+
+.rules-list li {
+  margin-bottom: 1.3mm;
+}
+
+.rules-fanned-cards {
+  display: flex;
   justify-content: center;
-  padding: 4mm;
+  align-items: center;
+  gap: 2.2mm;
+  padding: 2.5mm 0 1.5mm;
   position: relative;
 }
 
-.back-minimal-type {
+.rules-mini-card {
+  width: 27mm;
+  height: 38.5mm;
+  background: #ffffff;
+  border: 0.55mm solid var(--fb2);
+  border-radius: 2mm;
+  padding: 1.5mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   text-align: center;
-  font-family: 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif;
-  font-weight: 300;
-  font-size: 11.5pt;
-  line-height: 1.25;
-  letter-spacing: 3.2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.rules-mini-card.tilt-l {
+  transform: rotate(-5deg);
+}
+
+.rules-mini-card.tilt-c {
+  transform: translateY(-1.2mm);
+  z-index: 2;
+}
+
+.rules-mini-card.tilt-r {
+  transform: rotate(5deg);
+}
+
+.rules-mini-card strong {
+  font-family: 'Rubik', sans-serif;
+  font-size: 5.8pt;
+  font-weight: 900;
+  line-height: 1.05;
   color: var(--ink);
   text-transform: uppercase;
 }
 
-.back-minimal-type strong {
-  display: block;
-  font-weight: 800;
-  letter-spacing: 2.8px;
-  margin-top: 0.8mm;
+.rules-mini-card img {
+  width: 100%;
+  height: 17mm;
+  object-fit: contain;
+}
+
+.rules-mini-card span {
+  font-size: 4.6pt;
+  line-height: 1.15;
+  border-top: 0.3mm solid var(--fb2);
+  padding-top: 0.8mm;
+  color: var(--ink);
+}
+
+.rules-page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 0.4mm solid var(--ink);
+  padding-top: 2mm;
+  font-size: 7.4pt;
+  font-weight: 700;
+  color: #52525b;
 }
 
 /* ==========================================================================
@@ -503,7 +713,6 @@ textarea {
   color: #71717a;
 }
 
-/* Cuadrícula 3x3 centrada exactamente a (10.5mm, 16.5mm) para registro simétrico */
 .a4-grid {
   position: absolute;
   left: 10.5mm;
@@ -522,8 +731,6 @@ textarea {
   border: 0.12mm dashed #d4d4d8;
 }
 
-/* En la página de contracartas no pintamos líneas de corte para que al cortar
-   por la cara delantera jamás se vea una línea desplazada detrás */
 .a4-grid.backs-grid .card-back {
   box-shadow: none;
   border-radius: 0;
@@ -630,7 +837,6 @@ textarea {
   color: #3f3f46;
 }
 
-/* Lienzo de dibujo a mano sobre blanco */
 .draw-workspace {
   display: flex;
   flex-direction: column;
@@ -768,7 +974,7 @@ textarea {
 .mini-card-btn {
   width: 175px;
   background: #fff;
-  border: 2px solid var(--ink);
+  border: 2px solid var(--fb2);
   border-radius: 10px;
   overflow: hidden;
   text-align: left;
@@ -824,13 +1030,6 @@ textarea {
   display: none;
 }
 
-.report-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 18px;
-  margin-bottom: 20px;
-}
-
 .info-panel {
   background: #fff;
   border: 2px solid var(--ink);
@@ -846,13 +1045,13 @@ textarea {
 table.balance-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: 12.5px;
 }
 
 table.balance-table th,
 table.balance-table td {
   border: 1.5px solid var(--ink);
-  padding: 9px 11px;
+  padding: 8px 10px;
   text-align: left;
 }
 
@@ -861,7 +1060,7 @@ table.balance-table th {
   color: #fff;
 }
 
-/* ---------- IMPRESIÓN A4 EXACTA 1:1 ---------- */
+/* ---------- IMPRESIÓN A4 EXACTA 1:1 (CARTAS O REGLAS) ---------- */
 @page {
   size: A4 portrait;
   margin: 0;
@@ -893,16 +1092,22 @@ table.balance-table th {
     display: none !important;
   }
 
-  #tab-print {
+  body:not(.printing-rules) #tab-print {
     display: block !important;
   }
 
-  .print-sheets-preview {
+  body.printing-rules #tab-rules {
+    display: block !important;
+  }
+
+  .print-sheets-preview,
+  .rules-sheets-wrap {
     display: block !important;
     gap: 0 !important;
   }
 
-  .a4-sheet {
+  .a4-sheet,
+  .rules-a4-page {
     transform: none !important;
     box-shadow: none !important;
     margin: 0 !important;
@@ -912,7 +1117,8 @@ table.balance-table th {
     break-after: page !important;
   }
 
-  .a4-sheet:last-child {
+  .a4-sheet:last-child,
+  .rules-a4-page:last-child {
     page-break-after: auto !important;
     break-after: auto !important;
   }
@@ -920,10 +1126,12 @@ table.balance-table th {
 
 @media screen and (max-width: 900px) {
   .editor-grid,
-  .sandbox-layout {
+  .sandbox-layout,
+  .rules-columns {
     grid-template-columns: 1fr;
   }
-  .a4-sheet {
+  .a4-sheet,
+  .rules-a4-page {
     transform: scale(0.45);
     transform-origin: top center;
     margin-bottom: -155mm;

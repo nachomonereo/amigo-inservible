@@ -1,22 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- EXPLOSIÓN FINAL | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <polygon points="140,22 158,54 196,38 182,74 222,86 188,110 212,144 170,138 156,172 140,142 124,172 110,138 68,144 92,110 58,86 98,74 84,38 122,54" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/><g transform="translate(140,108) rotate(0) scale(0.82)">
-      <!-- Caras 3D -->
-      <polygon points="0,-24 32,-12 0,0 -32,-12" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="-32,-12 0,0 0,34 -32,20" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="32,-12 0,0 0,34 32,20" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <!-- Cintas cruzadas -->
-      <path d="M -16,-18 L 16,-6 V 27 M 16,-18 L -16,-6 V 27" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Lazo doble orgánico arriba -->
-      <path d="M 0,-13 C -18,-34 -28,-16 -3,-12 C -22,-8 -14,2 0,-12 C 14,2 22,-8 3,-12 C 28,-16 18,-34 0,-13 Z"
-            fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
-    </g>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <!-- Estrella explosiva de 10 puntas alrededor -->
+      <polygon points="130,18 146,56 188,36 170,76 214,88 174,112 198,150 154,140 144,180 122,144 82,166 94,122 50,114 88,88 64,48 108,62" fill="#FFFFFF" stroke-width="3"/>
+      <!-- Corona sorpresa saliendo de caja abierta -->
+      <polygon points="108,96 114,72 130,86 146,72 152,96" fill="#FFFFFF" stroke-width="2.8"/>
+      <rect x="104" y="106" width="52" height="36" rx="2" fill="#FFFFFF"/>
+      <path d="M 104 106 L 86 92 M 156 106 L 174 92" stroke-width="2.8"/>
+    
   </g>
 </svg>

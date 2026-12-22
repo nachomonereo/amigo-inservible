@@ -1,28 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- REGALO BLING | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(108,120) scale(0.82,0.82)">
-<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<rect x="4" y="-38" width="20" height="12" rx="3" fill="#141414"/><rect x="28" y="-38" width="20" height="12" rx="3" fill="#141414"/><line x1="-8" y1="-33" x2="48" y2="-33" stroke="#141414" stroke-width="3.4"/>
-<path d="M 6 -20 C 12 -6, 36 -6, 42 -20 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
-<path d="M 10 2 Q 38 10 58 -2 M 58 -2 L 65 -7 M 58 -2 L 67 -1 M 58 -2 L 64 5 M 28 12 Q 48 18 62 10" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"/>
-</g><g transform="translate(196,108) rotate(8) scale(0.88)">
-      <!-- Caras 3D -->
-      <polygon points="0,-24 32,-12 0,0 -32,-12" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="-32,-12 0,0 0,34 -32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="32,-12 0,0 0,34 32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <!-- Cintas cruzadas -->
-      <path d="M -16,-18 L 16,-6 V 27 M 16,-18 L -16,-6 V 27" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Lazo doble orgánico arriba -->
-      <path d="M 0,-13 C -18,-34 -28,-16 -3,-12 C -22,-8 -14,2 0,-12 C 14,2 22,-8 3,-12 C 28,-16 18,-34 0,-13 Z"
-            fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
-    </g><path d="M 196 40 L 201 52 L 214 57 L 201 62 L 196 74 L 191 62 L 178 57 L 191 52 Z" fill="#F37021" stroke="#141414" stroke-width="2.5"/><path d="M 238 82 L 241 90 L 249 93 L 241 96 L 238 104 L 235 96 L 227 93 L 235 90 Z" fill="#F37021"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <polygon points="92,66 168,66 194,96 130,172 66,96" fill="#FFFFFF"/>
+      <path d="M 66 96 H 194 M 92 66 L 106 96 L 130 172 L 154 96 L 168 66 M 106 96 L 130 66 L 154 96" stroke-width="2.4"/>
+      <!-- Lazo encima del diamante -->
+      <path d="M 130 66 C 102 38 94 66 130 66 C 166 66 158 38 130 66 Z" fill="#FFFFFF"/>
+      <path d="M 52 44 Q 52 54 62 54 Q 52 54 52 64 Q 52 54 42 54 Q 52 54 52 44 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <path d="M 208 45 Q 208 56 219 56 Q 208 56 208 67 Q 208 56 197 56 Q 208 56 208 45 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <path d="M 60 138 Q 60 146 68 146 Q 60 146 60 154 Q 60 146 52 146 Q 60 146 60 138 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <path d="M 200 137 Q 200 146 209 146 Q 200 146 200 155 Q 200 146 191 146 Q 200 146 200 137 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <path d="M 130 20 Q 130 28 138 28 Q 130 28 130 36 Q 130 28 122 28 Q 130 28 130 20 Z" fill="#FFFFFF" stroke-width="2.3"/>
+    
   </g>
 </svg>

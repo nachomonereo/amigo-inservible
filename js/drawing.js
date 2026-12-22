@@ -4,16 +4,16 @@
 (function () {
   // Los 3 colores oficiales del juego + Blanco corrector
   const PALETTE = [
-    { hex: "#141414", name: "Negro Clásico (Trazo principal)" },
-    { hex: "#F37021", name: "Naranja Copic YR68" },
-    { hex: "#0066CC", name: "Azul Copic FB2" },
+    { hex: "#0066CC", name: "Azul Copic FB2 (Color principal de cartas)" },
+    { hex: "#141414", name: "Negro Clásico (Texto / detalle)" },
+    { hex: "#F37021", name: "Naranja Copic YR68 (Contraportada)" },
     { hex: "#FFFFFF", name: "Blanco Puro (Corrector)" },
   ];
 
   let currentTargetId = null;
   let tool = "pen";
-  let strokeColor = "#141414";
-  let strokeSize = 5;
+  let strokeColor = "#0066CC";
+  let strokeSize = 4;
   let isDrawing = false;
   let points = [];
   let undoStack = [];

@@ -1,38 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- REGALO KAMIKAZE | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(70,124) rotate(-12) scale(0.68)">
-      <!-- Caras 3D -->
-      <polygon points="0,-24 32,-12 0,0 -32,-12" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="-32,-12 0,0 0,34 -32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="32,-12 0,0 0,34 32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <!-- Cintas cruzadas -->
-      <path d="M -16,-18 L 16,-6 V 27 M 16,-18 L -16,-6 V 27" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Lazo doble orgánico arriba -->
-      <path d="M 0,-13 C -18,-34 -28,-16 -3,-12 C -22,-8 -14,2 0,-12 C 14,2 22,-8 3,-12 C 28,-16 18,-34 0,-13 Z"
-            fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
-    </g><g transform="translate(210,124) rotate(12) scale(0.68)">
-      <!-- Caras 3D -->
-      <polygon points="0,-24 32,-12 0,0 -32,-12" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="-32,-12 0,0 0,34 -32,20" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="32,-12 0,0 0,34 32,20" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <!-- Cintas cruzadas -->
-      <path d="M -16,-18 L 16,-6 V 27 M 16,-18 L -16,-6 V 27" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Lazo doble orgánico arriba -->
-      <path d="M 0,-13 C -18,-34 -28,-16 -3,-12 C -22,-8 -14,2 0,-12 C 14,2 22,-8 3,-12 C 28,-16 18,-34 0,-13 Z"
-            fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
-    </g><g transform="translate(136,118) scale(0.82,0.82)">
-<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<path d="M 6 -36 L 20 -31 M 44 -36 L 30 -31" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><circle cx="14" cy="-29" r="3.2" fill="#141414"/><circle cx="36" cy="-29" r="3.2" fill="#141414"/>
-<path d="M 6 -20 C 12 -6, 36 -6, 42 -20 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
-<path d="M -32 2 L -50 14 L -34 24 M 36 2 L 52 14 L 36 24" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <!-- Dos regalos asomando a izquierda y derecha detrás de la espalda -->
+      <g transform="translate(74,130) rotate(-16)">
+      <path d="M -16.0 -7.0 H 16.0 V 15.0 H -16.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-18.0" y="-15.0" width="36.0" height="8.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
+      <line x1="-16.0" y1="2.0" x2="16.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -15.0 C -10.1 -23.0, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <g transform="translate(186,130) rotate(16)">
+      <path d="M -16.0 -7.0 H 16.0 V 15.0 H -16.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-18.0" y="-15.0" width="36.0" height="8.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
+      <line x1="-16.0" y1="2.0" x2="16.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -15.0 C -10.1 -23.0, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <path d="M 98 172 V 114 C 98 98 162 98 162 114 V 172" fill="#FFFFFF"/>
+      <g transform="translate(130,76) rotate(0)">
+      <circle cx="0" cy="0" r="22" fill="#FFFFFF"/>
+      <path d="M -12 -8 L -4 -4 M 12 -8 L 4 -4" stroke-width="2.6"/><circle cx="-7" cy="-2" r="2.2" fill="#0066CC" stroke="none"/><circle cx="7" cy="-2" r="2.2" fill="#0066CC" stroke="none"/><path d="M -7 5 Q 0 12 8 4" stroke-width="2.5"/>
+    </g>
+      <text x="58" y="96" fill="#0066CC" stroke="none" font-family="Shantell Sans, sans-serif" font-size="24" font-weight="800">?</text>
+      <text x="190" y="96" fill="#0066CC" stroke="none" font-family="Shantell Sans, sans-serif" font-size="24" font-weight="800">?</text>
+    
   </g>
 </svg>

@@ -1,19 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- REGALO MUDO | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(136,118) scale(0.88,0.88)">
-<path d="M -18 42 L -26 54 L -16 66 H -28 M 16 42 L 24 54 L 14 66 H 26" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M -36 50 Q -40 56 -35 62 M 34 50 Q 38 56 33 62" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<circle cx="13" cy="-31" r="3.4" fill="#141414"/><circle cx="38" cy="-32" r="3.4" fill="#141414"/>
-<path d="M -2 -18 Q 22 -19 46 -17" fill="none" stroke="#141414" stroke-width="3.8" stroke-linecap="round"/>
-<path d="M -32 2 L -50 14 L -34 24 M 36 2 L 52 14 L 36 24" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><rect x="136" y="92" width="44" height="13" rx="2" transform="rotate(22 158 98)" fill="#F37021" stroke="#141414" stroke-width="3.2"/><rect x="136" y="92" width="44" height="13" rx="2" transform="rotate(-22 158 98)" fill="#F37021" stroke="#141414" stroke-width="3.2"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <circle cx="130" cy="100" r="56" fill="#FFFFFF"/>
+      <!-- Ojos enormes en pánico -->
+      <circle cx="108" cy="80" r="10" fill="#FFFFFF"/>
+      <circle cx="108" cy="80" r="3.8" fill="#0066CC" stroke="none"/>
+      <circle cx="152" cy="80" r="10" fill="#FFFFFF"/>
+      <circle cx="152" cy="80" r="3.8" fill="#0066CC" stroke="none"/>
+      <!-- Cejas levantadas y gota de sudor -->
+      <path d="M 96 64 Q 108 58 118 64 M 142 64 Q 152 58 164 64" stroke-width="2.6"/>
+      <path d="M 172 68 C 166 78 178 82 174 70 Z" fill="#FFFFFF" stroke-width="2.1"/>
+      <!-- Dos tiras de cinta adhesiva en X en la boca -->
+      <g transform="translate(130,122) rotate(16)">
+        <rect x="-32" y="-8" width="64" height="16" rx="2" fill="#FFFFFF"/>
+      </g>
+      <g transform="translate(130,122) rotate(-16)">
+        <rect x="-32" y="-8" width="64" height="16" rx="2" fill="#FFFFFF"/>
+      </g>
+    
   </g>
 </svg>

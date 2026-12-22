@@ -1,22 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- PIEDRA, PAPEL O ROBO | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <circle cx="78" cy="80" r="15" fill="none" stroke="#141414" stroke-width="4.5"/><circle cx="78" cy="122" r="15" fill="none" stroke="#141414" stroke-width="4.5"/><path d="M 92 88 L 154 118 M 92 114 L 154 84" stroke="#141414" stroke-width="5" stroke-linecap="round"/><g transform="translate(206,104) rotate(0) scale(0.85)">
-      <!-- Caras 3D -->
-      <polygon points="0,-24 32,-12 0,0 -32,-12" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="-32,-12 0,0 0,34 -32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="32,-12 0,0 0,34 32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <!-- Cintas cruzadas -->
-      <path d="M -16,-18 L 16,-6 V 27 M 16,-18 L -16,-6 V 27" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Lazo doble orgánico arriba -->
-      <path d="M 0,-13 C -18,-34 -28,-16 -3,-12 C -22,-8 -14,2 0,-12 C 14,2 22,-8 3,-12 C 28,-16 18,-34 0,-13 Z"
-            fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <!-- Mano izquierda sacando TIJERA -->
+      <path d="M 38 78 H 84 L 114 64 C 120 62 122 70 116 74 L 92 84 L 118 92 C 124 94 122 102 114 100 L 84 92 V 108 H 38 Z" fill="#FFFFFF"/>
+      <!-- Mano derecha sacando PIEDRA -->
+      <path d="M 222 76 H 178 C 160 76 158 108 178 108 H 222 Z" fill="#FFFFFF"/>
+      <path d="M 168 84 H 182 M 168 92 H 182 M 168 100 H 182" stroke-width="2.2"/>
+      <path d="M 138 76 Q 138 86 148 86 Q 138 86 138 96 Q 138 86 128 86 Q 138 86 138 76 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <g transform="translate(130,150) rotate(0)">
+      <path d="M -20.0 -9.4 H 20.0 V 18.0 H -20.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-22.0" y="-18.0" width="44.0" height="8.6" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-18.0" x2="0" y2="18.0" stroke-width="2.8"/>
+      <line x1="-20.0" y1="2.0" x2="20.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -18.0 C -12.3 -27.4, -14.2 -16.0, 0 -18.0 C 14.2 -16.0, 12.3 -27.4, 0 -18.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
     </g>
+    
   </g>
 </svg>

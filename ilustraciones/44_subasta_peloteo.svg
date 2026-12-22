@@ -1,18 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- SUBASTA DE PIROPOS | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(178,118) scale(-0.82,0.82)">
-<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<line x1="6" y1="-33" x2="20" y2="-33" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><line x1="30" y1="-33" x2="44" y2="-33" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><circle cx="13" cy="-30" r="3.2" fill="#141414"/><circle cx="37" cy="-30" r="3.2" fill="#141414"/>
-<path d="M 6 -20 C 12 -6, 36 -6, 42 -20 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
-<path d="M -32 2 L -50 14 L -34 24 M 36 2 L 52 14 L 36 24" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><path d="M 74 96 C 58 80 66 64 78 76 C 90 64 98 80 74 96 Z" fill="#F37021" stroke="#141414" stroke-width="3"/><path d="M 106 128 C 92 114 98 100 110 110 C 122 100 128 114 106 128 Z" fill="#F37021" stroke="#141414" stroke-width="3"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <g transform="translate(130,82) rotate(0)">
+      <circle cx="0" cy="0" r="22" fill="#FFFFFF"/>
+      <rect x="-15" y="-8" width="13" height="8" rx="2" fill="#0066CC"/><rect x="2" y="-8" width="13" height="8" rx="2" fill="#0066CC"/><line x1="-2" y1="-5" x2="2" y2="-5" stroke-width="2.4"/><path d="M -5 6 Q 1 10 7 5" stroke-width="2.4"/>
+    </g>
+      <path d="M 104 172 V 118 C 104 104 156 104 156 118 V 172" fill="#FFFFFF"/>
+      <g transform="translate(130,144) rotate(0)">
+      <path d="M -16.0 -7.0 H 16.0 V 15.0 H -16.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-18.0" y="-15.0" width="36.0" height="8.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-15.0" x2="0" y2="15.0" stroke-width="2.8"/>
+      <line x1="-16.0" y1="2.0" x2="16.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -15.0 C -10.1 -23.0, -11.6 -13.0, 0 -15.0 C 11.6 -13.0, 10.1 -23.0, 0 -15.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <!-- Corazones y flores lanzados desde ambos lados -->
+      <path d="M 58 76 C 46 64 52 50 58 60 C 64 50 70 64 58 76 Z" fill="#FFFFFF" stroke-width="2.5"/>
+      <path d="M 202 82 C 190 70 196 56 202 66 C 208 56 214 70 202 82 Z" fill="#FFFFFF" stroke-width="2.5"/>
+      <path d="M 64 134 C 52 122 58 108 64 118 C 70 108 76 122 64 134 Z" fill="#FFFFFF" stroke-width="2.5"/>
+      <path d="M 194 119 Q 194 128 203 128 Q 194 128 194 137 Q 194 128 185 128 Q 194 128 194 119 Z" fill="#FFFFFF" stroke-width="2.3"/>
+    
   </g>
 </svg>

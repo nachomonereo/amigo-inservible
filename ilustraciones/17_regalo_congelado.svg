@@ -1,19 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- REGALO CONGELADO | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <rect x="78" y="34" width="124" height="134" rx="14" fill="#FFFFFF" stroke="#0066CC" stroke-width="5"/><g transform="translate(134,112) scale(0.68,0.68)">
-<path d="M -18 42 L -26 54 L -16 66 H -28 M 16 42 L 24 54 L 14 66 H 26" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M -36 50 Q -40 56 -35 62 M 34 50 Q 38 56 33 62" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<circle cx="13" cy="-31" r="3.4" fill="#141414"/><circle cx="38" cy="-32" r="3.4" fill="#141414"/>
-<path d="M 4 -17 Q 11 -23 18 -17 T 32 -17 T 44 -17" fill="none" stroke="#141414" stroke-width="3.8" stroke-linecap="round"/>
-<path d="M -32 2 L -50 14 L -34 24 M 36 2 L 52 14 L 36 24" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><path d="M 94 50 L 116 50 M 94 60 L 106 60 M 166 152 L 188 152" stroke="#0066CC" stroke-width="4" stroke-linecap="round"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <!-- Bloque de hielo con carámbanos colgando -->
+      <path d="M 72 36 H 188 V 146 L 176 168 L 166 146 L 150 160 L 140 146 H 96 L 86 164 L 78 146 H 72 Z" fill="#FFFFFF"/>
+      <!-- Brillos diagonales de cristal -->
+      <line x1="84" y1="54" x2="102" y2="42" stroke-width="2.2"/>
+      <line x1="84" y1="66" x2="112" y2="46" stroke-width="2.2"/>
+      <g transform="translate(130,102) rotate(-4)">
+      <path d="M -26.0 -12.5 H 26.0 V 24.0 H -26.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-28.0" y="-24.0" width="56.0" height="11.5" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-24.0" x2="0" y2="24.0" stroke-width="2.8"/>
+      <line x1="-26.0" y1="2.0" x2="26.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -24.0 C -15.7 -36.5, -18.0 -22.0, 0 -24.0 C 18.0 -22.0, 15.7 -36.5, 0 -24.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <path d="M 52 59 Q 52 66 59 66 Q 52 66 52 73 Q 52 66 45 66 Q 52 66 52 59 Z" fill="#FFFFFF" stroke-width="2.3"/>
+      <path d="M 208 84 Q 208 92 216 92 Q 208 92 208 100 Q 208 92 200 92 Q 208 92 208 84 Z" fill="#FFFFFF" stroke-width="2.3"/>
+    
   </g>
 </svg>

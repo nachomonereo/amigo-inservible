@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>El Amigo Inservible — Edición Minimalista 3 Colores (YR68 · FB2 · Negro)</title>
+  <title>El Amigo Inservible — Edición Minimalista (Cartas Azul FB2 · Texto Negro · Contracarta Naranja YR68)</title>
   <link rel="stylesheet" href="styles/app.css" />
 </head>
 <body>
@@ -12,22 +12,23 @@
       <span class="brand-badge">EL AMIGO INSERVIBLE</span>
       <div>
         <h1>
-          Estudio Minimalista Editable
-          <span class="palette-dots" title="Regla de los 3 colores: Naranja YR68, Azul FB2 y Negro Clásico sobre Blanco">
-            <span class="p-dot" style="background:#F37021"></span>
-            <span class="p-dot" style="background:#0066CC"></span>
-            <span class="p-dot" style="background:#141414"></span>
+          Edición Minimalista Editable
+          <span class="palette-dots" title="Cartas en Azul FB2 · Texto en Negro · Contraportada en Naranja YR68 sobre Blanco">
+            <span class="p-dot" style="background:#0066CC" title="Azul FB2 (Cartas)"></span>
+            <span class="p-dot" style="background:#141414" title="Negro Clásico (Texto)"></span>
+            <span class="p-dot" style="background:#F37021" title="Naranja YR68 (Contraportada)"></span>
           </span>
         </h1>
-        <p>Fondo Blanco Puro · 3 Tintas (YR68 · FB2 · Negro) · 9 Cartas por A4 · Dibujos SVG Aparte + Dibujo a Mano</p>
+        <p>Cartas: Dibujo y Marco Azul FB2 + Texto Negro · Contraportada Gigante Naranja YR68 · Reglas Ilustradas A4</p>
       </div>
     </div>
     <nav class="nav-tabs">
-      <button type="button" class="tab-btn active" data-tab="tab-gallery">🃏 Cartas y Dibujo</button>
-      <button type="button" class="tab-btn" data-tab="tab-back">🎴 Contracarta</button>
-      <button type="button" class="tab-btn" data-tab="tab-print">🖨️ Impresión A4 (9/hoja)</button>
+      <button type="button" class="tab-btn active" data-tab="tab-gallery">🃏 Cartas (Azul FB2)</button>
+      <button type="button" class="tab-btn" data-tab="tab-back">🟧 Contraportada Gigante</button>
+      <button type="button" class="tab-btn" data-tab="tab-rules">📜 Las Reglas (A4)</button>
+      <button type="button" class="tab-btn" data-tab="tab-print">🖨️ Pliegos A4 (9/hoja)</button>
       <button type="button" class="tab-btn" data-tab="tab-sandbox">🎮 Sandbox Jugable</button>
-      <button type="button" class="tab-btn" data-tab="tab-balance">📊 Jugadores y Reglas</button>
+      <button type="button" class="tab-btn" data-tab="tab-balance">📊 Simulador</button>
     </nav>
   </header>
 
@@ -36,36 +37,36 @@
     <section id="tab-gallery" class="tab-panel active">
       <div class="toolbar">
         <div class="toolbar-group">
-          <input type="text" id="filter-search" placeholder="🔍 Buscar carta..." style="width:190px;" />
+          <input type="text" id="filter-search" placeholder="🔍 Buscar carta..." style="width:175px;" />
           <select id="filter-origin">
             <option value="all">Todas las cartas (54 diseños)</option>
+            <option value="instant">⚡ Escudos instantáneos</option>
+            <option value="poop">💩 Con Caca (+8 jugadores)</option>
             <option value="original">35 Originales reconstruidas</option>
             <option value="nueva">18 Nuevas + Carta en Blanco</option>
-            <option value="poop">💩 Con Caca en esquina (+X jugadores)</option>
-            <option value="blank">⬜ Solo Carta en Blanco personalizable</option>
+            <option value="blank">⬜ Solo Carta en Blanco</option>
           </select>
-          <select id="filter-category">
-            <option value="all">Los 3 Colores</option>
-            <option value="naranja">🟠 Naranja YR68 (Robo y Caos)</option>
-            <option value="azul">🔵 Azul FB2 (Escudo y Táctica)</option>
-            <option value="negro">⚫ Negro Clásico (Reto y Comodín)</option>
+          <select id="font-style-select" title="Cambiar tipografía de los títulos">
+            <option value="rubik">🔤 Título: Rubik Bold Grande (Súper legible)</option>
+            <option value="marker">✍️ Título: Rotulador a Mano (Estilo Tarot / Cómic)</option>
           </select>
           <select class="art-mode-select">
-            <option value="full">🎨 Dibujo minimalista actual + tus trazos</option>
-            <option value="trace">✏️ Guía suave (18%) para dibujar encima a mano</option>
-            <option value="blank">⬜ Espacio en blanco puro para dibujar en papel</option>
+            <option value="full">🎨 Dibujo Azul FB2 + tus trazos</option>
+            <option value="trace">✏️ Modo Calco (18%) para dibujar encima</option>
+            <option value="blank">⬜ Espacio blanco para dibujar en papel</option>
           </select>
         </div>
 
         <div class="toolbar-group">
-          <button type="button" class="btn btn-orange" id="btn-add-card">➕ Nueva Carta</button>
+          <button type="button" class="btn btn-blue" id="btn-add-card">➕ Nueva Carta</button>
           <button type="button" class="btn" id="btn-export-json">💾 Guardar JSON</button>
           <label class="btn" style="margin:0;">
             📂 Cargar JSON
             <input type="file" id="input-import-json" accept=".json" style="display:none;" />
           </label>
           <button type="button" class="btn" id="btn-reset-all">🔄 Restaurar</button>
-          <button type="button" class="btn btn-black btn-trigger-print">🖨️ Imprimir A4</button>
+          <button type="button" class="btn btn-orange btn-trigger-print-rules">📜 Imprimir Reglas</button>
+          <button type="button" class="btn btn-black btn-trigger-print">🖨️ Imprimir Cartas</button>
         </div>
       </div>
 
@@ -83,49 +84,317 @@
       <div id="cards-gallery" class="cards-gallery"></div>
     </section>
 
-    <!-- 2. CONTRACARTA ÚNICA -->
+    <!-- 2. CONTRAPORTADA GIGANTE NARANJA YR68 -->
     <section id="tab-back" class="tab-panel">
       <div class="editor-grid">
         <div class="info-panel">
-          <h3>🎴 Contracarta Minimalista Tipográfica («REGALO INSERVIBLE»)</h3>
+          <h3>🟧 Contraportada Gigante («RE-GA-LO-IN-SER-VI-BLE» en Naranja YR68)</h3>
           <p style="font-size:13.5px;color:#52525b;line-height:1.5;">
-            Todas las cartas llevan exactamente la misma parte trasera minimalista sobre <b>fondo blanco puro</b> con tipografía limpia centrada <b>REGALO INSERVIBLE</b> y un fino marco editorial, garantizando un registro limpio al imprimir a doble cara en A4.
+            Todas las cartas comparten la misma contraportada tipográfica a <b>tamaño gigante de borde a borde</b> en <b>Naranja Copic YR68 (<code>#F37021</code>)</b> sobre fondo blanco con margen perimetral de seguridad para que al imprimir a doble cara quede limpia y centrada.
           </p>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;">
             <div class="form-field">
-              <label>Línea superior (fina)</label>
-              <input type="text" id="back-title-top" />
+              <label>Fila gigante 1</label>
+              <input type="text" id="back-line-0" value="RE-GA-" />
             </div>
             <div class="form-field">
-              <label>Línea inferior (negrita)</label>
-              <input type="text" id="back-title-bottom" />
+              <label>Fila gigante 2</label>
+              <input type="text" id="back-line-1" value="LO-IN-" />
             </div>
+            <div class="form-field">
+              <label>Fila gigante 3</label>
+              <input type="text" id="back-line-2" value="SER-VI-" />
+            </div>
+            <div class="form-field">
+              <label>Fila gigante 4</label>
+              <input type="text" id="back-line-3" value="BLE" />
+            </div>
+          </div>
+          <div class="form-field" style="margin-top:6px;">
+            <label>Variante de color en contraportada</label>
+            <select id="back-style-select">
+              <option value="giant_orange_on_white">⬜ Fondo Blanco + Letras Gigantes en Naranja YR68 (Recomendado imprenta)</option>
+              <option value="giant_white_on_orange">🟧 Bloque Naranja YR68 + Letras Gigantes en Blanco (Con margen blanco de corte)</option>
+            </select>
           </div>
         </div>
 
         <div class="info-panel" style="display:flex;flex-direction:column;align-items:center;gap:10px;">
-          <span style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:#52525b;">Vista previa real (63 × 88 mm)</span>
+          <span style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:#52525b;">Vista previa escala real (63 × 88 mm)</span>
           <div id="back-preview-holder"></div>
         </div>
       </div>
     </section>
 
-    <!-- 3. PLIEGOS A4 DOBLE CARA -->
+    <!-- 3. MANUAL ILUSTRADO DE LAS REGLAS (2 PÁGINAS A4 ESTILO MUFFIN TIME) -->
+    <section id="tab-rules" class="tab-panel">
+      <div class="toolbar no-print">
+        <div class="toolbar-group">
+          <strong>📜 Manual Oficial Ilustrado de «El Amigo Inservible» (2 páginas A4 = 1 folio a doble cara)</strong>
+        </div>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-orange btn-trigger-print-rules">🖨️ Imprimir / Guardar PDF de Reglas (A4)</button>
+        </div>
+      </div>
+
+      <div class="rules-sheets-wrap">
+        <!-- PÁGINA 1 DE 2 -->
+        <article class="rules-a4-page">
+          <div class="rules-columns">
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="rules-col rules-col-divider">
+              <!-- Cabecera splash naranja estilo Muffin Time -->
+              <div class="rules-splash-box">
+                <svg viewBox="0 0 360 115" width="100%" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M 38 66 C 14 48, 28 24, 62 28 C 82 8, 126 12, 148 22 C 186 4, 242 10, 266 26 C 308 18, 342 42, 322 64 C 346 84, 318 106, 280 96 C 244 112, 186 106, 154 98 C 110 112, 54 106, 42 86 C 14 88, 16 72, 38 66 Z"
+                        fill="#F37021"/>
+                  <circle cx="22" cy="34" r="5" fill="#F37021"/>
+                  <circle cx="338" cy="28" r="6" fill="#F37021"/>
+                  <circle cx="342" cy="92" r="4.5" fill="#F37021"/>
+                  <text x="180" y="42" text-anchor="middle" font-family="Shantell Sans, Rubik, sans-serif" font-weight="800" font-size="24" fill="#FFFFFF" stroke="#141414" stroke-width="5" paint-order="stroke">LAS</text>
+                  <text x="180" y="88" text-anchor="middle" font-family="Shantell Sans, Rubik, sans-serif" font-weight="800" font-size="54" fill="#FFFFFF" stroke="#141414" stroke-width="8" paint-order="stroke">REGLAS</text>
+                </svg>
+              </div>
+
+              <!-- Cajita rápida con dibujo TV/Megáfono -->
+              <div class="rules-quick-tv">
+                <svg viewBox="0 0 90 80" width="100%" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#0066CC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M 26 18 L 38 28 M 62 16 L 50 28"/>
+                  <rect x="14" y="28" width="62" height="42" rx="8" fill="#FFFFFF"/>
+                  <rect x="22" y="35" width="46" height="28" rx="4" fill="#FFFFFF"/>
+                  <circle cx="37" cy="47" r="2.3" fill="#0066CC" stroke="none"/>
+                  <circle cx="53" cy="47" r="2.3" fill="#0066CC" stroke="none"/>
+                  <path d="M 41 53 Q 45 57 49 53"/>
+                </svg>
+                <div>
+                  <h4>¿ODIAS LEER INSTRUCCIONES?</h4>
+                  <p>Resumen en 5 segundos: trae <b>un cacharro envuelto</b>, coge <b>3 cartas</b>, róbale el regalo a tus amigos y reza para no volver a casa con una fregona envuelta.</p>
+                </div>
+              </div>
+
+              <!-- LA REGLA DE ORO DEL REGALO -->
+              <div class="rules-section rules-golden-box">
+                <h3>1. LA REGLA DE ORO DEL REGALO</h3>
+                <p>Antes de sentaros a la mesa, <b>cada persona tiene que traer 1 regalo que esté ENVUELTO</b>:</p>
+                <ul class="rules-list">
+                  <li><b>¡Se pueden envolver cosas GRANDES!</b> Una silla, una escoba, una sandía, un flotador gigante o una caja enorme... si entra por la puerta y lleva papel, ¡vale!</li>
+                  <li><b>¡Se pueden coger cosas que NO son tuyas!</b> Algo olvidado por casa, del trastero, de la oficina o «tomado prestado» del propio salón donde jugáis (con sigilo).</li>
+                  <li><b>LO MÁS IMPORTANTE DE TODO:</b> Da igual si es un regalazo o un desatascador, <b>TIENE QUE ESTAR BIEN ENVUELTO</b>. Nadie puede saber qué es hasta el final.</li>
+                </ul>
+              </div>
+
+              <!-- PREPARANDO LA MESA + DIAGRAMA ESTILO MUFFIN TIME -->
+              <div class="rules-section">
+                <h3>2. PREPARANDO EL CAOS</h3>
+                <p>Poned todos los regalos envueltos en el centro y que <b>cada persona coja 1 regalo al azar SIN ABRIRLO</b> y se lo deje delante. Barajad el mazo y repartid <b>de 1 a 3 cartas boca abajo</b> a cada jugador (<b>3 cartas</b> es lo ideal; <b>2 cartas</b> si sois 13 o más personas).</p>
+                <svg viewBox="0 0 340 165" width="100%" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Mesa -->
+                  <line x1="16" y1="118" x2="290" y2="92" stroke="#141414" stroke-width="2.6"/>
+                  <!-- Jugador izquierda con 3 cartas -->
+                  <circle cx="58" cy="54" r="24" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.2"/>
+                  <circle cx="54" cy="51" r="2.3" fill="#0066CC"/>
+                  <circle cx="69" cy="51" r="2.3" fill="#0066CC"/>
+                  <line x1="57" y1="58" x2="68" y2="58" stroke="#0066CC" stroke-width="2.5"/>
+                  <path d="M 36 116 C 36 86 78 86 80 112" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.2"/>
+                  <!-- Abanico de 3 cartas en su mano -->
+                  <rect x="74" y="56" width="18" height="26" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="2.3" transform="rotate(-14 83 69)"/>
+                  <rect x="84" y="54" width="18" height="26" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="2.3"/>
+                  <rect x="94" y="56" width="18" height="26" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="2.3" transform="rotate(14 103 69)"/>
+                  <!-- Regalo envuelto del jugador -->
+                  <rect x="116" y="106" width="26" height="22" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="2.5"/>
+                  <line x1="129" y1="106" x2="129" y2="128" stroke="#0066CC" stroke-width="2.2"/>
+                  <path d="M 129 106 C 120 96 118 106 129 106 C 140 106 138 96 129 106 Z" stroke="#0066CC" stroke-width="2.2"/>
+                  <!-- Mazo central + hueco de descartes -->
+                  <polygon points="164,124 196,116 216,128 184,136" fill="#FFFFFF" stroke="#F37021" stroke-width="2.6"/>
+                  <path d="M 164 124 V 133 L 184 145 L 216 137 V 128" fill="#FFFFFF" stroke="#F37021" stroke-width="2.6"/>
+                  <polygon points="126,142 156,134 174,145 144,153" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3"/>
+                  <!-- Jugador derecha en primer plano -->
+                  <circle cx="298" cy="56" r="28" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.2"/>
+                  <path d="M 272 156 C 272 104 326 104 328 156" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.2"/>
+                  <rect x="228" y="64" width="20" height="30" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="2.4" transform="rotate(-10 238 79)"/>
+                  <rect x="240" y="62" width="20" height="30" rx="2" fill="#FFFFFF" stroke="#0066CC" stroke-width="2.4" transform="rotate(6 250 77)"/>
+                  <!-- Etiquetas con flechas a mano -->
+                  <text x="132" y="32" font-family="Shantell Sans, sans-serif" font-size="11" font-weight="800" fill="#141414">1 a 3 cartas</text>
+                  <text x="132" y="44" font-family="Shantell Sans, sans-serif" font-size="11" font-weight="800" fill="#141414">por persona</text>
+                  <path d="M 130 38 Q 116 42 112 52" stroke="#141414" stroke-width="1.8"/>
+                  <path d="M 200 40 Q 222 44 230 58" stroke="#141414" stroke-width="1.8"/>
+                  <text x="206" y="156" font-family="Shantell Sans, sans-serif" font-size="10.5" font-weight="800" fill="#141414">mazo central</text>
+                  <text x="54" y="156" font-family="Shantell Sans, sans-serif" font-size="10" font-weight="700" fill="#52525b">descartes</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- COLUMNA DERECHA -->
+            <div class="rules-col">
+              <div class="rules-section">
+                <h3>3. ¿QUIÉN EMPIEZA?</h3>
+                <p>Empieza la persona que propuso jugar a esto (por liante) o quien tenga delante el regalo con el envoltorio más cutre. Jugad en sentido horario o antihorario: nada importa, os vais a pelear igual.</p>
+              </div>
+
+              <div class="rules-section">
+                <h3>4. EN TU TURNO: ACCIÓN Y RETOS</h3>
+                <p>Cuando te toque, <b>juega 1 carta de tu mano</b> y <b>léela en voz alta</b> para que toda la mesa se entere del drama. Cumple inmediatamente lo que diga la carta sobre los regalos envueltos y después déjala boca arriba en la pila de descartes.</p>
+
+                <div class="rules-fanned-cards">
+                  <div class="rules-mini-card tilt-l">
+                    <strong>REGALO GLOTÓN</strong>
+                    <img src="ilustraciones/04_regalo_gloton.svg" alt="Glotón" />
+                    <span>Cambia tu regalo por el más grande de la mesa.</span>
+                  </div>
+                  <div class="rules-mini-card tilt-c">
+                    <strong>MANOS ATADAS</strong>
+                    <img src="ilustraciones/13_regalo_manos_atadas.svg" alt="Manos atadas" />
+                    <span>Roba un regalo sin usar las manos (codos o dientes).</span>
+                  </div>
+                  <div class="rules-mini-card tilt-r">
+                    <strong>DRAMA QUEEN</strong>
+                    <img src="ilustraciones/39_drama_queen.svg" alt="Drama Queen" />
+                    <span>Pide un regalo llorando de rodillas ante la mesa.</span>
+                  </div>
+                </div>
+
+                <p>Si una carta impone un <b>reto o maldición</b> (hablar rapeando, no hablar en 2 turnos, sostener el regalo en la cabeza o robar sin manos) y alguien falla, ¡pierde el regalo o el turno tal como diga la carta!</p>
+              </div>
+
+              <div class="rules-section">
+                <h3>5. ¡ALTO AHÍ! ESCUDOS INSTANTÁNEOS (⚡)</h3>
+                <p>Las cartas con la etiqueta <b>⚡ EN CUALQUIER MOMENTO</b> son trampas y escudos de reacción. Puedes lanzarlas <b>incluso cuando NO es tu turno</b> en cuanto alguien intente robarte o fastidiarte:</p>
+
+                <div class="rules-fanned-cards">
+                  <div class="rules-mini-card tilt-l">
+                    <strong>VA A SER QUE NO</strong>
+                    <img src="ilustraciones/03_va_a_ser_que_no.svg" alt="Va a ser que no" />
+                    <span>Cancela al instante cualquier carta jugada.</span>
+                  </div>
+                  <div class="rules-mini-card tilt-c">
+                    <strong>REGALO BUMERÁN</strong>
+                    <img src="ilustraciones/11_regalo_bumeran.svg" alt="Bumerán" />
+                    <span>Cuando te quiten tu regalo, vuelve a tus manos.</span>
+                  </div>
+                  <div class="rules-mini-card tilt-r">
+                    <strong>REGALO ESPEJISMO</strong>
+                    <img src="ilustraciones/33_regalo_espejismo.svg" alt="Espejismo" />
+                    <span>Rebota el efecto contra quien lanzó la carta.</span>
+                  </div>
+                </div>
+
+                <p><b>¡Guerra de escudos!</b> Sí, puedes lanzar un <i>«Va a ser que no»</i> para cancelar el <i>«Va a ser que no»</i> de otro jugador y seguir con tu robo.</p>
+              </div>
+            </div>
+          </div>
+
+          <footer class="rules-page-footer">
+            <span>EL AMIGO INSERVIBLE · MANUAL OFICIAL</span>
+            <span>PÁGINA 1 DE 2 · IMPRIMIR EN A4 A DOBLE CARA</span>
+          </footer>
+        </article>
+
+        <!-- PÁGINA 2 DE 2 -->
+        <article class="rules-a4-page">
+          <div class="rules-columns">
+            <!-- COLUMNA IZQUIERDA PÁGINA 2 -->
+            <div class="rules-col rules-col-divider">
+              <div class="rules-section">
+                <h3>6. EL GRAN FINAL: ¡A RASGAR PAPEL!</h3>
+                <p>La partida continúa ronda tras ronda hasta que <b>ningún jugador tenga cartas jugables en la mano</b>. En ese momento llega la hora de la verdad:</p>
+                <ul class="rules-list">
+                  <li>Contad juntos: <b>3, 2, 1... ¡y TODOS abrís vuestro regalo envuelto a la vez!</b></li>
+                  <li><b>¡Cuidado con «EXPLOSIÓN FINAL»!</b> Si una persona ha aguantado toda la partida guardando en secreto la carta <b>Explosión Final</b>, puede jugarla <b>DESPUÉS de que todos los regalos estén abiertos</b> y cambiar su trasto por el mejor regalo de la sala.</li>
+                  <li><i>(Única salvación: si la víctima también guardó sin gastar un «Va a ser que no», puede bloquearle la Explosión Final en la cara).</i></li>
+                </ul>
+
+                <div style="display:flex;justify-content:center;padding:3mm 0;">
+                  <img src="ilustraciones/34_explosion_final.svg" alt="Explosión Final" style="width:44mm;height:34mm;object-fit:contain;" />
+                </div>
+              </div>
+
+              <div class="rules-section rules-golden-box" style="border-color:#0066CC;background:#f8fbff;">
+                <h3>7. LA REGLA DE LA CACA (<img src="iconos/caca.svg" alt="Caca" style="width:4.8mm;height:4.8mm;vertical-align:-0.7mm;" /> 8+)</h3>
+                <p>Algunas cartas llevan el icono minimalista <img src="iconos/caca.svg" alt="Caca" style="width:3.6mm;height:3.6mm;vertical-align:-0.5mm;" /> <b>8+</b> en la esquina inferior derecha. Son cartas de caos masivo pensadas para grupos grandes:</p>
+                <table class="balance-table" style="font-size:8pt;margin-top:2mm;">
+                  <thead>
+                    <tr>
+                      <th>Jugadores</th>
+                      <th>¿Cartas 8+?</th>
+                      <th>Mano inicial</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><b>4 a 7</b></td>
+                      <td><b>Quitarlas</b> (54 cartas)</td>
+                      <td><b>3 cartas</b> / persona</td>
+                    </tr>
+                    <tr>
+                      <td><b>8 a 12</b></td>
+                      <td><b>Meter todas</b> (72 cartas)</td>
+                      <td><b>3 cartas</b> / persona</td>
+                    </tr>
+                    <tr>
+                      <td><b>13 a 20+</b></td>
+                      <td><b>Meter todas</b> (72 cartas)</td>
+                      <td><b>2 cartas</b> / persona</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- COLUMNA DERECHA PÁGINA 2 -->
+            <div class="rules-col">
+              <div class="rules-section">
+                <h3>8. CARTAS EN BLANCO (MODO SALVAJE)</h3>
+                <p>El mazo incluye <b>4 Cartas en Blanco oficiales</b> con la misma contraportada naranja detrás. Antes de empezar a barajar, podéis escribir y dibujar encima con rotulador vuestras propias maldades o bromas internas del grupo.</p>
+                <p><i>Ideas rápidas: «Quien lleve calcetines blancos cambia regalo», «Canta un villancico o entrega tu paquete», «El anfitrión elige dos víctimas».</i></p>
+              </div>
+
+              <div class="rules-section">
+                <h3>9. LEYES SAGRADAS DE LA MESA (FAQ)</h3>
+                <ul class="rules-list">
+                  <li><b>¿Puedo tocar, pesar u oler los regalos de otros antes de robar?</b> ¡NO! Está prohibido manosear regalos ajenos salvo que juegues una carta que lo permita expresamente (como <i>Regalo Sherlock</i> o <i>Regalo Báscula</i>).</li>
+                  <li><b>¿Qué pasa si un regalo está «Congelado» o en «Siesta» y sale una rotación global (Chavo, Kilimanjaro, Titanic)?</b> El jugador y su regalo congelado <b>se saltan</b>: todos los demás rotan alrededor suyo sin tocar su paquete.</li>
+                  <li><b>¿Y si traigo algo enorme envuelto en bolsas de basura o papel de periódico?</b> Es 100% legal y altamente recomendable. Mientras no se vea qué es, cuenta como envoltorio oficial.</li>
+                  <li><b>¿Y si la carta «Regalo Duplicado» añade un objeto extra de la casa?</b> Habrá un regalo más que jugadores en la mesa: al terminar, el regalo sobrante se queda sin dueño (¡y su propietario original recupera el trasto de su salón!).</li>
+                </ul>
+              </div>
+
+              <!-- Sello final contraportada miniatura -->
+              <div style="margin-top:auto;border:0.6mm solid #141414;border-radius:3mm;padding:3mm;display:flex;align-items:center;justify-content:space-between;gap:3mm;">
+                <div>
+                  <strong style="font-family:'Shantell Sans',sans-serif;font-size:10.5pt;display:block;">¿LISTOS PARA PERDER AMIGOS?</strong>
+                  <span style="font-size:8pt;color:#52525b;">Envolved cualquier cosa. Barajad bien. Cero piedad.</span>
+                </div>
+                <div style="background:#F37021;color:#FFFFFF;font-weight:900;font-size:8pt;line-height:1.05;padding:2mm 2.5mm;border-radius:2mm;text-align:center;">
+                  RE-GA-<br/>LO-IN-<br/>SER-VI-<br/>BLE
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="rules-page-footer">
+            <span>EL AMIGO INSERVIBLE · DISEÑO MINIMALISTA (AZUL FB2 · NEGRO · NARANJA YR68)</span>
+            <span>PÁGINA 2 DE 2 · REGLAS COMPLETAS</span>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. PLIEGOS A4 DOBLE CARA -->
     <section id="tab-print" class="tab-panel">
       <div class="toolbar no-print">
         <div class="toolbar-group">
           <select id="print-duplex-mode">
-            <option value="alternating">🔄 Doble Cara Directa (Hoja 1 Caras → Hoja 2 Contracarta espejada...)</option>
-            <option value="fronts_plus_one_back">📄 Todas las Hojas de Caras + 1 Hoja de Contracarta al final</option>
+            <option value="alternating">🔄 Doble Cara Directa (Hoja 1 Caras Azules → Hoja 2 Contraportada Naranja espejada...)</option>
+            <option value="fronts_plus_one_back">📄 Todas las Hojas de Caras + 1 Hoja de Contraportada Naranja al final</option>
           </select>
           <select class="art-mode-select">
-            <option value="full">🎨 Con dibujos minimalistas + tus trazos</option>
+            <option value="full">🎨 Con dibujos minimalistas Azul FB2 + tus trazos</option>
             <option value="trace">✏️ Modo Calco (18% opacidad) para dibujar encima en papel</option>
             <option value="blank">⬜ Sin dibujo (espacio blanco para dibujar 100% a mano)</option>
           </select>
         </div>
         <div class="toolbar-group">
-          <button type="button" class="btn btn-orange btn-trigger-print">🖨️ Imprimir / Guardar PDF A4 (Escala 100%)</button>
+          <button type="button" class="btn btn-orange btn-trigger-print">🖨️ Imprimir / Guardar PDF Cartas A4 (100%)</button>
         </div>
       </div>
 
@@ -133,15 +402,15 @@
         <div id="print-stats-banner" style="font-size:14px;margin-bottom:8px;"></div>
         <div style="font-size:12.5px;color:#3f3f46;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;">
           <div>📐 <b>9 cartas por A4 (3×3):</b> Tamaño Póker <b>63 × 88 mm</b> centrado al milímetro exacto (márgenes 10,5 mm izq/der y 16,5 mm sup/inf).</div>
+          <div>🎨 <b>Minimalismo de tintas:</b> Caras delanteras solo en <b>Azul FB2 + Texto Negro</b>; contraportada gigante en <b>Naranja YR68</b> sobre blanco.</div>
           <div>🖨️ <b>En imprenta digital:</b> Cartulina blanca mate de <b>300 g/m²</b>, escala <b>100% (Tamaño real)</b>, doble cara <b>Voltear por el borde largo</b>.</div>
-          <div>💩 <b>Escalado de jugadores:</b> Incluye <b>4 Cartas en Blanco</b> para reglas propias y <b>18 cartas con 💩</b> en la esquina para grupos de 8+ personas.</div>
         </div>
       </div>
 
       <div id="print-sheets-container" class="print-sheets-preview"></div>
     </section>
 
-    <!-- 4. SANDBOX JUGABLE -->
+    <!-- 5. SANDBOX JUGABLE -->
     <section id="tab-sandbox" class="tab-panel">
       <div id="party-timer-banner" class="timer-banner"></div>
 
@@ -191,12 +460,12 @@
       </div>
     </section>
 
-    <!-- 5. LABORATORIO DE JUGADORES Y REGLAS -->
+    <!-- 6. SIMULADOR DE EQUILIBRIO -->
     <section id="tab-balance" class="tab-panel">
       <div class="info-panel" style="margin-bottom:20px;">
         <h3>🔬 Simulador de Jugabilidad (800 partidas)</h3>
         <div class="toolbar-group" style="margin-bottom:12px;">
-          <label style="font-size:13px;font-weight:800;">Jugadores con regalo:
+          <label style="font-size:13px;font-weight:800;">Jugadores con regalo envuelto:
             <input type="number" id="lab-players" value="10" min="3" max="24" style="width:66px;" />
           </label>
           <label style="font-size:13px;font-weight:800;">Cartas por persona:
@@ -211,8 +480,8 @@
         <div id="lab-custom-result" style="background:#fafafa;border:1.5px solid var(--ink);border-radius:10px;padding:12px 15px;"></div>
       </div>
 
-      <div class="info-panel" style="margin-bottom:20px;">
-        <h3>💩 Cómo funciona el Icono de la Caca y cuántos jugadores admite</h3>
+      <div class="info-panel">
+        <h3>💩 Escalado de Jugadores con el Icono de la Caca</h3>
         <table class="balance-table">
           <thead>
             <tr>
@@ -231,7 +500,7 @@
               <td><b>3 cartas</b></td>
               <td>15 – 22 min</td>
               <td>⭐ <b>93 / 100</b></td>
-              <td>Apartad las 18 cartas que llevan la <b>💩</b> en la esquina inferior derecha. Queda un mazo directo y afilado sin cartas de multitud.</td>
+              <td>Apartad las 18 cartas que llevan la <b>💩</b> en la esquina inferior derecha. Queda un mazo directo y afilado.</td>
             </tr>
             <tr style="background:#fff7ed;">
               <td><b>8 – 12 jugadores</b><br/><small>🏆 Punto Dulce</small></td>
@@ -239,7 +508,7 @@
               <td><b>3 cartas</b></td>
               <td>25 – 35 min</td>
               <td>🔥 <b>98 / 100</b></td>
-              <td>¡Meted todas las cartas con <b>💩</b>! Añaden escudos extra y eventos masivos (<i>Kilimanjaro, Titanic, Bomba 4s</i>) ideales para mesa grande.</td>
+              <td>¡Meted todas las cartas con <b>💩</b>! Añaden escudos extra y eventos masivos ideales para mesa grande.</td>
             </tr>
             <tr>
               <td><b>13 – 20+ jugadores</b></td>
@@ -247,7 +516,7 @@
               <td><b>2 cartas</b></td>
               <td>30 – 40 min</td>
               <td>🎉 <b>95 / 100</b></td>
-              <td>Con más de 12 personas, repartid <b>2 cartas por persona</b> en vez de 3: todos participan sin esperas largas entre turnos.</td>
+              <td>Con más de 12 personas, repartid <b>2 cartas por persona</b> en vez de 3: ritmo eléctrico sin esperas largas.</td>
             </tr>
           </tbody>
         </table>
@@ -255,58 +524,55 @@
     </section>
   </main>
 
-  <!-- MODAL DE DIBUJO A MANO (3 COLORES) -->
+  <!-- MODAL DE DIBUJO A MANO -->
   <div id="draw-modal" class="modal-backdrop no-print">
     <div class="modal-card">
       <div class="modal-header">
-        <h2 id="draw-modal-title">✏️ Dibujar a Mano encima</h2>
-        <button type="button" class="btn btn-sm" id="btn-draw-close">✕ Cerrar</button>
+        <h2 id="draw-modal-title">✏️ Dibujar a mano sobre la carta</h2>
+        <button type="button" class="btn btn-sm" id="btn-draw-close">✖ Cerrar</button>
       </div>
+
       <div class="draw-workspace">
-        <div class="toolbar" style="width:100%;margin-bottom:4px;padding:10px 14px;">
-          <div class="toolbar-group">
-            <button type="button" class="btn btn-sm btn-black" data-draw-tool="pen">🖊️ Trazo a Mano</button>
-            <button type="button" class="btn btn-sm" data-draw-tool="eraser">🧽 Goma</button>
-            <label style="font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:5px;">
-              Grosor:
-              <input type="range" id="draw-size" min="2" max="22" value="5" style="width:80px;" />
-              <span id="draw-size-label">5 px</span>
-            </label>
-          </div>
-          <div class="toolbar-group">
-            <span style="font-size:11.5px;font-weight:800;">3 Tintas oficiales:</span>
-            <div id="draw-swatches" style="display:flex;gap:8px;align-items:center;"></div>
-          </div>
+        <div class="toolbar-group">
+          <span style="font-size:12px;font-weight:800;">Tintas:</span>
+          <div id="draw-swatches" style="display:inline-flex;gap:6px;align-items:center;"></div>
+
+          <button type="button" class="btn btn-sm btn-black" data-draw-tool="pen">🖊️ Rotulador</button>
+          <button type="button" class="btn btn-sm" data-draw-tool="eraser">🧽 Goma</button>
+
+          <label style="font-size:12px;font-weight:700;">Grosor:
+            <input type="range" id="draw-size" min="2" max="18" value="4" style="width:75px;vertical-align:middle;" />
+            <span id="draw-size-label">4 px</span>
+          </label>
+
+          <button type="button" class="btn btn-sm" id="btn-draw-undo">↩ Deshacer</button>
+          <button type="button" class="btn btn-sm" id="btn-draw-clear">🗑️ Limpiar trazos</button>
         </div>
 
-        <div class="toolbar" style="width:100%;margin-bottom:6px;padding:8px 14px;">
-          <div class="toolbar-group">
-            <label style="font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:6px;">
-              👁️ Opacidad dibujo base:
-              <input type="range" id="draw-base-opacity" min="0" max="100" value="100" style="width:100px;" />
-              <span id="draw-base-opacity-label">100%</span>
-            </label>
-            <small style="color:#64748b;">(Bájalo al 20% para calcar tu propio dibujo encima y luego ponlo a 0%)</small>
-          </div>
-          <div class="toolbar-group">
+        <div class="draw-stage">
+          <img id="draw-base-img" class="draw-base-preview" alt="Guía base" />
+          <canvas id="hand-canvas" width="560" height="380"></canvas>
+        </div>
+
+        <div class="toolbar-group" style="justify-content:space-between;width:100%;max-width:560px;">
+          <label style="font-size:12px;font-weight:800;">
+            Opacidad dibujo base (0% = solo tu dibujo):
+            <input type="range" id="draw-base-opacity" min="0" max="100" value="100" style="width:110px;vertical-align:middle;" />
+            <span id="draw-base-opacity-label">100%</span>
+          </label>
+
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
             <label class="btn btn-sm" style="margin:0;">
               📸 Subir foto papel
               <input type="file" id="draw-upload-input" accept="image/*" style="display:none;" />
             </label>
-            <button type="button" class="btn btn-sm" id="btn-clean-paper">✨ Limpiar fondo papel</button>
-            <button type="button" class="btn btn-sm" id="btn-draw-undo">↩️ Deshacer</button>
-            <button type="button" class="btn btn-sm" id="btn-draw-clear">🗑️ Limpiar</button>
+            <button type="button" class="btn btn-sm" id="btn-clean-paper" title="Elimina el fondo gris de una foto hecha al papel">✨ Limpiar fondo papel</button>
+            <button type="button" class="btn btn-sm" id="btn-draw-download">⬇️ PNG</button>
           </div>
         </div>
 
-        <div class="draw-stage">
-          <img id="draw-base-img" class="draw-base-preview" src="" alt="Base" />
-          <canvas id="hand-canvas" width="840" height="570"></canvas>
-        </div>
-
-        <div style="display:flex;justify-content:space-between;width:100%;margin-top:6px;">
-          <button type="button" class="btn" id="btn-draw-download">⬇️ Descargar dibujo aparte (.PNG)</button>
-          <button type="button" class="btn btn-orange" id="btn-draw-save">💾 Guardar en la Carta</button>
+        <div style="display:flex;justify-content:flex-end;gap:10px;width:100%;max-width:560px;">
+          <button type="button" class="btn btn-blue" id="btn-draw-save">✅ Aplicar dibujo a la carta</button>
         </div>
       </div>
     </div>
@@ -316,55 +582,53 @@
   <div id="text-modal" class="modal-backdrop no-print">
     <div class="modal-card" style="max-width:780px;">
       <div class="modal-header">
-        <h2>📝 Editar Texto y Formato de Carta</h2>
-        <button type="button" class="btn btn-sm" id="btn-ed-close">✕ Cerrar</button>
+        <h2>📝 Editar Carta</h2>
+        <button type="button" class="btn btn-sm" id="btn-ed-close">✖ Cerrar</button>
       </div>
+
       <div class="editor-grid">
         <div>
           <div class="form-field">
-            <label>Título</label>
+            <label>Título grande de la carta (en Negro)</label>
             <input type="text" id="ed-title" />
-          </div>
-          <div class="form-field">
-            <label>Subtítulo</label>
-            <input type="text" id="ed-subtitle" />
           </div>
           <div style="display:grid;grid-template-columns:1fr 110px;gap:10px;">
             <div class="form-field">
-              <label>Color (Regla 3 Colores)</label>
+              <label>Tipo de jugada (para Sandbox y etiqueta ⚡)</label>
               <select id="ed-category">
-                <option value="naranja">🟠 Naranja YR68 (Robo / Caos)</option>
-                <option value="azul">🔵 Azul FB2 (Escudo / Táctica)</option>
-                <option value="negro">⚫ Negro Clásico (Reto / Comodín)</option>
+                <option value="naranja">Acción / Robo en tu turno</option>
+                <option value="azul">Escudo Instantáneo (⚡) o Táctica</option>
+                <option value="negro">Reto, Maldición o Carta en Blanco</option>
               </select>
             </div>
             <div class="form-field">
-              <label>Copias mazo</label>
+              <label>Copias en mazo</label>
               <input type="number" id="ed-copies" min="0" max="18" />
             </div>
           </div>
-          <div class="form-field">
-            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;text-transform:none;font-size:13px;">
+          <div style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;">
+            <label style="display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;">
+              <input type="checkbox" id="ed-instant" />
+              ⚡ Mostrar etiqueta «EN CUALQUIER MOMENTO»
+            </label>
+            <label style="display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;">
               <input type="checkbox" id="ed-poop" />
-              💩 Poner Caca en la esquina (solo para partidas de +X jugadores)
+              💩 Poner Caca en la esquina (+8 jugadores)
             </label>
           </div>
           <div class="form-field">
-            <label>Regla de la carta</label>
+            <label>Texto de la regla (en Negro)</label>
             <textarea id="ed-rule" rows="3"></textarea>
           </div>
           <div class="form-field">
-            <label>Frase minimalista inferior</label>
-            <input type="text" id="ed-quote" />
-          </div>
-          <div class="form-field">
-            <label>Archivo de dibujo aparte (SVG o PNG)</label>
+            <label>Archivo de dibujo independiente (SVG Azul FB2 o PNG)</label>
             <input type="text" id="ed-artwork" />
           </div>
-          <button type="button" class="btn btn-orange" id="btn-ed-save" style="margin-top:6px;">💾 Guardar Cambios</button>
+          <button type="button" class="btn btn-blue" id="btn-ed-save">💾 Guardar Cambios</button>
         </div>
+
         <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
-          <span style="font-size:11px;font-weight:800;text-transform:uppercase;color:#64748b;">Vista previa</span>
+          <span style="font-size:11px;font-weight:800;text-transform:uppercase;color:#52525b;">Vista previa</span>
           <div id="ed-live-preview"></div>
         </div>
       </div>

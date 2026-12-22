@@ -1,28 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- PASO A LA DERECHA | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(88,124) scale(0.76,0.76)">
-<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<path d="M 6 -36 L 20 -31 M 44 -36 L 30 -31" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><circle cx="14" cy="-29" r="3.2" fill="#141414"/><circle cx="36" cy="-29" r="3.2" fill="#141414"/>
-<ellipse cx="28" cy="-17" rx="8" ry="6" fill="#141414"/>
-<path d="M 10 2 Q 38 10 58 -2 M 58 -2 L 65 -7 M 58 -2 L 67 -1 M 58 -2 L 64 5 M 28 12 Q 48 18 62 10" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"/>
-</g><g transform="translate(194,122) rotate(8) scale(0.82)">
-      <!-- Caras 3D -->
-      <polygon points="0,-24 32,-12 0,0 -32,-12" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="-32,-12 0,0 0,34 -32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <polygon points="32,-12 0,0 0,34 32,20" fill="#F37021" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/>
-      <!-- Cintas cruzadas -->
-      <path d="M -16,-18 L 16,-6 V 27 M 16,-18 L -16,-6 V 27" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Lazo doble orgánico arriba -->
-      <path d="M 0,-13 C -18,-34 -28,-16 -3,-12 C -22,-8 -14,2 0,-12 C 14,2 22,-8 3,-12 C 28,-16 18,-34 0,-13 Z"
-            fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
-    </g><path d="M 68 48 H 212 M 212 48 L 190 32 M 212 48 L 190 64" fill="none" stroke="#F37021" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <line x1="56" y1="46" x2="202" y2="46" stroke-width="3.8"/>
+      <path d="M 184 34 L 204 46 L 184 58" stroke-width="3.8"/>
+      <!-- Cinta transportadora con rodillos -->
+      <rect x="38" y="144" width="184" height="20" rx="10" fill="#FFFFFF"/>
+      <circle cx="58" cy="154" r="4" fill="#0066CC" stroke="none"/>
+      <circle cx="106" cy="154" r="4" fill="#0066CC" stroke="none"/>
+      <circle cx="154" cy="154" r="4" fill="#0066CC" stroke="none"/>
+      <circle cx="202" cy="154" r="4" fill="#0066CC" stroke="none"/>
+      <!-- 3 paquetes diferentes viajando a la derecha -->
+      <g transform="translate(68,122) rotate(0)">
+      <path d="M -13.0 -9.9 H 13.0 V 19.0 H -13.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-15.0" y="-19.0" width="30.0" height="9.1" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-19.0" x2="0" y2="19.0" stroke-width="2.8"/>
+      <line x1="-13.0" y1="2.0" x2="13.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -19.0 C -9.0 -28.9, -10.3 -17.0, 0 -19.0 C 10.3 -17.0, 9.0 -28.9, 0 -19.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <g transform="translate(130,128) rotate(0)">
+      <path d="M -17.0 -5.0 H 17.0 V 13.0 H -17.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-19.0" y="-13.0" width="38.0" height="8.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-13.0" x2="0" y2="13.0" stroke-width="2.8"/>
+      <line x1="-17.0" y1="2.0" x2="17.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -13.0 C -10.6 -21.0, -12.2 -11.0, 0 -13.0 C 12.2 -11.0, 10.6 -21.0, 0 -13.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+      <g transform="translate(190,118) rotate(0)">
+      <path d="M -12.0 -12.0 H 12.0 V 23.0 H -12.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-14.0" y="-23.0" width="28.0" height="11.0" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-23.0" x2="0" y2="23.0" stroke-width="2.8"/>
+      <line x1="-12.0" y1="2.0" x2="12.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -23.0 C -9.0 -35.0, -10.3 -21.0, 0 -23.0 C 10.3 -21.0, 9.0 -35.0, 0 -23.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+    
   </g>
 </svg>

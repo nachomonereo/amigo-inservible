@@ -1,18 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- REGALO BRINDIS | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(108,120) scale(0.82,0.82)">
-<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<path d="M 6 -36 L 20 -31 M 44 -36 L 30 -31" stroke="#141414" stroke-width="3.6" stroke-linecap="round"/><circle cx="14" cy="-29" r="3.2" fill="#141414"/><circle cx="36" cy="-29" r="3.2" fill="#141414"/>
-<path d="M 6 -20 C 12 -6, 36 -6, 42 -20 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
-<path d="M 10 2 Q 38 10 58 -2 M 58 -2 L 65 -7 M 58 -2 L 67 -1 M 58 -2 L 64 5 M 28 12 Q 48 18 62 10" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"/>
-</g><g transform="translate(198,104) rotate(10)"><polygon points="-20,-28 20,-28 13,26 -13,26" fill="#FFFFFF" stroke="#141414" stroke-width="4.2" stroke-linejoin="round"/><polygon points="-15,-8 15,-8 11,22 -11,22" fill="#F37021"/></g>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <line x1="130.0" y1="30.0" x2="130.0" y2="18.0" stroke-width="2.3"/><line x1="143.3" y1="39.7" x2="154.7" y2="36.0" stroke-width="2.3"/><line x1="138.2" y1="55.3" x2="145.3" y2="65.0" stroke-width="2.3"/><line x1="121.8" y1="55.3" x2="114.7" y2="65.0" stroke-width="2.3"/><line x1="116.7" y1="39.7" x2="105.3" y2="36.0" stroke-width="2.3"/>
+      <!-- Dos vasos de chupito / copas chocando -->
+      <g transform="translate(104,76) rotate(16)">
+        <polygon points="-18,-26 18,-26 12,22 -12,22" fill="#FFFFFF"/>
+        <line x1="-14" y1="-8" x2="14" y2="-8" stroke-width="2.3"/>
+      </g>
+      <g transform="translate(156,76) rotate(-16)">
+        <polygon points="-18,-26 18,-26 12,22 -12,22" fill="#FFFFFF"/>
+        <line x1="-14" y1="-6" x2="14" y2="-10" stroke-width="2.3"/>
+      </g>
+      <g transform="translate(130,148) rotate(0)">
+      <path d="M -24.0 -10.4 H 24.0 V 20.0 H -24.0 Z" fill="#FFFFFF"/>
+      
+      <rect x="-26.0" y="-20.0" width="52.0" height="9.6" rx="2" fill="#FFFFFF"/>
+      <line x1="0" y1="-20.0" x2="0" y2="20.0" stroke-width="2.8"/>
+      <line x1="-24.0" y1="2.0" x2="24.0" y2="2.0" stroke-width="2.5"/>
+      <path d="M 0 -20.0 C -14.6 -30.4, -16.7 -18.0, 0 -20.0 C 16.7 -18.0, 14.6 -30.4, 0 -20.0 Z" fill="#FFFFFF" stroke-width="2.8"/>
+    </g>
+    
   </g>
 </svg>

@@ -1,6 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190">
-  <!-- REGALO DUPLICADO | Dibujo minimalista independiente sobre blanco -->
-  <g id="dibujo">
-    <line x1="140" y1="44" x2="140" y2="128" stroke="#141414" stroke-width="5" stroke-linecap="round"/><path d="M 106 154 C 106 126, 174 126, 174 154 Z" fill="#F37021" stroke="#141414" stroke-width="3.4" stroke-linejoin="round"/><path d="M 140 78 C 122 62, 118 82, 140 78 C 162 82, 158 62, 140 78 Z" fill="none" stroke="#0066CC" stroke-width="3.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
+  <defs>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <line x1="185.2" y1="97.7" x2="196.5" y2="101.8" stroke-width="2.3"/><line x1="161.4" y1="123.7" x2="166.5" y2="134.6" stroke-width="2.3"/><line x1="126.3" y1="125.2" x2="122.2" y2="136.5" stroke-width="2.3"/><line x1="100.3" y1="101.4" x2="89.4" y2="106.5" stroke-width="2.3"/><line x1="98.8" y1="66.3" x2="87.5" y2="62.2" stroke-width="2.3"/><line x1="122.6" y1="40.3" x2="117.5" y2="29.4" stroke-width="2.3"/><line x1="157.7" y1="38.8" x2="161.8" y2="27.5" stroke-width="2.3"/><line x1="183.7" y1="62.6" x2="194.6" y2="57.5" stroke-width="2.3"/>
+      <!-- Palo y ventosa del desatascador -->
+      <rect x="137" y="34" width="10" height="96" rx="3" fill="#FFFFFF"/>
+      <path d="M 106 156 C 106 128 178 128 178 156 Z" fill="#FFFFFF"/>
+      <rect x="100" y="156" width="84" height="9" rx="3" fill="#FFFFFF"/>
+      <!-- Lazo enorme de regalo atado al palo -->
+      <path d="M 142 74 C 110 48 104 88 142 76 C 180 88 174 48 142 74 Z" fill="#FFFFFF"/>
+      <path d="M 142 76 L 126 98 M 142 76 L 158 98" stroke-width="2.6"/>
+      <!-- Mano sujetando el mango estilo Ace of Wands -->
+      <path d="M 74 108 H 134 C 146 108 146 124 134 124 H 74 Z" fill="#FFFFFF"/>
+      <g transform="translate(74,116) rotate(90)">
+      <rect x="-13.0" y="0" width="26.0" height="6" rx="2" fill="#FFFFFF"/>
+      <line x1="-9.0" y1="6" x2="-10.0" y2="19" stroke-width="2.2"/><line x1="-3.0" y1="6" x2="-4.0" y2="19" stroke-width="2.2"/><line x1="3.0" y1="6" x2="2.0" y2="19" stroke-width="2.2"/><line x1="9.0" y1="6" x2="8.0" y2="19" stroke-width="2.2"/>
+    </g>
+    
   </g>
 </svg>

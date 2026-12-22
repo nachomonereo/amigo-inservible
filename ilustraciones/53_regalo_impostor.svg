@@ -1,18 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200">
-  <!-- EL ARBITRAJE | Ilustración cómica minimalista estilo Flork / Nano Banana -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <rect width="260" height="200" fill="#FFFFFF"/>
   <defs>
-    <filter id="handdrawn" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="hand" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#handdrawn)">
-    <g transform="translate(124,122) scale(0.82,0.82)">
-<path d="M -18 42 L -20 66 M -26 66 H -13 M 16 42 L 18 66 M 12 66 H 25" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/>
-<path d="M -36 36 C -38 -12, -26 -48, 12 -50 C 40 -51, 56 -38, 56 -26 C 56 -16, 40 -14, 34 -13 C 38 6, 40 24, 36 38 C 18 44, -18 44, -36 36 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/>
-<rect x="4" y="-38" width="20" height="12" rx="3" fill="#141414"/><rect x="28" y="-38" width="20" height="12" rx="3" fill="#141414"/><line x1="-8" y1="-33" x2="48" y2="-33" stroke="#141414" stroke-width="3.4"/>
-<path d="M 6 -20 C 12 -6, 36 -6, 42 -20 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3.6" stroke-linejoin="round"/>
-<path d="M 10 2 Q 38 10 58 -2 M 58 -2 L 65 -7 M 58 -2 L 67 -1 M 58 -2 L 64 5 M 28 12 Q 48 18 62 10" fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"/>
-</g><polygon points="104,72 114,44 130,60 144,38 158,60 174,44 180,72" fill="#F37021" stroke="#141414" stroke-width="3.8" stroke-linejoin="round"/>
+  <g filter="url(#hand)" stroke="#0066CC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <g transform="translate(114,86) rotate(0)">
+      <circle cx="0" cy="0" r="20" fill="#FFFFFF"/>
+      <path d="M -12 -8 L -4 -4 M 12 -8 L 4 -4" stroke-width="2.6"/><circle cx="-7" cy="-2" r="2.2" fill="#0066CC" stroke="none"/><circle cx="7" cy="-2" r="2.2" fill="#0066CC" stroke="none"/><path d="M -7 5 Q 0 12 8 4" stroke-width="2.5"/>
+    </g>
+      <!-- Camiseta rayada de árbitro -->
+      <rect x="92" y="106" width="44" height="58" rx="4" fill="#FFFFFF"/>
+      <line x1="104" y1="106" x2="104" y2="164" stroke-width="2.4"/>
+      <line x1="114" y1="106" x2="114" y2="164" stroke-width="2.4"/>
+      <line x1="124" y1="106" x2="124" y2="164" stroke-width="2.4"/>
+      <!-- Mano alzando tarjeta de arbitraje + silbato -->
+      <path d="M 136 120 L 172 82" />
+      <rect x="162" y="42" width="28" height="40" rx="3" fill="#FFFFFF"/>
+      <line x1="198.0" y1="62.0" x2="206.0" y2="62.0" stroke-width="2.3"/><line x1="187.0" y1="81.1" x2="191.0" y2="88.0" stroke-width="2.3"/><line x1="165.0" y1="81.1" x2="161.0" y2="88.0" stroke-width="2.3"/><line x1="154.0" y1="62.0" x2="146.0" y2="62.0" stroke-width="2.3"/><line x1="165.0" y1="42.9" x2="161.0" y2="36.0" stroke-width="2.3"/><line x1="187.0" y1="42.9" x2="191.0" y2="36.0" stroke-width="2.3"/>
+      <circle cx="138" cy="94" r="5" fill="#FFFFFF" stroke-width="2.3"/>
+    
   </g>
 </svg>
