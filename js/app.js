@@ -5,7 +5,7 @@
    - Manual Ilustrado de LAS REGLAS en A4 (2 páginas = 1 hoja doble cara)
    ========================================================================== */
 (function () {
-  const STORAGE_KEY = "amigo_inservible_minimal_v4";
+  const STORAGE_KEY = "amigo_inservible_minimal_v5";
 
   let appState = null;
   let filterOrigin = "all";

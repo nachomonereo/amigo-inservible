@@ -1,17 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
-  <rect width="260" height="200" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
+  <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="nb" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#nb)" stroke="#141414" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(118,106) rotate(0) scale(0.82,0.82)"><line x1="38.0" y1="-22.0" x2="36.0" y2="-64.0" stroke="#141414" stroke-width="4.0"/><circle cx="36.0" cy="-64.0" r="4.6" fill="#141414"/><line x1="36.0" y1="-64.0" x2="30.6" y2="-73.9" stroke="#141414" stroke-width="3.5"/><line x1="36.0" y1="-64.0" x2="40.4" y2="-74.3" stroke="#141414" stroke-width="3.5"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><line x1="-18.0" y1="22.0" x2="-26.0" y2="-54.0" stroke="#141414" stroke-width="4.0"/><circle cx="-26.0" cy="-54.0" r="4.6" fill="#141414"/><line x1="-26.0" y1="-54.0" x2="-32.0" y2="-63.5" stroke="#141414" stroke-width="3.5"/><line x1="-26.0" y1="-54.0" x2="-22.2" y2="-64.6" stroke="#141414" stroke-width="3.5"/></g>
-      <rect x="74" y="156" width="104" height="20" rx="3" fill="#0066CC" stroke="#141414" stroke-width="3"/>
-      <path d="M 186 78 C 202 68 206 94 188 90" stroke="#0066CC" stroke-width="2" stroke-dasharray="3 3"/>
-      <circle cx="182" cy="90" r="3.5" fill="#141414"/>
+      <g transform="translate(120,104) rotate(0) scale(0.84,0.84)"><g transform="translate(26,-6) rotate(-52.6)">
+      <path d="M 0 -5.5 L 42.8 -4.5 L 42.8 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
+      <line x1="0" y1="-5.2" x2="40.8" y2="-4.5" stroke-width="4.6"/>
+      <line x1="0" y1="5.2" x2="40.8" y2="4.5" stroke-width="4.6"/>
+      <path d="M 38.8 -6 C 50.8 -12, 54.8 -4, 45.8 -2 C 56.8 -3, 57.8 4, 46.8 3 C 55.8 5, 53.8 11, 39.8 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
+    </g><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 48 -10, 38 -9 C 44 16, 46 46, 44 76 Z" fill="#FFFFFF" stroke="none"/><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 46 -10, 36 -9 C 42 16, 45 46, 44 76" fill="none"/><line x1="2" y1="-34" x2="20" y2="-34" stroke-width="4.8"/><line x1="32" y1="-35" x2="50" y2="-35" stroke-width="4.8"/><circle cx="11" cy="-30" r="4" fill="#141414" stroke="none"/><circle cx="41" cy="-31" r="4" fill="#141414" stroke="none"/><path d="M -2 -12 Q 24 -14 44 -11" fill="none" stroke-width="4.8"/><g transform="translate(-18,-2) rotate(-127.9)">
+      <path d="M 0 -5.5 L 45.6 -4.5 L 45.6 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
+      <line x1="0" y1="-5.2" x2="43.6" y2="-4.5" stroke-width="4.6"/>
+      <line x1="0" y1="5.2" x2="43.6" y2="4.5" stroke-width="4.6"/>
+      <path d="M 41.6 -6 C 53.6 -12, 57.6 -4, 48.6 -2 C 59.6 -3, 60.6 4, 49.6 3 C 58.6 5, 56.6 11, 42.6 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
+    </g></g>
+      <rect x="68" y="154" width="116" height="22" rx="4" fill="#0066CC"/>
+      <circle cx="192" cy="84" r="4.5" fill="#141414" stroke="none"/>
     
   </g>
 </svg>

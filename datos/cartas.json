@@ -75,7 +75,7 @@
       "poop_plus": false,
       "rule": "Cambia tu regalo por el regalo más pequeño que haya ahora mismo en la partida.",
       "quote": "Chiquitito pero sospechoso.",
-      "artwork": "ilustraciones/01_regalo_minion.svg",
+      "artwork": "ilustraciones/01_regalo_minion.png",
       "sim_effect": "swap_trait",
       "is_instant": false
     },
@@ -90,7 +90,7 @@
       "poop_plus": false,
       "rule": "Mantén tu regalo sobre la cabeza hasta que te lo roben. Si se cae, pierdes tu próximo turno.",
       "quote": "Dignidad cero, equilibrio diez.",
-      "artwork": "ilustraciones/02_regalo_equilibrista.svg",
+      "artwork": "ilustraciones/02_regalo_equilibrista.png",
       "sim_effect": "curse",
       "is_instant": false
     },
@@ -106,7 +106,7 @@
       "poop_extra_copies": 1,
       "rule": "Úsala como escudo instantáneo para cancelar la acción de otra carta (incluso otro «Va a ser que no»).",
       "quote": "Hoy no.",
-      "artwork": "ilustraciones/03_va_a_ser_que_no.svg",
+      "artwork": "ilustraciones/03_va_a_ser_que_no.png",
       "sim_effect": "nope",
       "is_instant": true
     },
@@ -211,7 +211,7 @@
       "poop_plus": false,
       "rule": "Resucita una carta cualquiera del montón de descartes y úsala de inmediato.",
       "quote": "Todavía sirve.",
-      "artwork": "ilustraciones/10_regalo_caducado.svg",
+      "artwork": "ilustraciones/10_regalo_caducado.png",
       "sim_effect": "revive_card",
       "is_instant": false
     },
@@ -226,7 +226,7 @@
       "poop_plus": false,
       "rule": "Cuando te quiten tu regalo, juega esta carta: vuelve inmediatamente a tus manos.",
       "quote": "Ida y vuelta.",
-      "artwork": "ilustraciones/11_regalo_bumeran.svg",
+      "artwork": "ilustraciones/11_regalo_bumeran.png",
       "sim_effect": "boomerang",
       "is_instant": true
     },
@@ -347,7 +347,7 @@
       "poop_plus": true,
       "rule": "Debes buscar un objeto aleatorio de la casa donde estáis y añadirlo como regalo extra.",
       "quote": "¿Quién ha envuelto una patata?",
-      "artwork": "ilustraciones/19_regalo_duplicado.svg",
+      "artwork": "ilustraciones/19_regalo_duplicado.png",
       "sim_effect": "curse",
       "is_instant": false
     },
@@ -377,7 +377,7 @@
       "poop_plus": false,
       "rule": "Elige a otros dos jugadores cualesquiera para que intercambien sus regalos entre ellos.",
       "quote": "Ver el mundo arder.",
-      "artwork": "ilustraciones/21_intercambio_almas.svg",
+      "artwork": "ilustraciones/21_intercambio_almas.png",
       "sim_effect": "third_party_swap",
       "is_instant": false
     },
@@ -482,7 +482,7 @@
       "poop_plus": false,
       "rule": "Cierra los ojos, da una vuelta y roba al tacto el primer regalo que consigas tocar.",
       "quote": "Eso no es un paquete, es una rodilla.",
-      "artwork": "ilustraciones/28_regalo_cegato.svg",
+      "artwork": "ilustraciones/28_regalo_cegato.png",
       "sim_effect": "random_steal",
       "is_instant": false
     },
@@ -497,7 +497,7 @@
       "poop_plus": true,
       "rule": "Ronda rápida: quien no sepa decir un Pokémon sin repetir en 3 segundos cambia regalo como tú digas.",
       "quote": "Pikachu ya lo han dicho.",
-      "artwork": "ilustraciones/29_regalo_pokemon.svg",
+      "artwork": "ilustraciones/29_regalo_pokemon.png",
       "sim_effect": "third_party_swap",
       "is_instant": false
     },
@@ -618,7 +618,7 @@
       "poop_plus": false,
       "rule": "Señala cualquier regalo: su dueño debe levantarse, traértelo haciendo una reverencia y llevarse el tuyo.",
       "quote": "Cinco estrellas al repartidor.",
-      "artwork": "ilustraciones/37_amazon_prime.svg",
+      "artwork": "ilustraciones/37_amazon_prime.png",
       "sim_effect": "steal_target",
       "is_instant": false
     },
@@ -754,7 +754,7 @@
       "poop_plus": false,
       "rule": "Tu regalo se echa la siesta: reclínate tranquilo, nadie puede robarte ni tú robar durante 1 ronda.",
       "quote": "Cinco minutitos más.",
-      "artwork": "ilustraciones/46_regalo_siesta.svg",
+      "artwork": "ilustraciones/46_regalo_siesta.png",
       "sim_effect": "freeze",
       "is_instant": false
     },
@@ -769,7 +769,7 @@
       "poop_plus": true,
       "rule": "Quítale el regalo a quien tenga cara de más felicidad y dáselo a quien tenga cara de mayor desgracia.",
       "quote": "Reparto equitativo.",
-      "artwork": "ilustraciones/47_robin_hood.svg",
+      "artwork": "ilustraciones/47_robin_hood.png",
       "sim_effect": "third_party_swap",
       "is_instant": false
     },
