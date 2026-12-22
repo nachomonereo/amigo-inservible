@@ -211,7 +211,7 @@
       "poop_plus": false,
       "rule": "Resucita una carta cualquiera del montón de descartes y úsala de inmediato.",
       "quote": "Todavía sirve.",
-      "artwork": "ilustraciones/10_regalo_caducado.png",
+      "artwork": "ilustraciones/10_regalo_caducado.svg",
       "sim_effect": "revive_card",
       "is_instant": false
     },
@@ -377,7 +377,7 @@
       "poop_plus": false,
       "rule": "Elige a otros dos jugadores cualesquiera para que intercambien sus regalos entre ellos.",
       "quote": "Ver el mundo arder.",
-      "artwork": "ilustraciones/21_intercambio_almas.png",
+      "artwork": "ilustraciones/21_intercambio_almas.svg",
       "sim_effect": "third_party_swap",
       "is_instant": false
     },

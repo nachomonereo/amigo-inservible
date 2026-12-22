@@ -1,14 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
   <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="nb" x="-6%" y="-6%" width="112%" height="112%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="5" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.05" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#nb)" stroke="#141414" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#ink)" stroke="#141414" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(120,122) rotate(0) scale(1.05,1.05)"><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 48 -10, 38 -9 C 44 16, 46 46, 44 76 Z" fill="#FFFFFF" stroke="none"/><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 46 -10, 36 -9 C 42 16, 45 46, 44 76" fill="none"/><circle cx="10" cy="-34" r="4.2" fill="#141414" stroke="none"/><circle cx="42" cy="-36" r="4.2" fill="#141414" stroke="none"/><path d="M 0 -15 Q 8 -22 16 -15 Q 24 -8 32 -15 Q 40 -22 48 -15" fill="none" stroke-width="4.6"/><path d="M -56 -28 C -68 -24 -66 -16 -55 -22 Z" fill="#0066CC" stroke-width="3.2"/><path d="M 70 -36 C 82 -32 80 -24 69 -30 Z" fill="#0066CC" stroke-width="3.2"/><rect x="-2" y="-24" width="54" height="14" rx="3" fill="#0066CC" transform="rotate(16 25 -17)"/><rect x="-2" y="-24" width="54" height="14" rx="3" fill="#0066CC" transform="rotate(-16 25 -17)"/></g>
+      <path d="M 76 132 Q 48 108 44 80" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="44" cy="80" r="5.6" fill="#141414" stroke="none"/>
+      <path d="M 164 128 Q 194 106 200 78" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="200" cy="78" r="5.6" fill="#141414" stroke="none"/>
+      <g transform="translate(118,122) rotate(0) scale(1.05,1.05)"><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72 Z" fill="#FFFFFF" stroke="none"/><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72" fill="none"/><circle cx="10" cy="-38" r="6.5" fill="#FFFFFF" stroke-width="3.8"/><circle cx="10" cy="-38" r="2.5" fill="#141414" stroke="none"/><circle cx="40" cy="-40" r="6.5" fill="#FFFFFF" stroke-width="3.8"/><circle cx="40" cy="-40" r="2.5" fill="#141414" stroke="none"/></g>
+      <!-- Dos tiras de cinta azul en X colocadas exactamente sobre la boca, debajo de los ojos -->
+      <g transform="translate(144,104)">
+        <rect x="-26" y="-6" width="52" height="12" rx="3" fill="#0066CC" transform="rotate(15)"/>
+        <rect x="-26" y="-6" width="52" height="12" rx="3" fill="#0066CC" transform="rotate(-15)"/>
+      </g>
+      <path d="M 58 60 C 50 66 54 74 60 67 Z" fill="#0066CC" stroke-width="3.2"/>
     
   </g>
 </svg>

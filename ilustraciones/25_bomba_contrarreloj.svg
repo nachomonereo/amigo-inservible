@@ -1,28 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
   <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="nb" x="-6%" y="-6%" width="112%" height="112%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="5" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.05" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#nb)" stroke="#141414" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#ink)" stroke="#141414" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(78,124) rotate(0) scale(0.88,0.88)"><g transform="translate(24,-8) rotate(-58.6)">
-      <path d="M 0 -5.5 L 42.2 -4.5 L 42.2 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
-      <line x1="0" y1="-5.2" x2="40.2" y2="-4.5" stroke-width="4.6"/>
-      <line x1="0" y1="5.2" x2="40.2" y2="4.5" stroke-width="4.6"/>
-      <path d="M 38.2 -6 C 50.2 -12, 54.2 -4, 45.2 -2 C 56.2 -3, 57.2 4, 46.2 3 C 55.2 5, 53.2 11, 39.2 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
-    </g><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 48 -10, 38 -9 C 44 16, 46 46, 44 76 Z" fill="#FFFFFF" stroke="none"/><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 46 -10, 36 -9 C 42 16, 45 46, 44 76" fill="none"/><circle cx="10" cy="-34" r="4.2" fill="#141414" stroke="none"/><circle cx="42" cy="-36" r="4.2" fill="#141414" stroke="none"/><path d="M 0 -15 Q 8 -22 16 -15 Q 24 -8 32 -15 Q 40 -22 48 -15" fill="none" stroke-width="4.6"/><path d="M -56 -28 C -68 -24 -66 -16 -55 -22 Z" fill="#0066CC" stroke-width="3.2"/><path d="M 70 -36 C 82 -32 80 -24 69 -30 Z" fill="#0066CC" stroke-width="3.2"/><g transform="translate(-18,-2) rotate(-123.0)">
-      <path d="M 0 -5.5 L 47.7 -4.5 L 47.7 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
-      <line x1="0" y1="-5.2" x2="45.7" y2="-4.5" stroke-width="4.6"/>
-      <line x1="0" y1="5.2" x2="45.7" y2="4.5" stroke-width="4.6"/>
-      <path d="M 43.7 -6 C 55.7 -12, 59.7 -4, 50.7 -2 C 61.7 -3, 62.7 4, 51.7 3 C 60.7 5, 58.7 11, 44.7 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
-    </g></g>
-      <circle cx="184" cy="118" r="42" fill="#0066CC"/>
-      <path d="M 184 76 C 184 52 210 48 220 60" fill="none"/>
-      <rect x="154" y="102" width="60" height="30" rx="5" fill="#FFFFFF"/>
-      <text x="184" y="123" text-anchor="middle" fill="#141414" stroke="none" font-family="Rubik, sans-serif" font-size="18" font-weight="900">0:04</text>
+      <path d="M 52 114 Q 34 86 36 60" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="36" cy="60" r="5.6" fill="#141414" stroke="none"/>
+      <path d="M 102 112 Q 118 84 122 58" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="122" cy="58" r="5.6" fill="#141414" stroke="none"/>
+      <g transform="translate(74,126) rotate(0) scale(0.86,0.86)"><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72 Z" fill="#FFFFFF" stroke="none"/><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72" fill="none"/><circle cx="10" cy="-35" r="4.0" fill="#141414" stroke="none"/><circle cx="41" cy="-37" r="4.0" fill="#141414" stroke="none"/><path d="M 0 -16 Q 8 -22 16 -16 Q 24 -10 32 -16 Q 40 -22 47 -16" fill="none" stroke-width="4.4"/></g>
+      <circle cx="186" cy="120" r="42" fill="#0066CC"/>
+      <path d="M 186 78 C 186 52 212 48 222 60" fill="none"/>
+      <rect x="156" y="104" width="60" height="30" rx="5" fill="#FFFFFF"/>
+      <text x="186" y="125" text-anchor="middle" fill="#141414" stroke="none" font-family="Rubik, sans-serif" font-size="18" font-weight="900">0:04</text>
     
   </g>
 </svg>

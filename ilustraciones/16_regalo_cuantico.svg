@@ -1,16 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
   <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="nb" x="-6%" y="-6%" width="112%" height="112%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="5" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.05" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#nb)" stroke="#141414" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#ink)" stroke="#141414" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(124,96) rotate(0) scale(0.76,0.76)"><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 48 -10, 38 -9 C 44 16, 46 46, 44 76 Z" fill="#FFFFFF" stroke="none"/><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 46 -10, 36 -9 C 42 16, 45 46, 44 76" fill="none"/><line x1="2" y1="-34" x2="20" y2="-34" stroke-width="4.8"/><line x1="32" y1="-35" x2="50" y2="-35" stroke-width="4.8"/><circle cx="11" cy="-30" r="4" fill="#141414" stroke="none"/><circle cx="41" cy="-31" r="4" fill="#141414" stroke="none"/><path d="M -2 -12 Q 24 -14 44 -11" fill="none" stroke-width="4.8"/><polygon points="-14,-50 -6,-76 10,-54" fill="#0066CC"/><polygon points="18,-54 32,-78 38,-50" fill="#0066CC"/></g>
-      <rect x="72" y="110" width="58" height="68" fill="#0066CC"/>
-      <rect x="130" y="110" width="58" height="68" fill="#FFFFFF" stroke-dasharray="8 6"/>
+      <polygon points="108,58 114,32 126,54" fill="#0066CC"/>
+      <polygon points="134,54 148,30 154,58" fill="#0066CC"/>
+      <g transform="translate(124,98) rotate(0) scale(0.76,0.76)"><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72 Z" fill="#FFFFFF" stroke="none"/><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72" fill="none"/><line x1="2" y1="-35" x2="19" y2="-35" stroke-width="4.6"/><line x1="32" y1="-36" x2="49" y2="-36" stroke-width="4.6"/><circle cx="11" cy="-31" r="3.8" fill="#141414" stroke="none"/><circle cx="40" cy="-32" r="3.8" fill="#141414" stroke="none"/><path d="M -2 -13 Q 22 -15 44 -12" fill="none" stroke-width="4.6"/></g>
+      <rect x="72" y="112" width="58" height="66" fill="#0066CC"/>
+      <rect x="130" y="112" width="58" height="66" fill="#FFFFFF" stroke-dasharray="8 6"/>
       <text x="38" y="116" fill="#141414" stroke="none" font-family="Shantell Sans, sans-serif" font-size="34" font-weight="800">?</text>
       <text x="202" y="116" fill="#141414" stroke="none" font-family="Shantell Sans, sans-serif" font-size="34" font-weight="800">?</text>
     

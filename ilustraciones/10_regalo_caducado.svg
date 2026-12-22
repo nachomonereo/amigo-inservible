@@ -1,22 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
-  <rect width="260" height="200" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
+  <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="marker" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.15" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.05" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#marker)" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#ink)" stroke="#141414" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(126,98) rotate(0) scale(0.76,0.76)"><line x1="38.0" y1="-22.0" x2="36.0" y2="-64.0" stroke="#141414" stroke-width="4.0"/><circle cx="36.0" cy="-64.0" r="4.6" fill="#141414"/><line x1="36.0" y1="-64.0" x2="30.6" y2="-73.9" stroke="#141414" stroke-width="3.5"/><line x1="36.0" y1="-64.0" x2="40.4" y2="-74.3" stroke="#141414" stroke-width="3.5"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 48 2, 22 2 C 31 21, 36 43, 38 64 Z" fill="#FFFFFF"/><path d="M -46 64 C -45 10, -28 -24, 12 -29 C 38 -32, 62 -19, 64 -7 C 65 0, 46 2, -4 3" stroke="#141414" stroke-width="4.4" fill="none"/><path d="M 22 2 C 31 21, 36 43, 38 64" stroke="#141414" stroke-width="4.4" fill="none"/><circle cx="11" cy="-10" r="2.4" fill="#141414"/><circle cx="40" cy="-13" r="2.4" fill="#141414"/><line x1="-18.0" y1="22.0" x2="-26.0" y2="-54.0" stroke="#141414" stroke-width="4.0"/><circle cx="-26.0" cy="-54.0" r="4.6" fill="#141414"/><line x1="-26.0" y1="-54.0" x2="-32.0" y2="-63.5" stroke="#141414" stroke-width="3.5"/><line x1="-26.0" y1="-54.0" x2="-22.2" y2="-64.6" stroke="#141414" stroke-width="3.5"/></g>
-      <g transform="translate(104,40) rotate(-14)">
-        <rect x="-13" y="-18" width="26" height="36" rx="3" fill="#0066CC" stroke="#141414" stroke-width="2.8"/>
+      <path d="M 104 104 Q 86 76 88 52" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="88" cy="52" r="5.6" fill="#141414" stroke="none"/>
+      <path d="M 148 100 Q 166 76 168 50" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="168" cy="50" r="5.6" fill="#141414" stroke="none"/>
+      <g transform="translate(124,104) rotate(0) scale(0.76,0.76)"><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72 Z" fill="#FFFFFF" stroke="none"/><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72" fill="none"/><circle cx="10" cy="-37" r="4.0" fill="#141414" stroke="none"/><circle cx="41" cy="-39" r="4.0" fill="#141414" stroke="none"/><path d="M 2 -23 C 8 -3, 34 -2, 44 -16 Z" fill="#FFFFFF" stroke-width="4.2"/><path d="M 12 -9 Q 22 -15 31 -9" fill="#0066CC" stroke-width="3.4"/></g>
+      <g transform="translate(88,36) rotate(-14)">
+        <rect x="-15" y="-22" width="30" height="42" rx="4" fill="#0066CC"/>
       </g>
-      <polygon points="84,120 176,120 166,180 94,180" fill="#FFFFFF" stroke="#0066CC" stroke-width="3.6"/>
-      <rect x="78" y="112" width="104" height="10" rx="3" fill="#0066CC" stroke="#0066CC" stroke-width="2.6"/>
-      <line x1="108" y1="130" x2="111" y2="170" stroke="#0066CC" stroke-width="2.4"/>
-      <line x1="130" y1="130" x2="130" y2="170" stroke="#0066CC" stroke-width="2.4"/>
-      <line x1="152" y1="130" x2="149" y2="170" stroke="#0066CC" stroke-width="2.4"/>
+      <polygon points="78,118 182,118 170,182 90,182" fill="#FFFFFF"/>
+      <rect x="70" y="108" width="120" height="12" rx="4" fill="#0066CC"/>
+      <line x1="106" y1="130" x2="110" y2="170" stroke-width="4"/>
+      <line x1="130" y1="130" x2="130" y2="170" stroke-width="4"/>
+      <line x1="154" y1="130" x2="150" y2="170" stroke-width="4"/>
+      <path d="M 52 84 Q 46 72 54 60 M 206 84 Q 212 72 204 60" stroke-width="3.6"/>
     
   </g>
 </svg>

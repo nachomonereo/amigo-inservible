@@ -1,25 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
   <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="nb" x="-6%" y="-6%" width="112%" height="112%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="5" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.05" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#nb)" stroke="#141414" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#ink)" stroke="#141414" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round">
     
       <polygon points="130,14 150,50 194,30 176,72 222,86 180,112 206,152 158,142 146,182 122,146 78,168 92,122 42,112 84,84 58,42 106,58" fill="#0066CC"/>
-      <g transform="translate(124,126) rotate(0) scale(0.72,0.72)"><g transform="translate(26,-6) rotate(-50.5)">
-      <path d="M 0 -5.5 L 44.0 -4.5 L 44.0 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
-      <line x1="0" y1="-5.2" x2="42.0" y2="-4.5" stroke-width="4.6"/>
-      <line x1="0" y1="5.2" x2="42.0" y2="4.5" stroke-width="4.6"/>
-      <path d="M 40.0 -6 C 52.0 -12, 56.0 -4, 47.0 -2 C 58.0 -3, 59.0 4, 48.0 3 C 57.0 5, 55.0 11, 41.0 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
-    </g><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 48 -10, 38 -9 C 44 16, 46 46, 44 76 Z" fill="#FFFFFF" stroke="none"/><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 46 -10, 36 -9 C 42 16, 45 46, 44 76" fill="none"/><path d="M 2 -40 L 20 -33 M 50 -41 L 32 -34" stroke-width="4.6"/><circle cx="12" cy="-30" r="4" fill="#141414" stroke="none"/><circle cx="40" cy="-31" r="4" fill="#141414" stroke="none"/><path d="M 2 -16 Q 24 -4 46 -18" fill="none" stroke-width="4.6"/><polygon points="-10,-53 -4,-78 10,-63 24,-80 34,-53" fill="#0066CC" stroke-width="4.5"/><g transform="translate(-18,-2) rotate(-129.8)">
-      <path d="M 0 -5.5 L 46.9 -4.5 L 46.9 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
-      <line x1="0" y1="-5.2" x2="44.9" y2="-4.5" stroke-width="4.6"/>
-      <line x1="0" y1="5.2" x2="44.9" y2="4.5" stroke-width="4.6"/>
-      <path d="M 42.9 -6 C 54.9 -12, 58.9 -4, 49.9 -2 C 60.9 -3, 61.9 4, 50.9 3 C 59.9 5, 57.9 11, 43.9 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
-    </g></g>
+      <path d="M 102 124 Q 82 96 78 72" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="78" cy="72" r="5.6" fill="#141414" stroke="none"/>
+      <path d="M 148 120 Q 168 94 174 70" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="174" cy="70" r="5.6" fill="#141414" stroke="none"/>
+      <g transform="translate(124,128) rotate(0) scale(0.72,0.72)"><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72 Z" fill="#FFFFFF" stroke="none"/><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72" fill="none"/><path d="M 2 -41 L 19 -34 M 49 -42 L 32 -35" stroke-width="4.4"/><circle cx="12" cy="-31" r="3.8" fill="#141414" stroke="none"/><circle cx="40" cy="-32" r="3.8" fill="#141414" stroke="none"/><path d="M 2 -17 Q 24 -5 45 -18" fill="none" stroke-width="4.5"/><polygon points="-10,-53 -4,-78 10,-63 24,-80 34,-53" fill="#0066CC" stroke-width="4.4"/></g>
     
   </g>
 </svg>

@@ -1,21 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" fill="none">
   <rect width="260" height="195" fill="#FFFFFF"/>
   <defs>
-    <filter id="nb" x="-6%" y="-6%" width="112%" height="112%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="5" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.05" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
   </defs>
-  <g filter="url(#nb)" stroke="#141414" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  <g filter="url(#ink)" stroke="#141414" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round">
     
-      <g transform="translate(74,122) rotate(0) scale(0.88,0.88)"><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 48 -10, 38 -9 C 44 16, 46 46, 44 76 Z" fill="#FFFFFF" stroke="none"/><path d="M -52 76 C -52 8, -36 -54, 10 -56 C 44 -57, 66 -40, 66 -25 C 66 -13, 46 -10, 36 -9 C 42 16, 45 46, 44 76" fill="none"/><rect x="0" y="-41" width="23" height="14" rx="3" fill="#141414"/><rect x="30" y="-42" width="23" height="14" rx="3" fill="#141414"/><line x1="-16" y1="-35" x2="53" y2="-36" stroke-width="4.6"/><path d="M 8 -14 Q 26 -8 44 -15" fill="none" stroke-width="4.5"/><g transform="translate(-8,12) rotate(-10.5)">
-      <path d="M 0 -5.5 L 54.9 -4.5 L 54.9 4.5 L 0 5.5 Z" fill="#FFFFFF" stroke="none"/>
-      <line x1="0" y1="-5.2" x2="52.9" y2="-4.5" stroke-width="4.6"/>
-      <line x1="0" y1="5.2" x2="52.9" y2="4.5" stroke-width="4.6"/>
-      <path d="M 50.9 -6 C 62.9 -12, 66.9 -4, 57.9 -2 C 68.9 -3, 69.9 4, 58.9 3 C 67.9 5, 65.9 11, 51.9 7 Z" fill="#FFFFFF" stroke-width="4.2"/>
-    </g></g>
-      <polygon points="154,64 208,64 226,90 181,158 136,90" fill="#0066CC"/>
-      <path d="M 136 90 H 226 M 154 64 L 181 158 L 208 64" fill="none" stroke-width="4.2"/>
+      <g transform="translate(68,124) rotate(0) scale(0.88,0.88)"><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72 Z" fill="#FFFFFF" stroke="none"/><path d="M -48 72 C -48 8, -34 -54, 10 -56 C 42 -57, 64 -40, 64 -25 C 64 -13, 46 -10, 36 -9 C 42 16, 44 44, 43 72" fill="none"/><rect x="0" y="-42" width="22" height="13" rx="3" fill="#141414"/><rect x="29" y="-43" width="22" height="13" rx="3" fill="#141414"/><line x1="-16" y1="-36" x2="51" y2="-37" stroke-width="4.4"/><path d="M 6 -15 Q 24 -9 43 -16" fill="none" stroke-width="4.4"/></g>
+      <path d="M 64 138 Q 110 146 150 122" fill="none" stroke="#141414" stroke-width="5.0"/><circle cx="150" cy="122" r="5.6" fill="#141414" stroke="none"/>
+      <polygon points="156,62 210,62 228,88 183,156 138,88" fill="#0066CC"/>
+      <path d="M 138 88 H 228 M 156 62 L 183 156 L 210 62" fill="none" stroke-width="4"/>
+      <path d="M 138 42 L 142 50 L 150 54 L 142 58 L 138 66 L 134 58 L 126 54 L 134 50 Z" fill="#0066CC" stroke-width="2.5"/>
     
   </g>
 </svg>

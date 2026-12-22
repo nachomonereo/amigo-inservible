@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """
-Exportador automatizado de:
-- Amigo_Inservible_Reglas_A4.pdf (Manual ilustrado estilo Muffin Time, 2 páginas A4 = 1 hoja doble cara)
-- Amigo_Inservible_72_Cartas_A4_DobleCara.pdf (16 páginas A4: Caras Azul FB2+Negro + Contraportada Gigante Naranja YR68)
-- Amigo_Inservible_Caras_y_1_Contracarta.pdf (9 páginas A4)
-- Amigo_Inservible_Modo_Calco_Para_Dibujar_A_Mano.pdf (16 páginas A4 al 18% de opacidad)
+Exportador automatizado de PDFs A4 listos para imprenta digital (escala 1:1):
+1) Amigo_Inservible_72_Cartas_A4_SOLO_TEXTOS_Sin_Dibujos.pdf (16 págs: 72 cartas SOLO CON TEXTOS sin dibujos + contraportada)
+2) Amigo_Inservible_72_Cartas_A4_DobleCara.pdf (16 págs: edición completa ilustrada a doble cara)
+3) Amigo_Inservible_Caras_y_1_Contracarta.pdf (9 págs: 8 hojas caras + 1 contraportada)
+4) Amigo_Inservible_Modo_Calco_Para_Dibujar_A_Mano.pdf (16 págs: dibujos suaves al 18%)
+5) Amigo_Inservible_Reglas_A4.pdf (2 págs: manual ilustrado de LAS REGLAS)
 """
 import functools
 import http.server
@@ -18,9 +19,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "impresion"
 OUT_DIR.mkdir(exist_ok=True)
-
-SCRATCH_DIR = Path(r"C:\Users\nacho\.gemini\antigravity\brain\097c48ff-9c74-4e52-b796-9e647ac21872\scratch")
-SCRATCH_DIR.mkdir(parents=True, exist_ok=True)
 
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
@@ -42,10 +40,11 @@ def main():
     profile_dir = tmp_dir / "profile"
 
     jobs = [
-        ("Amigo_Inservible_Reglas_A4.pdf", f"{base_url}?printrules=1"),
+        ("Amigo_Inservible_72_Cartas_A4_SOLO_TEXTOS_Sin_Dibujos.pdf", f"{base_url}?printview=1&artmode=blank"),
         ("Amigo_Inservible_72_Cartas_A4_DobleCara.pdf", f"{base_url}?printview=1"),
         ("Amigo_Inservible_Caras_y_1_Contracarta.pdf", f"{base_url}?printview=1&duplex=singleback"),
         ("Amigo_Inservible_Modo_Calco_Para_Dibujar_A_Mano.pdf", f"{base_url}?printview=1&artmode=trace"),
+        ("Amigo_Inservible_Reglas_A4.pdf", f"{base_url}?printrules=1"),
     ]
 
     try:
